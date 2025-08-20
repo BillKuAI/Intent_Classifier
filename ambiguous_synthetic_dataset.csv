@@ -1,0 +1,651 @@
+Voice Input,Intent,Current Tempo,Current Volume,Current Dynamics,Current Song Structure
+raise it,Volume up,131,0.45,high,Bridge
+raise it,Volume up,71,0.24,mid,Bridge
+raise it,Volume up,104,0.39,low,Chorus
+raise it,Volume up,127,0.48,low,Verse
+raise it,Volume up,88,0.04,low,Verse
+raise it,Volume up,89,0.18,mid,Bridge
+raise it,Volume up,59,0.26,mid,Chorus
+raise it,Volume up,169,0.22,low,Chorus
+raise it,Volume up,40,0.11,low,Bridge
+raise it,Volume up,169,0.42,high,Bridge
+raise it,Increase tempo,86,0.61,mid,Verse
+raise it,Increase tempo,72,0.57,high,Verse
+raise it,Increase tempo,77,0.89,low,Bridge
+raise it,Increase tempo,44,0.64,mid,Chorus
+raise it,Increase tempo,48,0.57,low,Chorus
+raise it,Increase tempo,40,0.73,mid,Chorus
+raise it,Increase tempo,44,0.23,low,Bridge
+raise it,Increase tempo,87,0.29,mid,Verse
+raise it,Increase tempo,74,0.96,low,Chorus
+raise it,Increase tempo,59,0.77,low,Verse
+raise it,High Dynamics,50,0.04,low,Verse
+raise it,High Dynamics,47,0.65,low,Verse
+raise it,High Dynamics,175,0.9,low,Verse
+raise it,High Dynamics,75,0.14,low,Verse
+raise it,High Dynamics,135,0.05,low,Chorus
+raise it,High Dynamics,110,0.38,low,Bridge
+raise it,High Dynamics,101,0.84,low,Verse
+raise it,High Dynamics,99,0.92,low,Bridge
+raise it,High Dynamics,50,0.14,low,Chorus
+raise it,High Dynamics,125,0.17,low,Verse
+bring it up,Volume up,92,0.33,mid,Verse
+bring it up,Volume up,126,0.17,low,Chorus
+bring it up,Volume up,129,0.42,low,Bridge
+bring it up,Volume up,143,0.2,high,Chorus
+bring it up,Volume up,70,0.11,low,Verse
+bring it up,Volume up,83,0.15,mid,Verse
+bring it up,Volume up,72,0.2,low,Verse
+bring it up,Volume up,116,0.38,high,Bridge
+bring it up,Volume up,53,0.2,mid,Bridge
+bring it up,Volume up,150,0.46,mid,Chorus
+bring it up,Increase tempo,64,0.93,high,Chorus
+bring it up,Increase tempo,50,0.65,mid,Chorus
+bring it up,Increase tempo,45,0.51,mid,Chorus
+bring it up,Increase tempo,67,0.22,high,Verse
+bring it up,Increase tempo,71,0.53,high,Bridge
+bring it up,Increase tempo,61,0.86,mid,Bridge
+bring it up,Increase tempo,64,0.81,mid,Bridge
+bring it up,Increase tempo,63,0.81,high,Chorus
+bring it up,Increase tempo,73,0.04,low,Verse
+bring it up,Increase tempo,66,0.98,low,Chorus
+bring it up,High Dynamics,178,0.09,low,Verse
+bring it up,High Dynamics,169,0.13,low,Verse
+bring it up,High Dynamics,127,0.33,low,Verse
+bring it up,High Dynamics,58,0.57,low,Chorus
+bring it up,High Dynamics,180,0.11,low,Bridge
+bring it up,High Dynamics,90,0.97,low,Bridge
+bring it up,High Dynamics,158,0.28,low,Bridge
+bring it up,High Dynamics,160,0.05,low,Verse
+bring it up,High Dynamics,119,0.49,low,Bridge
+bring it up,High Dynamics,44,0.54,low,Chorus
+up please,Volume up,135,0.3,high,Chorus
+up please,Volume up,73,0.42,high,Verse
+up please,Volume up,53,0.39,high,Bridge
+up please,Volume up,123,0.31,low,Bridge
+up please,Volume up,78,0.09,low,Bridge
+up please,Volume up,96,0.21,low,Bridge
+up please,Volume up,114,0.4,high,Chorus
+up please,Volume up,165,0.27,high,Bridge
+up please,Volume up,142,0.41,mid,Bridge
+up please,Volume up,128,0.06,low,Bridge
+up please,Increase tempo,71,0.1,mid,Bridge
+up please,Increase tempo,78,0.5,high,Verse
+up please,Increase tempo,85,0.29,mid,Chorus
+up please,Increase tempo,59,0.38,mid,Bridge
+up please,Increase tempo,60,0.83,high,Chorus
+up please,Increase tempo,45,0.84,low,Bridge
+up please,Increase tempo,55,0.58,low,Chorus
+up please,Increase tempo,78,0.16,mid,Bridge
+up please,Increase tempo,58,0.44,low,Chorus
+up please,Increase tempo,71,0.61,high,Verse
+up please,High Dynamics,58,0.43,low,Chorus
+up please,High Dynamics,150,0.48,low,Chorus
+up please,High Dynamics,94,0.15,low,Chorus
+up please,High Dynamics,150,0.79,low,Verse
+up please,High Dynamics,164,0.41,low,Verse
+up please,High Dynamics,170,0.38,low,Bridge
+up please,High Dynamics,78,0.89,low,Verse
+up please,High Dynamics,102,0.19,low,Bridge
+up please,High Dynamics,75,0.13,low,Chorus
+up please,High Dynamics,155,0.74,low,Verse
+drop it,Volume down,119,0.95,mid,Bridge
+drop it,Volume down,61,0.86,mid,Verse
+drop it,Volume down,58,0.72,mid,Bridge
+drop it,Volume down,76,0.87,mid,Bridge
+drop it,Volume down,150,0.79,low,Verse
+drop it,Volume down,99,0.76,low,Chorus
+drop it,Volume down,104,0.82,high,Verse
+drop it,Volume down,113,0.86,mid,Chorus
+drop it,Volume down,48,0.9,mid,Chorus
+drop it,Volume down,160,0.83,mid,Chorus
+drop it,Decrease tempo,127,0.02,low,Chorus
+drop it,Decrease tempo,178,0.23,low,Chorus
+drop it,Decrease tempo,148,0.59,mid,Chorus
+drop it,Decrease tempo,159,0.86,mid,Chorus
+drop it,Decrease tempo,174,0.16,mid,Bridge
+drop it,Decrease tempo,151,0.49,low,Bridge
+drop it,Decrease tempo,123,0.78,mid,Chorus
+drop it,Decrease tempo,165,0.37,low,Bridge
+drop it,Decrease tempo,160,0.22,mid,Bridge
+drop it,Decrease tempo,121,0.62,low,Bridge
+drop it,Low Dynamics,61,0.99,high,Verse
+drop it,Low Dynamics,165,0.14,high,Verse
+drop it,Low Dynamics,159,0.5,high,Bridge
+drop it,Low Dynamics,104,0.02,high,Bridge
+drop it,Low Dynamics,120,0.37,high,Verse
+drop it,Low Dynamics,79,0.67,high,Bridge
+drop it,Low Dynamics,83,0.97,high,Bridge
+drop it,Low Dynamics,45,0.72,high,Bridge
+drop it,Low Dynamics,82,0.21,high,Chorus
+drop it,Low Dynamics,139,0.18,high,Bridge
+bring it down,Volume down,51,0.88,mid,Verse
+bring it down,Volume down,61,0.79,mid,Verse
+bring it down,Volume down,108,0.86,low,Bridge
+bring it down,Volume down,86,0.96,high,Bridge
+bring it down,Volume down,173,0.8,low,Bridge
+bring it down,Volume down,57,0.94,low,Verse
+bring it down,Volume down,121,0.73,mid,Bridge
+bring it down,Volume down,148,0.75,high,Chorus
+bring it down,Volume down,133,0.83,low,Verse
+bring it down,Volume down,142,0.73,mid,Chorus
+bring it down,Decrease tempo,172,0.21,low,Bridge
+bring it down,Decrease tempo,157,0.25,high,Chorus
+bring it down,Decrease tempo,133,0.02,low,Bridge
+bring it down,Decrease tempo,179,0.93,low,Chorus
+bring it down,Decrease tempo,161,0.09,mid,Verse
+bring it down,Decrease tempo,179,0.96,low,Verse
+bring it down,Decrease tempo,131,0.54,high,Bridge
+bring it down,Decrease tempo,121,0.13,high,Chorus
+bring it down,Decrease tempo,141,0.04,low,Verse
+bring it down,Decrease tempo,175,0.26,high,Bridge
+bring it down,Low Dynamics,126,0.21,high,Bridge
+bring it down,Low Dynamics,119,0.72,high,Chorus
+bring it down,Low Dynamics,152,0.91,high,Chorus
+bring it down,Low Dynamics,69,0.35,high,Chorus
+bring it down,Low Dynamics,137,0.71,high,Bridge
+bring it down,Low Dynamics,93,0.44,high,Chorus
+bring it down,Low Dynamics,93,0.42,high,Verse
+bring it down,Low Dynamics,167,0.33,high,Bridge
+bring it down,Low Dynamics,47,0.24,high,Bridge
+bring it down,Low Dynamics,60,0.96,high,Chorus
+down please,Volume down,129,0.8,low,Chorus
+down please,Volume down,58,0.83,high,Chorus
+down please,Volume down,110,0.75,high,Bridge
+down please,Volume down,100,0.96,low,Bridge
+down please,Volume down,98,0.71,low,Verse
+down please,Volume down,77,0.89,high,Bridge
+down please,Volume down,73,0.92,high,Chorus
+down please,Volume down,85,1.0,high,Bridge
+down please,Volume down,48,0.86,mid,Verse
+down please,Volume down,133,0.74,high,Bridge
+down please,Decrease tempo,160,0.48,high,Bridge
+down please,Decrease tempo,124,0.38,high,Verse
+down please,Decrease tempo,132,0.76,low,Chorus
+down please,Decrease tempo,179,0.5,high,Bridge
+down please,Decrease tempo,176,0.11,high,Verse
+down please,Decrease tempo,132,0.08,mid,Verse
+down please,Decrease tempo,169,0.05,mid,Chorus
+down please,Decrease tempo,173,0.0,high,Chorus
+down please,Decrease tempo,122,0.74,mid,Chorus
+down please,Decrease tempo,120,0.01,mid,Bridge
+down please,Low Dynamics,107,0.73,high,Bridge
+down please,Low Dynamics,41,0.43,high,Bridge
+down please,Low Dynamics,89,0.43,high,Bridge
+down please,Low Dynamics,110,0.94,high,Bridge
+down please,Low Dynamics,78,0.54,high,Chorus
+down please,Low Dynamics,77,0.2,high,Verse
+down please,Low Dynamics,83,0.87,high,Chorus
+down please,Low Dynamics,75,0.01,high,Bridge
+down please,Low Dynamics,137,0.27,high,Bridge
+down please,Low Dynamics,166,0.58,high,Chorus
+mute it,Mute Drums,148,0.02,mid,Chorus
+mute it,Mute Drums,43,0.52,mid,Chorus
+mute it,Mute Drums,96,0.06,mid,Chorus
+mute it,Mute Drums,123,0.87,high,Chorus
+mute it,Mute Drums,107,0.71,high,Chorus
+mute it,Mute Drums,88,0.14,high,Chorus
+mute it,Mute Drums,84,0.56,high,Chorus
+mute it,Mute Drums,142,0.41,high,Chorus
+mute it,Mute Drums,67,0.35,low,Chorus
+mute it,Mute Drums,85,0.3,mid,Chorus
+mute it,Mute Piano,115,0.99,mid,Verse
+mute it,Mute Piano,81,0.21,high,Verse
+mute it,Mute Piano,40,0.84,mid,Verse
+mute it,Mute Piano,50,0.69,low,Verse
+mute it,Mute Piano,116,0.25,low,Verse
+mute it,Mute Piano,113,0.81,low,Verse
+mute it,Mute Piano,105,0.4,high,Verse
+mute it,Mute Piano,62,0.82,mid,Verse
+mute it,Mute Piano,45,0.93,high,Verse
+mute it,Mute Piano,43,0.16,low,Verse
+mute it,Mute Bass,161,0.57,mid,Bridge
+mute it,Mute Bass,57,0.29,high,Bridge
+mute it,Mute Bass,88,0.03,high,Bridge
+mute it,Mute Bass,89,0.76,high,Bridge
+mute it,Mute Bass,148,0.58,low,Bridge
+mute it,Mute Bass,116,0.33,high,Bridge
+mute it,Mute Bass,86,0.7,high,Bridge
+mute it,Mute Bass,94,0.9,high,Bridge
+mute it,Mute Bass,136,0.89,high,Bridge
+mute it,Mute Bass,100,0.52,low,Bridge
+turn it off,Mute Drums,139,0.31,mid,Chorus
+turn it off,Mute Drums,102,0.92,mid,Chorus
+turn it off,Mute Drums,44,0.39,mid,Chorus
+turn it off,Mute Drums,137,0.7,mid,Chorus
+turn it off,Mute Drums,96,0.61,mid,Chorus
+turn it off,Mute Drums,95,0.72,high,Chorus
+turn it off,Mute Drums,111,0.53,mid,Chorus
+turn it off,Mute Drums,78,0.55,mid,Chorus
+turn it off,Mute Drums,95,0.05,low,Chorus
+turn it off,Mute Drums,151,0.86,low,Chorus
+turn it off,Mute Piano,54,0.18,mid,Verse
+turn it off,Mute Piano,50,0.52,low,Verse
+turn it off,Mute Piano,53,0.07,mid,Verse
+turn it off,Mute Piano,77,0.17,high,Verse
+turn it off,Mute Piano,91,0.0,high,Verse
+turn it off,Mute Piano,95,0.7,mid,Verse
+turn it off,Mute Piano,141,0.94,high,Verse
+turn it off,Mute Piano,149,0.14,high,Verse
+turn it off,Mute Piano,60,0.58,mid,Verse
+turn it off,Mute Piano,66,0.71,low,Verse
+turn it off,Mute Bass,85,0.68,high,Bridge
+turn it off,Mute Bass,64,0.39,low,Bridge
+turn it off,Mute Bass,128,0.38,high,Bridge
+turn it off,Mute Bass,63,0.47,mid,Bridge
+turn it off,Mute Bass,130,0.64,mid,Bridge
+turn it off,Mute Bass,152,0.78,mid,Bridge
+turn it off,Mute Bass,60,0.0,low,Bridge
+turn it off,Mute Bass,128,0.91,low,Bridge
+turn it off,Mute Bass,163,0.4,mid,Bridge
+turn it off,Mute Bass,172,0.69,low,Bridge
+shut it down,Mute Drums,42,0.4,low,Chorus
+shut it down,Mute Drums,122,0.25,high,Chorus
+shut it down,Mute Drums,146,0.46,low,Chorus
+shut it down,Mute Drums,143,0.51,low,Chorus
+shut it down,Mute Drums,67,0.82,high,Chorus
+shut it down,Mute Drums,115,0.76,high,Chorus
+shut it down,Mute Drums,47,0.64,high,Chorus
+shut it down,Mute Drums,41,0.09,high,Chorus
+shut it down,Mute Drums,166,0.62,high,Chorus
+shut it down,Mute Drums,178,0.69,low,Chorus
+shut it down,Mute Piano,97,0.7,low,Verse
+shut it down,Mute Piano,144,0.81,low,Verse
+shut it down,Mute Piano,149,0.42,low,Verse
+shut it down,Mute Piano,153,0.71,mid,Verse
+shut it down,Mute Piano,151,0.75,low,Verse
+shut it down,Mute Piano,123,0.9,mid,Verse
+shut it down,Mute Piano,47,0.68,mid,Verse
+shut it down,Mute Piano,148,0.06,high,Verse
+shut it down,Mute Piano,86,0.89,mid,Verse
+shut it down,Mute Piano,46,0.57,high,Verse
+shut it down,Mute Bass,136,0.07,low,Bridge
+shut it down,Mute Bass,82,0.02,mid,Bridge
+shut it down,Mute Bass,89,0.3,high,Bridge
+shut it down,Mute Bass,84,0.03,high,Bridge
+shut it down,Mute Bass,43,0.38,low,Bridge
+shut it down,Mute Bass,156,0.92,mid,Bridge
+shut it down,Mute Bass,169,0.45,high,Bridge
+shut it down,Mute Bass,40,0.56,low,Bridge
+shut it down,Mute Bass,113,0.5,low,Bridge
+shut it down,Mute Bass,141,0.04,low,Bridge
+play it again,Repeat section,179,0.51,low,Chorus
+play it again,Repeat section,117,0.97,high,Chorus
+play it again,Repeat section,115,0.43,high,Chorus
+play it again,Repeat section,180,0.43,mid,Chorus
+play it again,Repeat section,171,0.07,high,Chorus
+play it again,Repeat section,160,0.94,low,Chorus
+play it again,Repeat section,103,0.48,low,Chorus
+play it again,Repeat section,85,0.97,mid,Chorus
+play it again,Repeat section,143,0.12,low,Chorus
+play it again,Repeat section,71,0.74,low,Chorus
+play it again,Resume playback,52,0.36,low,Verse
+play it again,Resume playback,99,0.17,mid,Verse
+play it again,Resume playback,40,0.9,high,Verse
+play it again,Resume playback,79,0.66,high,Verse
+play it again,Resume playback,110,0.6,high,Verse
+play it again,Resume playback,132,0.47,mid,Verse
+play it again,Resume playback,115,0.61,low,Verse
+play it again,Resume playback,147,0.89,high,Verse
+play it again,Resume playback,116,0.71,mid,Verse
+play it again,Resume playback,150,0.17,mid,Verse
+repeat that,Repeat section,142,0.26,high,Chorus
+repeat that,Repeat section,121,0.66,low,Chorus
+repeat that,Repeat section,57,0.17,mid,Chorus
+repeat that,Repeat section,150,0.5,mid,Chorus
+repeat that,Repeat section,154,0.08,mid,Chorus
+repeat that,Repeat section,143,0.72,mid,Chorus
+repeat that,Repeat section,145,0.19,low,Chorus
+repeat that,Repeat section,94,0.22,low,Chorus
+repeat that,Repeat section,156,0.05,mid,Chorus
+repeat that,Repeat section,41,0.76,low,Chorus
+repeat that,Resume playback,119,0.91,mid,Verse
+repeat that,Resume playback,89,0.97,high,Verse
+repeat that,Resume playback,101,0.91,low,Verse
+repeat that,Resume playback,119,0.32,mid,Verse
+repeat that,Resume playback,178,0.88,high,Verse
+repeat that,Resume playback,163,0.4,low,Verse
+repeat that,Resume playback,90,0.34,mid,Verse
+repeat that,Resume playback,136,0.26,high,Verse
+repeat that,Resume playback,77,0.7,high,Verse
+repeat that,Resume playback,109,0.53,low,Verse
+let's do it again,Repeat section,148,0.69,high,Chorus
+let's do it again,Repeat section,65,0.87,low,Chorus
+let's do it again,Repeat section,117,0.03,low,Chorus
+let's do it again,Repeat section,125,0.57,mid,Chorus
+let's do it again,Repeat section,52,0.45,low,Chorus
+let's do it again,Repeat section,106,0.52,high,Chorus
+let's do it again,Repeat section,111,0.52,mid,Chorus
+let's do it again,Repeat section,141,0.95,low,Chorus
+let's do it again,Repeat section,176,0.66,mid,Chorus
+let's do it again,Repeat section,124,0.58,low,Chorus
+let's do it again,Resume playback,170,0.62,high,Verse
+let's do it again,Resume playback,121,0.69,mid,Verse
+let's do it again,Resume playback,151,0.91,high,Verse
+let's do it again,Resume playback,118,0.59,high,Verse
+let's do it again,Resume playback,67,0.12,low,Verse
+let's do it again,Resume playback,169,0.71,high,Verse
+let's do it again,Resume playback,147,0.96,mid,Verse
+let's do it again,Resume playback,158,0.2,high,Verse
+let's do it again,Resume playback,142,0.43,mid,Verse
+let's do it again,Resume playback,129,0.29,high,Verse
+keep it going,Resume playback,123,0.53,mid,Chorus
+keep it going,Resume playback,124,0.48,high,Chorus
+keep it going,Resume playback,121,0.89,mid,Chorus
+keep it going,Resume playback,86,0.89,low,Chorus
+keep it going,Resume playback,51,0.58,mid,Chorus
+keep it going,Resume playback,176,0.33,mid,Chorus
+keep it going,Resume playback,119,0.27,low,Chorus
+keep it going,Resume playback,140,0.91,mid,Chorus
+keep it going,Resume playback,49,0.3,mid,Chorus
+keep it going,Resume playback,131,0.98,low,Chorus
+keep it going,Resume drums,58,0.43,low,Bridge
+keep it going,Resume drums,176,0.62,high,Bridge
+keep it going,Resume drums,51,0.89,mid,Bridge
+keep it going,Resume drums,84,0.63,low,Bridge
+keep it going,Resume drums,139,0.24,low,Bridge
+keep it going,Resume drums,93,0.88,high,Bridge
+keep it going,Resume drums,41,0.36,low,Bridge
+keep it going,Resume drums,116,0.22,mid,Bridge
+keep it going,Resume drums,43,0.24,mid,Bridge
+keep it going,Resume drums,117,0.18,low,Bridge
+continue,Resume playback,126,0.95,high,Chorus
+continue,Resume playback,112,0.23,mid,Chorus
+continue,Resume playback,44,0.38,low,Chorus
+continue,Resume playback,84,0.46,mid,Chorus
+continue,Resume playback,118,0.2,low,Chorus
+continue,Resume playback,82,0.55,mid,Chorus
+continue,Resume playback,89,0.46,low,Chorus
+continue,Resume playback,88,0.91,low,Chorus
+continue,Resume playback,42,0.5,low,Chorus
+continue,Resume playback,101,0.89,high,Chorus
+continue,Resume drums,43,0.36,mid,Bridge
+continue,Resume drums,41,0.07,mid,Bridge
+continue,Resume drums,115,0.38,high,Bridge
+continue,Resume drums,100,0.56,low,Bridge
+continue,Resume drums,91,0.6,low,Bridge
+continue,Resume drums,175,0.99,low,Bridge
+continue,Resume drums,131,0.65,mid,Bridge
+continue,Resume drums,166,0.42,low,Bridge
+continue,Resume drums,107,0.38,high,Bridge
+continue,Resume drums,171,0.57,low,Bridge
+go on,Resume playback,88,0.98,low,Chorus
+go on,Resume playback,94,0.87,high,Chorus
+go on,Resume playback,156,0.35,high,Chorus
+go on,Resume playback,40,0.99,high,Chorus
+go on,Resume playback,64,0.56,high,Chorus
+go on,Resume playback,126,0.49,high,Chorus
+go on,Resume playback,49,0.91,high,Chorus
+go on,Resume playback,50,0.67,mid,Chorus
+go on,Resume playback,140,0.06,high,Chorus
+go on,Resume playback,99,0.62,high,Chorus
+go on,Resume drums,103,0.18,low,Bridge
+go on,Resume drums,83,0.81,mid,Bridge
+go on,Resume drums,127,0.29,high,Bridge
+go on,Resume drums,147,0.57,high,Bridge
+go on,Resume drums,135,0.52,low,Bridge
+go on,Resume drums,74,0.32,high,Bridge
+go on,Resume drums,50,0.43,low,Bridge
+go on,Resume drums,90,0.18,low,Bridge
+go on,Resume drums,133,0.15,low,Bridge
+go on,Resume drums,57,0.0,mid,Bridge
+make it softer,Low Dynamics,156,0.96,high,Bridge
+make it softer,Low Dynamics,61,0.38,high,Bridge
+make it softer,Low Dynamics,174,1.0,high,Bridge
+make it softer,Low Dynamics,91,0.9,high,Bridge
+make it softer,Low Dynamics,162,0.09,high,Chorus
+make it softer,Low Dynamics,83,0.52,high,Chorus
+make it softer,Low Dynamics,60,0.33,high,Bridge
+make it softer,Low Dynamics,88,0.95,high,Verse
+make it softer,Low Dynamics,146,0.89,high,Verse
+make it softer,Low Dynamics,97,0.39,high,Bridge
+make it softer,Volume down,48,0.88,high,Chorus
+make it softer,Volume down,47,0.99,high,Bridge
+make it softer,Volume down,150,0.97,high,Verse
+make it softer,Volume down,166,0.72,low,Verse
+make it softer,Volume down,110,0.76,mid,Bridge
+make it softer,Volume down,143,0.8,high,Chorus
+make it softer,Volume down,179,0.71,mid,Chorus
+make it softer,Volume down,138,0.82,high,Verse
+make it softer,Volume down,96,0.81,high,Chorus
+make it softer,Volume down,177,0.9,mid,Verse
+softer please,Low Dynamics,142,0.44,high,Bridge
+softer please,Low Dynamics,127,0.0,high,Verse
+softer please,Low Dynamics,63,0.22,high,Verse
+softer please,Low Dynamics,42,0.23,high,Verse
+softer please,Low Dynamics,42,0.65,high,Bridge
+softer please,Low Dynamics,151,0.65,high,Verse
+softer please,Low Dynamics,152,0.65,high,Verse
+softer please,Low Dynamics,99,0.89,high,Bridge
+softer please,Low Dynamics,170,0.77,high,Bridge
+softer please,Low Dynamics,55,0.53,high,Verse
+softer please,Volume down,100,0.93,high,Bridge
+softer please,Volume down,106,0.98,high,Chorus
+softer please,Volume down,90,0.72,mid,Bridge
+softer please,Volume down,177,0.89,mid,Verse
+softer please,Volume down,53,0.88,low,Chorus
+softer please,Volume down,180,0.77,low,Bridge
+softer please,Volume down,54,0.76,high,Chorus
+softer please,Volume down,68,0.87,low,Verse
+softer please,Volume down,128,0.97,high,Verse
+softer please,Volume down,156,0.89,mid,Verse
+make it louder,High Dynamics,151,0.11,low,Chorus
+make it louder,High Dynamics,70,0.13,low,Bridge
+make it louder,High Dynamics,142,0.61,low,Verse
+make it louder,High Dynamics,73,0.06,low,Verse
+make it louder,High Dynamics,121,0.1,low,Verse
+make it louder,High Dynamics,67,0.77,low,Bridge
+make it louder,High Dynamics,93,0.14,low,Chorus
+make it louder,High Dynamics,44,0.09,low,Chorus
+make it louder,High Dynamics,141,0.6,low,Verse
+make it louder,High Dynamics,97,0.86,low,Bridge
+make it louder,Volume up,65,0.26,high,Chorus
+make it louder,Volume up,156,0.44,high,Bridge
+make it louder,Volume up,147,0.3,low,Verse
+make it louder,Volume up,74,0.3,mid,Verse
+make it louder,Volume up,60,0.39,high,Bridge
+make it louder,Volume up,174,0.18,low,Chorus
+make it louder,Volume up,49,0.12,low,Chorus
+make it louder,Volume up,110,0.02,mid,Chorus
+make it louder,Volume up,47,0.13,low,Chorus
+make it louder,Volume up,134,0.19,high,Verse
+louder please,High Dynamics,58,0.21,low,Verse
+louder please,High Dynamics,171,0.68,low,Bridge
+louder please,High Dynamics,129,0.47,low,Bridge
+louder please,High Dynamics,179,0.95,low,Verse
+louder please,High Dynamics,64,0.37,low,Bridge
+louder please,High Dynamics,116,0.63,low,Bridge
+louder please,High Dynamics,50,0.12,low,Chorus
+louder please,High Dynamics,156,0.2,low,Chorus
+louder please,High Dynamics,129,0.43,low,Bridge
+louder please,High Dynamics,105,0.97,low,Verse
+louder please,Volume up,55,0.36,mid,Chorus
+louder please,Volume up,93,0.08,low,Chorus
+louder please,Volume up,44,0.4,low,Chorus
+louder please,Volume up,72,0.15,low,Bridge
+louder please,Volume up,146,0.33,high,Verse
+louder please,Volume up,119,0.36,high,Bridge
+louder please,Volume up,170,0.2,high,Bridge
+louder please,Volume up,97,0.36,low,Verse
+louder please,Volume up,167,0.15,low,Chorus
+louder please,Volume up,169,0.28,high,Chorus
+move up,Go up,43,0.43,mid,Verse
+move up,Go up,93,0.93,high,Verse
+move up,Go up,104,0.02,mid,Verse
+move up,Go up,75,0.58,mid,Verse
+move up,Go up,83,0.59,mid,Verse
+move up,Go up,80,0.44,high,Verse
+move up,Go up,154,0.03,low,Verse
+move up,Go up,52,0.93,low,Verse
+move up,Go up,52,0.18,low,Verse
+move up,Go up,40,0.25,low,Verse
+move up,Increase tempo,72,0.99,high,Bridge
+move up,Increase tempo,83,0.74,low,Chorus
+move up,Increase tempo,62,0.65,mid,Chorus
+move up,Increase tempo,80,0.84,high,Bridge
+move up,Increase tempo,77,0.7,mid,Bridge
+move up,Increase tempo,48,0.36,low,Verse
+move up,Increase tempo,74,0.8,mid,Chorus
+move up,Increase tempo,40,0.48,low,Bridge
+move up,Increase tempo,84,0.02,mid,Verse
+move up,Increase tempo,79,0.34,low,Bridge
+move up,High Dynamics,84,0.72,low,Chorus
+move up,High Dynamics,58,0.36,low,Verse
+move up,High Dynamics,125,0.49,low,Chorus
+move up,High Dynamics,103,0.78,low,Bridge
+move up,High Dynamics,60,0.78,low,Chorus
+move up,High Dynamics,59,0.49,low,Bridge
+move up,High Dynamics,126,0.39,low,Chorus
+move up,High Dynamics,103,0.14,low,Verse
+move up,High Dynamics,49,0.59,low,Chorus
+move up,High Dynamics,40,0.54,low,Bridge
+go up,Go up,129,0.42,high,Verse
+go up,Go up,46,0.84,mid,Verse
+go up,Go up,172,0.32,low,Verse
+go up,Go up,121,0.68,mid,Verse
+go up,Go up,179,0.72,low,Verse
+go up,Go up,121,0.51,high,Verse
+go up,Go up,163,0.53,mid,Verse
+go up,Go up,73,0.71,high,Verse
+go up,Go up,133,0.02,low,Verse
+go up,Go up,48,0.07,mid,Verse
+go up,Increase tempo,86,0.86,high,Verse
+go up,Increase tempo,78,0.44,low,Bridge
+go up,Increase tempo,63,0.48,high,Chorus
+go up,Increase tempo,70,0.18,low,Chorus
+go up,Increase tempo,65,0.67,low,Bridge
+go up,Increase tempo,47,0.29,low,Chorus
+go up,Increase tempo,54,0.47,mid,Bridge
+go up,Increase tempo,89,0.93,mid,Chorus
+go up,Increase tempo,42,0.57,low,Verse
+go up,Increase tempo,54,0.88,high,Verse
+go up,High Dynamics,124,0.16,low,Chorus
+go up,High Dynamics,177,0.87,low,Chorus
+go up,High Dynamics,114,0.19,low,Bridge
+go up,High Dynamics,43,0.72,low,Bridge
+go up,High Dynamics,76,0.36,low,Verse
+go up,High Dynamics,147,0.47,low,Verse
+go up,High Dynamics,96,0.53,low,Bridge
+go up,High Dynamics,122,0.06,low,Bridge
+go up,High Dynamics,176,0.69,low,Chorus
+go up,High Dynamics,54,0.61,low,Verse
+step up,Go up,55,0.2,low,Verse
+step up,Go up,99,0.02,high,Verse
+step up,Go up,60,0.54,mid,Verse
+step up,Go up,40,0.52,low,Verse
+step up,Go up,60,0.36,low,Verse
+step up,Go up,88,0.65,high,Verse
+step up,Go up,147,0.14,high,Verse
+step up,Go up,125,0.32,high,Verse
+step up,Go up,136,0.17,high,Verse
+step up,Go up,108,0.12,high,Verse
+step up,Increase tempo,87,0.06,mid,Verse
+step up,Increase tempo,73,0.58,low,Chorus
+step up,Increase tempo,54,0.37,low,Chorus
+step up,Increase tempo,63,0.53,low,Bridge
+step up,Increase tempo,77,0.7,mid,Chorus
+step up,Increase tempo,72,0.32,mid,Bridge
+step up,Increase tempo,80,0.23,mid,Chorus
+step up,Increase tempo,80,0.63,mid,Verse
+step up,Increase tempo,65,0.72,high,Bridge
+step up,Increase tempo,87,0.31,low,Chorus
+step up,High Dynamics,72,0.71,low,Bridge
+step up,High Dynamics,178,0.79,low,Chorus
+step up,High Dynamics,160,0.78,low,Bridge
+step up,High Dynamics,92,0.67,low,Verse
+step up,High Dynamics,169,0.52,low,Chorus
+step up,High Dynamics,70,0.63,low,Bridge
+step up,High Dynamics,175,0.62,low,Bridge
+step up,High Dynamics,40,0.3,low,Chorus
+step up,High Dynamics,146,0.63,low,Chorus
+step up,High Dynamics,135,0.21,low,Verse
+move down,Go down,99,0.69,low,Chorus
+move down,Go down,47,0.28,low,Chorus
+move down,Go down,144,0.75,high,Chorus
+move down,Go down,64,0.78,mid,Chorus
+move down,Go down,135,0.87,high,Chorus
+move down,Go down,136,0.14,low,Chorus
+move down,Go down,155,0.58,mid,Chorus
+move down,Go down,70,0.07,low,Chorus
+move down,Go down,72,0.23,high,Chorus
+move down,Go down,174,0.76,mid,Chorus
+move down,Decrease tempo,131,0.54,mid,Chorus
+move down,Decrease tempo,120,0.65,high,Bridge
+move down,Decrease tempo,167,0.63,low,Verse
+move down,Decrease tempo,167,0.79,mid,Verse
+move down,Decrease tempo,136,0.06,mid,Chorus
+move down,Decrease tempo,157,0.39,low,Verse
+move down,Decrease tempo,139,0.64,mid,Chorus
+move down,Decrease tempo,138,0.92,high,Bridge
+move down,Decrease tempo,139,0.65,high,Bridge
+move down,Decrease tempo,142,0.66,low,Bridge
+move down,Low Dynamics,72,0.33,high,Bridge
+move down,Low Dynamics,128,0.89,high,Chorus
+move down,Low Dynamics,161,0.79,high,Verse
+move down,Low Dynamics,67,0.09,high,Verse
+move down,Low Dynamics,49,0.97,high,Verse
+move down,Low Dynamics,52,0.7,high,Verse
+move down,Low Dynamics,138,0.28,high,Chorus
+move down,Low Dynamics,173,0.38,high,Bridge
+move down,Low Dynamics,59,0.96,high,Chorus
+move down,Low Dynamics,69,0.46,high,Bridge
+go down,Go down,60,0.79,mid,Chorus
+go down,Go down,61,0.35,high,Chorus
+go down,Go down,78,0.25,high,Chorus
+go down,Go down,63,0.49,low,Chorus
+go down,Go down,155,0.55,high,Chorus
+go down,Go down,147,0.28,low,Chorus
+go down,Go down,153,0.68,mid,Chorus
+go down,Go down,145,0.05,mid,Chorus
+go down,Go down,65,0.73,mid,Chorus
+go down,Go down,56,0.14,high,Chorus
+go down,Decrease tempo,139,0.41,low,Verse
+go down,Decrease tempo,155,0.11,high,Chorus
+go down,Decrease tempo,120,0.51,low,Chorus
+go down,Decrease tempo,172,0.94,high,Verse
+go down,Decrease tempo,171,0.39,mid,Bridge
+go down,Decrease tempo,136,0.83,mid,Chorus
+go down,Decrease tempo,143,0.5,low,Bridge
+go down,Decrease tempo,127,0.66,high,Chorus
+go down,Decrease tempo,160,0.89,mid,Chorus
+go down,Decrease tempo,158,0.09,high,Chorus
+go down,Low Dynamics,140,0.31,high,Chorus
+go down,Low Dynamics,112,0.52,high,Chorus
+go down,Low Dynamics,78,0.94,high,Chorus
+go down,Low Dynamics,96,0.16,high,Verse
+go down,Low Dynamics,55,0.19,high,Bridge
+go down,Low Dynamics,108,0.34,high,Bridge
+go down,Low Dynamics,131,0.02,high,Verse
+go down,Low Dynamics,173,0.13,high,Verse
+go down,Low Dynamics,152,0.99,high,Chorus
+go down,Low Dynamics,65,0.29,high,Chorus
+step down,Go down,169,0.42,high,Chorus
+step down,Go down,176,0.23,high,Chorus
+step down,Go down,165,0.32,low,Chorus
+step down,Go down,151,0.94,low,Chorus
+step down,Go down,52,0.84,mid,Chorus
+step down,Go down,162,0.62,high,Chorus
+step down,Go down,155,0.43,high,Chorus
+step down,Go down,41,0.68,high,Chorus
+step down,Go down,142,0.39,mid,Chorus
+step down,Go down,166,0.69,low,Chorus
+step down,Decrease tempo,123,0.63,low,Chorus
+step down,Decrease tempo,136,0.81,high,Verse
+step down,Decrease tempo,152,0.14,mid,Verse
+step down,Decrease tempo,134,0.68,mid,Bridge
+step down,Decrease tempo,121,0.64,low,Chorus
+step down,Decrease tempo,179,0.26,high,Verse
+step down,Decrease tempo,149,0.62,low,Chorus
+step down,Decrease tempo,178,0.0,mid,Bridge
+step down,Decrease tempo,166,0.64,low,Chorus
+step down,Decrease tempo,177,0.61,high,Verse
+step down,Low Dynamics,80,0.76,high,Verse
+step down,Low Dynamics,93,0.89,high,Chorus
+step down,Low Dynamics,42,0.45,high,Chorus
+step down,Low Dynamics,164,0.12,high,Chorus
+step down,Low Dynamics,145,0.8,high,Bridge
+step down,Low Dynamics,134,0.81,high,Chorus
+step down,Low Dynamics,90,0.89,high,Bridge
+step down,Low Dynamics,73,0.76,high,Chorus
+step down,Low Dynamics,132,0.87,high,Bridge
+step down,Low Dynamics,163,0.2,high,Chorus

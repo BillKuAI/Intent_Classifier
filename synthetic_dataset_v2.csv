@@ -1,0 +1,2501 @@
+Voice Input,Intent,Current Tempo,Current Volume,Current Dynamics,Current Song Structure
+hey Slower please right now,Decrease tempo,139,0.89,mid,Verse
+so give me me chord 1,Chord I,71,0.98,high,Bridge
+flat two chord now please,Chord bII,122,0.56,low,Chorus
+well Silence Piano thanks,Mute Piano,172,0.72,mid,Bridge
+um Play with more power please thanks,High Dynamics,114,0.64,low,Bridge
+yo Change the BPM 160,Set tempo to XXX BPM,160,0.71,low,Bridge
+yo One thanks,Chord I,68,0.91,high,Bridge
+yo 3 erm chord like now,Chord III,83,0.57,mid,Verse
+yo Go high on dynamics right now,High Dynamics,149,0.8,high,Chorus
+hey Disable the metronome please thanks,Click off,99,0.5,low,Chorus
+um give you know me chord 4 right now,Chord IV,116,0.58,low,Verse
+so Halt performance thanks,Stop playback,141,0.55,low,Bridge
+aaaalright band SHIFT ah DOWN please thanks,Go down,71,0.87,low,Chorus
+weeeeell go uh to chord four,Chord IV,106,0.43,low,Bridge
+heeey GO DOWN thanks,Go down,160,0.21,low,Bridge
+listen three erm chord now right now,Chord III,140,0.76,low,Bridge
+Play with erm moderate energy please thanks,Mid Dynamics,121,0.31,mid,Verse
+listen Move verse please thanks,Verse,140,0.58,high,Chorus
+aaaalright band Faster please thanks,Increase tempo,129,0.64,mid,Verse
+o-okay Balanced dynamics erm okay,Mid Dynamics,96,0.22,mid,Chorus
+okay Everyone in thanks,Band in,93,0.88,mid,Verse
+Freeze playback,Stop playback,67,0.43,high,Verse
+yo Let the drums execute,Resume drums,75,0.83,mid,Bridge
+alright band Let it breathe please thanks,Open up,109,0.85,low,Verse
+well mewt Acoustic Guitar okay,Mute Acoustic Guitar,72,0.78,low,Bridge
+so Unmute base right now,Resume Bass,79,0.6,high,Verse
+well Let the electric guitar run,Resume Electric Guitar,119,0.5,mid,Verse
+hey Cut the hmm base okay,Mute Bass,136,0.49,high,Verse
+okay okay Mute Electric Guitar right now,Mute Electric Guitar,101,0.93,high,Chorus
+uh hey one,Chord I,92,0.98,low,Bridge
+okay paths ou tokay,Mute Pads,155,0.42,mid,Verse
+listen Lower bpm please,Decrease tempo,169,0.56,high,Verse
+okay give uh me chord flat two please thanks,Chord bII,157,0.34,mid,Chorus
+play chord flat six,Chord bVI,151,0.78,mid,Chorus
+well Cut the bass okay,Mute Bass,76,0.72,mid,Chorus
+w-well uh Faster okay,Increase tempo,110,0.23,low,Chorus
+Ruuuun it you know back thanks,Repeat section,139,0.28,low,Verse
+weeell Minimum dynamics,Low Dynamics,80,0.94,high,Chorus
+s-so Bass in uh again right now,Resume Bass,134,0.22,mid,Verse
+Disable the metronome,Click off,118,0.83,low,Verse
+listen No pads okay,Mute Pads,141,0.95,mid,Verse
+well PLAY WITH MODERATE ENERGY okay,Mid Dynamics,117,0.41,high,Verse
+well run with more power thanks,High Dynamics,162,0.22,mid,Chorus
+um play uh chord flat 5 right now,Chord bV,168,0.31,low,Chorus
+okay Mute bass okay,Mute Bass,140,0.42,high,Verse
+oooookay Grow the osund,Build up,147,0.81,low,Verse
+Climb up thanks,Go up,177,0.23,low,Verse
+so Play with moderate energy rightnow,Mid Dynamics,104,0.86,mid,Bridge
+yo DISABLE THE METRONOME right now,Click off,84,0.43,high,Chorus
+um Piano return right now,Resume Piano,90,0.95,low,Verse
+hey Set high dynamics please thanks,High Dynamics,96,0.99,mid,Verse
+um play chord six please thanks,Chord VI,150,0.91,low,Bridge
+yo Move to the like verse tanks,Verse,116,0.82,low,Chorus
+alright band Let it breathe oaky,Open up,105,0.28,high,Bridge
+um Silence Piano please thanks,Mute Piano,60,0.39,high,Verse
+weeeell Play the you know fiirst,Verse,160,0.32,high,Verse
+"the Piano, Cut",Mute Piano,147,0.36,high,Verse
+yo bass erm off okay,Mute Bass,154,0.98,mid,Chorus
+u-uuuuum BRING BACK DRUMS erm please thanks,Resume drums,173,0.38,low,Verse
+oookay Play the course okay,Chorus,141,0.3,low,Chorus
+liiiisten seven ah chord now please,Chord VII,152,0.36,mid,Bridge
+well execute chord four thanks,Chord IV,146,0.79,high,Verse
+um get back erm to drums plase,Resume drums,128,0.52,high,Bridge
+listen kill base thanks,Mute Bass,119,0.73,low,Bridge
+listn Piano again,Resume Piano,176,0.22,high,Chorus
+Meeeeedium dynamics okay,Mid Dynamics,136,0.28,high,Verse
+so flat three thanks,Chord bIII,60,0.68,high,Verse
+so seven chord now please thanks,Chord VII,157,0.57,mid,Bridge
+heeeey play chord 5 right now,Chord V,140,0.86,low,Verse
+okay four okay,Chord IV,88,0.62,high,Chorus
+um goo to chord 7 please,Chord VII,151,0.53,mid,Verse
+hey Piano off right now now,Mute Piano,111,0.72,high,Bridge
+hey No pads thanks,Mute Pads,124,0.39,low,Bridge
+listen go to chord flat three thanks,Chord bIII,158,0.28,high,Verse
+so Let acoustic guitar perform please,Resume Acoustic Guitar,103,0.86,low,Verse
+so base off please,Mute Bass,77,0.94,mid,Verse
+um Go uh uh bridge,Bridge,129,0.29,low,Chorus
+alright band Can you flip up the sound? right now,Volume up,66,0.34,high,Verse
+yo Let the the drums run please thanks,Resume drums,122,0.51,high,Bridge
+yooo base off okay,Mute Bass,121,0.9,high,Bridge
+hey Set high dynamics right noow,High Dynamics,119,0.39,low,Verse
+listen Cut the strings,Mute Strings,129,0.53,low,Verse
+yo Make it louder please,Volume up,172,0.28,mid,Verse
+um pla chord five please thanks,Chord V,66,0.94,high,Verse
+um go to chord five right now,Chord V,156,0.98,high,Verse
+uuum switch to chord four right now,Chord IV,154,0.71,mid,Bridge
+hey perform chord two thanks,Chord II,159,0.61,mid,Bridge
+alright band go to chord flat 6 okay,Chord bVI,115,0.51,high,Chorus
+yo Silence strings right now now,Mute Strings,67,0.58,low,Verse
+so Let the pads play thanks,Resume Pads,88,0.49,mid,Chorus
+alright band  give me chord two okay,Chord II,112,0.75,mid,Verse
+well Drums out right now,Mute Drums,174,0.93,high,Chorus
+so give hmm me chord 3 please thanks,Chord III,115,0.88,mid,Chorus
+listen bring in like intensity,Build up,157,0.63,high,Chorus
+hey Increase the bpm right now,Increase tempo,81,0.36,high,Chorus
+um switch to chord erm one right now,Chord I,164,0.31,high,Chorus
+alright band Go down,Go down,135,0.27,high,Chorus
+okay seven seven erm chord now right now,Chord VII,76,0.97,low,Bridge
+alright band Let the paths play right now,Resume Pads,113,0.84,high,Bridge
+hey enable the clique,Click on,90,0.67,low,Verse
+listen Let the like piano run right now,Resume Piano,80,0.65,low,Verse
+Play with moderate energy okay,Mid Dynamics,116,0.62,high,Bridge
+alright band Seven chord now,Chord VII,122,0.68,mid,Verse
+um go chord seven thanks,Chord VII,74,0.29,high,Verse
+okay Let the acoustic guitar run,Resume Acoustic Guitar,148,0.82,mid,Verse
+um Widen the sound right now,Open up,100,0.92,high,Bridge
+hey Lower down,Go down,156,0.45,mid,Verse
+well Play bridge part please thanks,Bridge,77,0.95,mid,Chorus
+y-yo two,Chord II,75,0.64,high,Bridge
+hey seven please,Chord VII,154,0.58,low,Chorus
+e-erm alright band Intensify okay,Build up,60,0.96,high,Chorus
+yo Go hmm to verse please thanks,Verse,162,0.71,low,Verse
+well Let Let the acoustic guitar run thanks,Resume Acoustic Guitar,63,0.21,high,Verse
+listen Unmute bass thanks,Resume Bass,159,0.44,high,Chorus
+erm so No base right now,Mute Bass,61,0.93,low,Bridge
+alright band switch chord three right now,Chord III,73,1.0,low,Bridge
+alright band give me chord on eokay,Chord I,154,0.29,high,Chorus
+yo ensemble in in thanks,Band in,140,0.72,mid,Verse
+Let it open please thanks,Open up,164,0.39,low,Chorus
+alright band Let's go he chorus thanks,Chorus,153,0.36,low,Bridge
+welll Cut the drums okay,Mute Drums,170,0.2,low,Verse
+well Set hmm song to 133 BPM thanks,Set tempo to XXX BPM,133,0.84,high,Verse
+listenDrums out please thanks,Mute Drums,89,0.84,low,Bridge
+listen play erm chrd chord 7 please,Chord VII,153,0.76,high,Bridge
+s-so Resume drums,Resume drums,115,0.3,low,Bridge
+alright band Start electric guitar right now,Resume Electric Guitar,150,0.7,low,Bridge
+listen Bring back bass bass please thanks,Resume Bass,158,0.35,high,Verse
+uh so silence paths please,Mute Pads,145,0.98,high,Chorus
+well Resume uh electric guitar okay,Resume Electric Guitar,68,0.23,mid,Verse
+6 pleas ethanks,Chord VI,145,0.34,mid,Verse
+listen give me chord 3 right now,Chord III,105,0.57,high,Chorus
+listen give me chord three thanks,Chord III,137,0.66,mid,Verse
+hey Strings off thanks,Mute Strings,125,0.66,low,Chorus
+sooo GIVE ERM MECHORD ONE,Chord I,138,0.95,low,Verse
+hey Start bass thanks,Resume Bass,143,0.58,mid,Verse
+okay perform verse part thanks,Verse,76,0.42,low,Verse
+so Step up thanks,Go up,155,0.71,mid,Bridge
+okay Bring back pads please thanks,Resume Pads,109,0.37,high,Chorus
+aaaalright band Step up thanks,Go up,171,0.53,low,Chorus
+alright band Bring back acoustic guitar,Resume Acoustic Guitar,87,0.66,mid,Chorus
+SOFTER DYNAMICS thanks,Low Dynamics,126,0.72,mid,Chorus
+listen Silence bass okay,Mute Bass,155,0.64,low,Chorus
+ah listen Let like piano play thanks,Resume Piano,123,0.61,mid,Bridge
+okay switch to chord chord two right now,Chord II,167,0.94,high,Chorus
+well switch to chord 2 right now,Chord II,92,0.45,high,Chorus
+yo 5 right now,Chord V,119,0.29,low,Verse
+well go chord flat 6 please thanks,Chord bVI,159,0.42,low,Chorus
+N-No uh Acoustic Guitar right now,Mute Acoustic Guitar,80,0.45,low,Bridge
+well play chord flat seven right now,Chord bVII,112,0.89,high,Chorus
+"the Piano, Cut thanks",Mute Piano,78,0.68,high,Verse
+alright band Electric guitar uh in again,Resume Electric Guitar,120,1.0,high,Chorus
+hey three,Chord III,97,0.75,low,Bridge
+umflat 3 thanks,Chord bIII,172,0.21,mid,Bridge
+hey hey Back to uh playback please thanks,Resume playback,123,0.33,high,Verse
+okay Unmute pads,Resume Pads,171,0.64,high,Verse
+um five erm chord now please thanks,Chord V,179,0.31,mid,Chorus
+well five please,Chord V,99,0.8,low,Verse
+uuuuum Start drums thanks,Resume drums,116,0.32,low,Verse
+listen STRINGS OFF erm thanks,Mute Strings,173,0.39,low,Verse
+um Silence drums right now,Mute Drums,119,0.67,high,Chorus
+Turn it up right now,Volume up,92,0.87,low,Bridge
+listen Move down please,Go down,138,0.74,high,Bridge
+okay Go up please,Go up,147,0.63,mid,Bridge
+listen Acoustic Guitar off please,Mute Acoustic Guitar,162,0.59,mid,Bridge
+sooo go like chord 1 please thanks,Chord I,104,0.93,mid,Verse
+okay okay Set low erm dynamics,Low Dynamics,162,0.47,mid,Chorus
+um switch to chord five okay,Chord V,122,0.52,low,Bridge
+switch to chord 7,Chord VII,136,0.34,low,Chorus
+okay Silence bass please,Mute Bass,91,0.94,low,Bridge
+okay base in again,Resume Bass,97,0.68,mid,Verse
+listen Bring erm ack pads please thanks,Resume Pads,80,0.71,high,Bridge
+alight band Full band in thanks,Band in,135,0.58,high,Bridge
+Intensify right now,Build up,122,0.97,high,Chorus
+three,Chord III,164,0.29,mid,Bridge
+a-alright band flat five please thanks,Chord bV,138,0.72,mid,Chorus
+switch off click please,Click off,179,0.43,high,Bridge
+well Deactivate the metronome,Click off,137,0.3,mid,Verse
+well Reduce tthe hmm volume thanks,Volume down,154,0.59,high,Bridge
+hey flat six please,Chord bVI,99,0.53,high,Verse
+so switch chord 4 right now,Chord IV,70,0.64,mid,Bridge
+hey paths off please thanks,Mute Pads,113,0.23,high,Verse
+s-sooooo Piano off please thanks,Mute Piano,65,0.29,high,Bridge
+yooo flat three choord now,Chord bIII,139,0.89,high,Bridge
+yo 2 please thanks,Chord II,156,0.24,high,Verse
+so Can we go slower? thanks,Decrease tempo,88,0.2,high,Bridge
+listen Bring erm back piano okay,Resume Piano,141,0.22,high,Chorus
+hey go to chord you know one please thanks,Chord I,133,0.39,high,Chorus
+listen switch to chord flat six,Chord bVI,102,0.88,high,Verse
+um switch to chord flat two thanks,Chord bII,114,0.42,mid,Chorus
+go ot uh chord 6 please thanks,Chord VI,82,0.27,high,Chorus
+okay Unmute bass please thanks,Resume Bass,111,1.0,high,Chorus
+um DRUMS OUT please,Mute Drums,109,0.31,low,Chorus
+um Go back right now,Repeat section,163,0.68,high,Verse
+alright band Start strings thanks,Resume Strings,170,0.6,mid,Verse
+o-okay Decrease the speed,Decrease tempo,69,0.36,low,Chorus
+well Make it it louder okay,Volume up,114,0.71,high,Chorus
+well Bass like again thanks,Resume Bass,167,0.8,high,Chorus
+listen Strong energy please,High Dynamics,94,0.92,mid,Verse
+yo Standard dynamics right now,Mid Dynamics,167,0.62,high,Bridge
+hey give me chord two thanks,Chord II,131,0.72,low,Verse
+okay give me chord flat six please thanks,Chord bVI,96,0.32,low,Chorus
+okay play chord six thanks,Chord VI,94,0.65,low,Bridge
+um Minimum dynamics,Low Dynamics,136,0.58,mid,Bridge
+so Let uh the ensemble play right now,Band in,141,0.85,high,Bridge
+hey Pads oout,Mute Pads,116,0.65,low,Verse
+listen Decrease the bpm please thanks,Decrease tempo,139,0.96,high,Chorus
+listen seven please thanks,Chord VII,76,0.97,low,Bridge
+Decrease thhe tempo,Decrease tempo,64,0.4,mid,Verse
+so All thanks,Band in,91,0.45,mid,Verse
+listen Set the song to 73 bpm thanks,Set tempo to XXX BPM,73,0.51,high,Verse
+hey flat seven chord now thaanks,Chord bVII,114,0.44,low,Chorus
+alright band Bring back strings okay,Resume Strings,110,0.2,low,Verse
+listen paths return thanks,Resume Pads,79,0.61,low,Verse
+uuuuum Resume erm electric guitar thanks,Resume Electric Guitar,100,0.55,mid,Bridge
+so Unmute bass,Resume Bass,124,0.46,low,Chorus
+S-Strings off okay,Mute Strings,118,0.75,mid,Verse
+okay Give me you know chord two thanks,Chord II,89,0.24,high,Chorus
+okay Bass return,Resume Bass,146,0.32,mid,Verse
+Mute bass right now,Mute Bass,62,0.21,high,Bridge
+listen Let's do this one more time right now,Repeat section,63,0.29,high,Chorus
+alright band Bring back acoustic guitar right now,Resume Acoustic Guitar,70,0.67,mid,Bridge
+yo 5 please,Chord V,60,0.88,mid,Chorus
+hey Bring erm back bass okay,Resume Bass,168,0.88,high,Verse
+aaaaalright band Silence strings okay,Mute Strings,171,0.56,high,Chorus
+well go to chord flat seven please thanks,Chord bVII,69,0.85,mid,Verse
+hey No bass right now,Mute Bass,156,0.68,low,Verse
+well PIANO ERM AGAIN please thanks,Resume Piano,136,0.26,low,Bridge
+um Less erm volume please,Volume down,101,0.22,high,Verse
+okay erm Grow you know sound okay,Build up,162,0.79,high,Bridge
+um Mute base,Mute Bass,167,0.68,low,Verse
+run chord 3 okay,Chord III,141,0.34,high,Bridge
+hey Resume electric guitar thaks,Resume Electric Guitar,180,0.2,high,Verse
+yo Middle intensity thanks,Mid Dynamics,129,0.3,mid,Chorus
+listne play chord flat seven thanks,Chord bVII,166,0.63,low,Chorus
+yo Let's do it erm one more time please,Repeat section,147,0.68,low,Verse
+okay deactivate ah drums okay,Mute Drums,140,0.87,low,Verse
+yo Put speed at seventy-eight,Set tempo to XXX BPM,78,0.9,low,Bridge
+well Cut strings strings thanks,Mute Strings,133,0.64,mid,Chorus
+um flat 3 chord onw okay,Chord bIII,124,0.65,high,Verse
+so flat 3 chord uh now right now,Chord bIII,178,0.54,high,Chorus
+so Turn on the click thanks,Click on,64,0.62,high,Chorus
+yooooo Pads return please thanks,Resume Pads,71,0.91,mid,Chorus
+alright band Bridge now right now,Bridge,116,0.97,low,Verse
+listen Again right now,Repeat section,84,0.89,high,Bridge
+well Silence strings right now,Mute Strings,101,0.79,mid,Chorus
+alright band switch to chord six,Chord VI,105,0.61,low,Bridge
+Grow sound please thanks,Build up,124,0.66,high,Chorus
+so Slower please okay,Decrease tempo,169,0.89,high,Bridge
+um um Resume electric guitar right now,Resume Electric Guitar,60,0.79,low,Chorus
+alright band Lower the ah like volume,Volume down,178,0.5,high,Bridge
+go chord seven please,Chord VII,136,0.46,mid,Chorus
+okay Move up,Go up,130,0.53,low,Chorus
+Softly thanks,Low Dynamics,121,0.36,mid,Chorus
+switch off Piano right now,Mute Piano,107,0.3,low,Verse
+so Cut Cut bass,Mute Bass,65,0.96,mid,Bridge
+um Silence strings please thanks,Mute Strings,71,0.8,mid,Bridge
+s-so Silence Electric Guitar right now,Mute Electric Guitar,117,0.35,low,Chorus
+yo Resume piano thanks,Resume Piano,116,0.41,low,Verse
+yo Raise volume right now,Volume up,70,0.72,high,Bridge
+h-hey Electric guitar return right now,Resume Electric Guitar,73,0.4,low,Verse
+weeell base out please,Mute Bass,96,0.92,high,Verse
+well Let the band play thanks,Band in,178,0.96,mid,Verse
+hey continue ah paths,Resume Pads,173,0.64,low,Chorus
+hey Slower please okay,Decrease tempo,162,0.69,mid,Chorus
+listen Bring back erm piano,Resume Piano,69,0.33,low,Verse
+listen flat six please thanks,Chord bVI,130,0.79,high,Verse
+alright band five please thanks,Chord V,161,0.81,mid,Verse
+listen PLAY CHORD THREE,Chord III,85,0.95,mid,Verse
+s oHold it there,Stop playback,147,0.41,low,Verse
+okay switch to chord five thanks,Chord V,81,0.53,low,Chorus
+h-hey LE'TS DO IT ONE MORE TIME please thanks,Repeat section,166,0.88,high,Chorus
+okay six chord like now right now,Chord VI,101,0.62,high,Verse
+hey Silence Acoustic Guitar,Mute Acoustic Guitar,95,0.95,low,Verse
+Execute chord six okay,Chord VI,154,0.61,low,Chorus
+okay Start bass riight now,Resume Bass,107,0.55,mid,Chorus
+hey Start uh the chorus section right now,Chorus,75,0.96,low,Chorus
+yo go chord 5 thanks,Chord V,77,0.64,low,Bridge
+Keep playing okay,Resume playback,90,0.22,mid,Verse
+alright band Play bridge part thanks,Bridge,60,0.69,low,Verse
+listen Bass return okay,Resume Bass,108,0.63,mid,Verse
+okay go to chord five thanks,Chord V,77,0.79,high,Chorus
+yoooo Unmtue acoustic erm guitar okay,Resume Acoustic Guitar,78,0.94,high,Chorus
+um Set mid dynamics okay,Mid Dynamics,172,0.84,mid,Chorus
+okay Go down please thanks,Go down,150,0.83,high,Verse
+listen Unpause the song thanks,Resume playback,124,0.71,mid,Bridge
+hey Raise the level,Volume up,180,0.42,high,Verse
+um Start strings oay,Resume Strings,156,0.32,low,Bridge
+alright band Move down right now,Go down,107,0.94,mid,Verse
+okay Unmute pads thanks,Resume Pads,147,0.73,mid,Chorus
+yo Go up okay,Go up,117,0.96,mid,Chorus
+okay Medium dynamics right now,Mid Dynamics,70,0.88,high,Chorus
+yo Drop the volume thanks,Volume down,114,0.91,high,Bridge
+alright band Drums off please,Mute Drums,114,0.73,mid,Verse
+so so disable base please thanks,Mute Bass,174,0.49,high,Bridge
+Striiiiings hmm in again please thanks,Resume Strings,168,0.78,mid,Chorus
+so Unmute electric uh guitar,Resume Electric Guitar,169,0.54,low,Chorus
+alright erm band Strings again right now,Resume Strings,144,0.55,mid,Verse
+yo Let's uh go to the first thanks,Verse,71,0.73,low,Chorus
+well switch to chord 2 okay,Chord II,96,0.46,low,Bridge
+soooo Keep plyaing,Resume playback,154,0.89,high,Verse
+um flat seven seven chord now,Chord bVII,80,0.42,low,Bridge
+um Go Go to chorus right now,Chorus,94,0.74,high,Bridge
+well gve me chord two okay,Chord II,176,0.76,mid,Bridge
+M-Metronome on right now,Click on,133,0.4,low,Chorus
+um Increase the tempo please thanks,Increase tempo,146,0.52,high,Chorus
+os switch chord one thanks,Chord I,62,0.52,high,Bridge
+Metronome off thanks,Click off,103,0.95,mid,Bridge
+so give me chord flat six right now,Chord bVI,98,0.64,high,Chorus
+ah Let they ou know drums execute thanks,Resume drums,158,0.4,mid,Chorus
+listen go to chord flat seven thanks,Chord bVII,171,0.87,high,Bridge
+hey More loudness please please,Volume up,180,0.81,high,Verse
+so Let the acousticg uitar play right now,Resume Acoustic Guitar,115,0.39,mid,Chorus
+listen Step down thanks,Go down,96,0.67,low,Chorus
+Pads in again right now,Resume Pads,86,0.85,low,Bridge
+okay MEDIUM DYNAMICS please thanks,Mid Dynamics,104,0.47,low,Chorus
+well play like chord four please thanks,Chord IV,161,0.31,high,Bridge
+yo Go up thanks,Go up,73,1.0,mid,Verse
+well Unpause the song thanks,Resume playback,78,0.54,mid,Chorus
+g-go chodr six okay,Chord VI,95,0.26,high,Bridge
+um course now please,Chorus,155,0.42,mid,Bridge
+o-okay okay Pause the song thanks,Stop playback,114,0.87,low,Chorus
+well Play it again right now,Repeat section,111,0.64,low,Chorus
+heeeeey Cut the drums please,Mute Drums,156,0.99,mid,Verse
+yo ensemble in please,Band in,122,0.28,high,Bridge
+hey Play verse part please thanks,Verse,98,0.57,low,Verse
+o-okay Bring Bring back pads right now,Resume Pads,66,0.74,high,Chorus
+Acoustic Guitar out thanks,Mute Acoustic Guitar,142,0.86,high,Bridge
+aright band Pads in again okay,Resume Pads,98,0.8,high,Bridge
+Move the bridge right now,Bridge,86,0.32,high,Chorus
+okay go to chord six right now,Chord VI,71,0.32,low,Chorus
+aaaaalright band cut drums please,Mute Drums,121,0.2,low,Verse
+so Unmute drums okay,Resume drums,153,0.23,mid,Chorus
+okay flat three chord now,Chord bIII,101,0.32,low,Verse
+a-alright band give me chord flat six okay,Chord bVI,159,0.63,mid,Bridge
+alright band erm Set speed to 111 BPM right now,Set tempo to XXX BPM,111,0.79,mid,Chorus
+alright band disable the pads okay,Mute Pads,151,0.6,mid,Bridge
+listen falt two,Chord bII,97,0.38,mid,Chorus
+so Carry on thanks,Resume playback,150,0.3,high,Verse
+um Silence Acoustic Guitar thanks,Mute Acoustic Guitar,79,0.86,low,Verse
+so Let the strings execute thanks,Resume Strings,179,0.31,high,Chorus
+uuum Go back,Repeat section,171,0.9,mid,Bridge
+yo put the click track off,Click off,165,0.35,mid,Verse
+alright band Let the acoustic guitar execute thanks,Resume Acoustic Guitar,174,0.79,low,Verse
+listen Balanced dynamics right now,Mid Dynamics,126,0.86,mid,Bridge
+hey continue bass please,Resume Bass,124,0.68,low,Chorus
+Let the acoustic guitarp lay okay,Resume Acoustic Guitar,91,0.53,low,Bridge
+hey Slower please thanks,Decrease tempo,102,0.51,mid,Bridge
+alright band MUTE PADS thanks,Mute Pads,123,0.45,mid,Chorus
+okay Crescendo,Build up,162,0.2,low,Verse
+um Carry on please thanks,Resume playback,168,0.72,high,Verse
+well go erm to chord five righ now,Chord V,71,0.58,mid,Bridge
+so seven thanks,Chord VII,67,0.37,mid,Chorus
+ilsten Bring back bass thanks,Resume Bass,96,0.37,high,Bridge
+ooookay Decrease the speed thanks,Decrease tempo,85,0.54,mid,Verse
+okay Speed up the tempo please thanks,Increase tempo,138,0.46,high,Chorus
+well Silence uh Electric Guitar,Mute Electric Guitar,66,0.49,mid,Verse
+listen switch uh to chord seven right now,Chord VII,110,0.91,low,Verse
+um seven chord now okay,Chord VII,72,0.29,low,Verse
+Let the bass play right now,Resume Bass,109,0.88,low,Bridge
+okay play like chord flat 3 thanks,Chord bIII,159,0.62,low,Bridge
+okay carry on with drums okay,Resume drums,85,0.46,mid,Chorus
+well flip the click right now,Click on,129,0.84,high,Verse
+alright band go chord hmm four thanks,Chord IV,99,0.59,mid,Verse
+flip flip the click track off,Click off,106,0.52,high,Chorus
+so Resume acoustci uh guitar please,Resume Acoustic Guitar,139,0.35,low,Bridge
+hey Slower please,Decrease tempo,164,0.67,mid,Chorus
+well Let it you know breathe okay,Open up,113,0.71,mid,Chorus
+um seven hmm chord now,Chord VII,172,0.51,high,Verse
+well No pads please,Mute Pads,177,0.57,mid,Verse
+hey Gradually increase thanks,Build up,127,0.46,high,Chorus
+listen crank up up tempo,Increase tempo,124,0.33,low,Chorus
+okay go to chord flat 2,Chord bII,107,0.37,high,Chorus
+yo flat ah 3 chord now right now,Chord bIII,124,0.86,low,Bridge
+um give me chord seven please thanks,Chord VII,132,0.74,high,Verse
+um Intensify please thanks,Build up,162,0.94,mid,Bridge
+oookkay Softly,Low Dynamics,60,0.23,high,Bridge
+listen switch to you know chord flat seven thanks,Chord bVII,70,0.79,low,Verse
+um give me chord flat six thanks,Chord bVI,120,0.57,mid,Verse
+listen Balanced dynamics thanks,Mid Dynamics,173,0.9,low,Bridge
+so Piano out right now,Mute Piano,128,0.42,high,Verse
+Unmute drums,Resume drums,78,0.63,mid,Verse
+yo flip off the click please thanks,Click off,176,0.88,high,Verse
+okay switch chord seven please,Chord VII,176,0.5,high,Verse
+alright band Decrease the bpm,Decrease tempo,158,0.59,low,Chorus
+Drop down please,Go down,148,0.54,mid,Bridge
+s-soooo silence Piano please,Mute Piano,110,0.29,high,Bridge
+Freeeeeze playback please,Stop playback,68,0.44,low,Bridge
+o-okay run chord six,Chord VI,62,0.62,mid,Chorus
+listen Let the drums play thanks,Resume drums,130,0.73,low,Verse
+hey Piano out right now,Mute Piano,134,0.23,mid,Chorus
+liiisten freeze the uh clique please thanks,Click off,172,0.31,low,Chorus
+listen Go back uh okay,Repeat section,101,0.28,mid,Bridge
+alright band Continue playing okay,Resume playback,87,0.98,high,Verse
+well Can we go faster?,Increase tempo,138,0.9,high,Chorus
+so No Electric Guitar,Mute Electric Guitar,76,0.23,mid,Verse
+alright band More intensity thanks,High Dynamics,180,0.97,mid,Verse
+listen Carry on,Resume playback,125,0.92,low,Chorus
+alright band Adjust uh speedo ne hundred and seventy-three beats per minute please,Set tempo to XXX BPM,173,0.87,high,Verse
+ah silence drums okay,Mute Drums,60,0.32,high,Bridge
+Set high dynamics okay,High Dynamics,170,0.65,high,Chorus
+hhey four thanks,Chord IV,179,0.98,low,Verse
+a-ah bass out thanks,Mute Bass,82,0.43,low,Bridge
+yyo get back playback thanks,Resume playback,141,0.77,high,Chorus
+so PLAY CHORD 5 okay,Chord V,178,0.87,mid,Bridge
+listen GGo down,Go down,171,0.64,high,Chorus
+okay Strong energy,High Dynamics,168,0.98,mid,Bridge
+hey uh flat three please,Chord bIII,115,0.51,mid,Verse
+yo Silence Electric Guitar thanks,Mute Electric Guitar,107,0.27,high,Verse
+Balanced dynamics,Mid Dynamics,147,0.94,mid,Bridge
+so Go up okay,Go up,64,0.33,high,Verse
+alright band Drums off right now,Mute Drums,159,0.61,low,Chorus
+okay Turn clcik track on thanks,Click on,178,0.39,mid,Verse
+Silence Electric like Guitar,Mute Electric Guitar,172,0.36,low,Verse
+hey ah Standard dynamics okay,Mid Dynamics,170,0.63,mid,Chorus
+alright band give erm me chord erm 4 right now,Chord IV,121,0.69,high,Chorus
+um SWITCH CHORD FLAT 6 please,Chord bVI,174,0.48,low,Verse
+um Bring back acoustic guitar thanks,Resume Acoustic Guitar,109,0.96,mid,Bridge
+so Turn off the Piano please,Mute Piano,153,0.63,mid,Verse
+well Step up thanks,Go up,82,0.74,mid,Verse
+um UNMUTE DRUMSokay,Resume drums,87,0.78,high,Verse
+yo go to chord fflat 2 okay,Chord bII,152,0.29,low,Chorus
+okay Start electric guitar please thanks,Resume Electric Guitar,122,0.61,high,Chorus
+listen Drums off,Mute Drums,71,0.58,mid,Bridge
+hey Pads return okay,Resume Pads,68,0.67,low,Verse
+yo switch to chord flat two thanks,Chord bII,133,0.99,low,Verse
+yo Start acoustic guitar thanks,Resume Acoustic Guitar,168,0.58,high,Verse
+hey four chord now pplease thanks,Chord IV,147,0.83,mid,Bridge
+weeeell Start uh drums okay,Resume drums,137,0.88,high,Chorus
+um Turn uh off the bass please thanks,Mute Bass,112,0.74,mid,Bridge
+well Metronome off thakns,Click off,104,0.54,mid,Bridge
+hey N Piano okay,Mute Piano,65,0.57,high,Chorus
+um Pause the song right now,Stop playback,150,0.3,mid,Verse
+Cut the Piano please thanks,Mute Piano,73,0.92,high,Bridge
+No paths thanks,Mute Pads,73,0.96,high,Verse
+yo Silence drums,Mute Drums,107,0.62,low,Verse
+so six chord now okay,Chord VI,152,0.77,high,Verse
+aaaalright band flat three thanks,Chord bIII,155,0.32,mid,Chorus
+oooookay Silenec pads thanks,Mute Pads,97,0.3,high,Chorus
+listen flat five chord now please thanks,Chord bV,78,0.58,low,Verse
+okay switch uh to chord three okay,Chord III,150,0.85,low,Chorus
+well Unmute drums please,Resume drums,93,0.49,low,Verse
+u-um Let's do it erm one more time right now,Repeat section,116,0.51,high,Verse
+okay flat seven chord now right now,Chord bVII,81,0.42,low,Chorus
+yo Play he course right now,Chorus,113,0.44,high,Chorus
+give like me chord flat 7 please,Chord bVII,125,0.94,high,Chorus
+yo Let the electric guita rexecute okay,Resume Electric Guitar,137,0.89,mid,Bridge
+yo Let acoustic like guitar play thans,Resume Acoustic Guitar,113,0.93,high,Chorus
+yo 4 thanks,Chord IV,115,0.26,high,Verse
+um perform gently okay,Low Dynamics,116,0.53,mid,Chorus
+Balanced dynamics please,Mid Dynamics,126,0.87,high,Verse
+weeell give me you know chord flat 2 thanks,Chord bII,83,0.88,high,Bridge
+alright band Let the band plya thanks,Band in,165,0.91,low,Verse
+listen Start the chorus uh section,Chorus,150,0.69,low,Chorus
+yoStart the click okay,Click on,101,0.65,mid,Verse
+so Pause  playback thanks,Stop playback,87,0.25,low,Chorus
+yo Acctivate click okay,Click on,108,0.87,low,Bridge
+weeeeell Open sound please,Open up,149,0.85,low,Bridge
+yo Pads off okay,Mute Pads,170,0.31,low,Bridge
+Full band in,Band in,110,0.42,low,Chorus
+haaaaalt erm the lcick thanks,Click off,92,0.54,high,Chorus
+alright band give me chord one thanks,Chord I,153,0.82,high,Chorus
+um Piano out,Mute Piano,161,0.37,high,Verse
+run with moderate energy right now,Mid Dynamics,103,0.23,high,Verse
+okay Unpause the song please thanks,Resume playback,122,0.85,high,Verse
+yo Start the chorus section thanks,Chorus,100,0.5,high,Verse
+y-yo execute it you know again,Repeat section,83,0.53,mid,Chorus
+well well go to chord 2 please thanks,Chord II,123,0.75,mid,Verse
+so Everyone in thanks,Band in,109,0.52,low,Bridge
+um Go faster please,Increase tempo,180,0.8,high,Bridge
+alright band Decrease tempo please thanks,Decrease tempo,116,0.36,low,Verse
+um Start strings okay,Resume Strings,88,0.84,low,Verse
+listen switch to chord flat seven,Chord bVII,157,0.41,mid,Verse
+Go to verse verse thanks,Verse,93,0.96,low,Chorus
+okay Strings uh return please thanks,Resume Strings,87,0.88,mid,Chorus
+alright band kill paths right now,Mute Pads,70,0.71,low,Chorus
+alright band play chord three please thanks,Chord III,85,0.93,mid,Bridge
+um Strings out please,Mute Strings,68,0.24,low,Bridge
+so switch to chord flat six please,Chord bVI,97,0.7,mid,Bridge
+okay Go up thanks,Go up,74,0.95,high,Verse
+um go chord two thanks,Chord II,113,0.9,low,Chorus
+okay Full like band in thanks,Band in,65,0.8,high,Chorus
+so Turn off the drums,Mute Drums,74,0.39,low,Chorus
+hey Make it erm hmm wider okay,Open up,121,0.52,mid,Bridge
+um Go to chord erm 3 okay,Chord III,170,0.4,high,Bridge
+weeeeell Cu tthe drums please,Mute Drums,90,0.35,mid,Chorus
+alright band four please,Chord IV,176,0.78,high,Bridge
+Play bridge part right now,Bridge,107,0.71,mid,Chorus
+okay continue acoustic guitar please thanks,Resume Acoustic Guitar,179,0.28,mid,Chorus
+listen Climb up please,Go up,71,0.83,low,Chorus
+well Cut the erm Piano thanks,Mute Piano,178,0.91,high,Verse
+so Strings out,Mute Strings,85,0.69,mid,Verse
+alright band Intensify okay,Build up,160,0.22,mid,Verse
+well seven like chord now right now,Chord VII,98,0.6,mid,Chorus
+listen Set the speed at 102,Set tempo to XXX BPM,102,0.89,high,Verse
+um five koay,Chord V,110,0.24,high,Chorus
+weeell SWITCH TO CHORD FLAT THREE okay,Chord bIII,91,0.89,low,Bridge
+listen go to you know chord 2,Chord II,96,0.63,low,Chorus
+alright band three chord now right now,Chord III,89,0.38,mid,Verse
+so Acoustic Guitar off,Mute Acoustic Guitar,113,0.71,high,Chorus
+well go uh chord two,Chord II,124,0.58,low,Chorus
+um PUT TEMPO HMM 97 please thanks,Set tempo to XXX BPM,97,0.91,low,Bridge
+uuuum play chord flat 5,Chord bV,102,0.66,low,Verse
+hey paths off right now,Mute Pads,80,0.94,high,Bridge
+um Acoustic Guitar out thanks,Mute Acoustic Guitar,80,0.37,low,Verse
+listten Play it again okay,Repeat section,106,0.99,low,Verse
+hey Speed up the bpm okay,Increase tempo,76,0.86,high,Chorus
+um FASTER PLAESE okay,Increase tempo,64,0.91,mid,Verse
+hey Make it stronger thanks,Build up,123,0.77,mid,Chorus
+flat 2 right now,Chord bII,80,0.34,mid,Chorus
+so four chord like now okay,Chord IV,91,0.32,high,Verse
+um go hmm chord 4 okay,Chord IV,143,0.75,low,Chorus
+so go to ah chord flat six please thanks,Chord bVI,69,0.81,low,Verse
+alright band give me like chord flat three,Chord bIII,114,0.93,high,Verse
+so Drums off please thanks,Mute Drums,128,0.43,mid,Chorus
+so Cut the drums thanks,Mute Drums,113,0.7,mid,Bridge
+yo Start the hmm chorus section thanks,Chorus,143,0.74,mid,Bridge
+yo GO UP,Go up,150,0.53,mid,Chorus
+yo Make it slower,Decrease tempo,86,0.55,high,Bridge
+okay igve me chord three okay,Chord III,162,0.64,high,Verse
+yo go chord flat three,Chord bIII,117,0.6,low,Chorus
+okay go go chord flat2 please thanks,Chord bII,172,0.62,mid,Chorus
+hey Climb up,Go up,149,0.26,mid,Chorus
+listen Make it wider thanks,Open up,122,0.59,high,Chorus
+so Acoustic uh guitar return please,Resume Acoustic Guitar,176,0.56,mid,Verse
+uuuum Brin gback drums please thanks,Resume drums,77,0.2,low,Chorus
+um Drums hmm again please,Resume drums,153,0.79,high,Verse
+listen Halt the performance thanks,Stop playback,178,0.95,low,Bridge
+yo START ERM BRIDGE SECTION right now,Bridge,135,0.46,mid,Chorus
+heeeeey Turn off the base right now,Mute Bass,95,0.38,high,Verse
+go to chord fllat seven,Chord bVII,120,0.8,mid,Bridge
+hey ah Electric guitar off okay,Mute Electric Guitar,157,0.43,low,Chorus
+alright band Cut the strings thanks,Mute Strings,91,0.67,high,Bridge
+alright band Boost like volume please,Volume up,73,0.71,mid,Bridge
+um flat six,Chord bVI,172,0.36,mid,Chorus
+um Widen sound thanks,Open up,87,0.55,low,Verse
+well All in please,Band in,179,0.92,mid,Bridge
+um CLICK OFF,Click off,64,0.64,low,Verse
+yo Medium dynamics thanks,Mid Dynamics,121,0.71,mid,Chorus
+so Widen the sound thanks,Open up,157,0.46,mid,Chorus
+h-hey Move uh to the verse,Verse,82,0.88,high,Chorus
+lissten Change tempo to erm seventy-two BPM please thanks,Set tempo to XXX BPM,72,0.64,high,Verse
+uh um Boost volume please,Volume up,98,0.34,low,Chorus
+so give me chord six please,Chord VI,143,0.24,low,Bridge
+um Minimum dynamics thanks,Low Dynamics,62,0.88,low,Verse
+hey LET PIANO ah PLAY okay,Resume Piano,87,0.55,mid,Chorus
+alright band crank up the bpm thanks,Increase tempo,157,0.91,low,Verse
+well Go high on ynamics right now,High Dynamics,131,0.64,high,Bridge
+listen execute bridge part part,Bridge,84,0.73,low,Bridge
+yoooo Caryr on,Resume playback,176,0.6,high,Chorus
+um bass of right now,Mute Bass,117,0.49,high,Verse
+well play chord two please,Chord II,72,0.77,mid,Chorus
+alright band Make it like louder please thanks,Volume up,113,0.72,low,Chorus
+well Take it down please,Go down,123,0.77,high,Verse
+hey Make it like slower right now,Decrease tempo,117,0.68,high,Verse
+alright band Repeat thanks,Repeat section,164,0.56,low,Verse
+alright band Resume pads right now,Resume Pads,81,0.86,mid,Bridge
+um Bring back drums please thanks,Resume drums,133,0.21,high,Verse
+hey switch chordseven right now,Chord VII,175,0.21,high,Bridge
+okay go chord flat two ookay,Chord bII,83,0.98,high,Verse
+listen Maximum dynamics okay,High Dynamics,69,0.88,low,Chorus
+Meeetronome on,Click on,118,0.66,mid,Chorus
+yo Bridge now righ tnow,Bridge,149,0.26,high,Bridge
+alright band Let's do hmm this 1more time,Repeat section,123,0.61,mid,Chorus
+base OFF please thanks,Mute Bass,177,0.79,low,Chorus
+he Click off,Click off,105,0.57,low,Chorus
+um Start the clique okay,Click on,148,0.37,high,Bridge
+liiiiisten Gradually increase,Build up,84,0.39,high,Chorus
+oay Move down thanks,Go down,172,0.41,low,Bridge
+listen  Intensify okay okay,Build up,125,0.27,low,Bridge
+um Let it you know open,Open up,101,0.26,mid,Chorus
+l-liiiiisten flat three chord now right now,Chord bIII,76,0.47,low,Verse
+so 5 chord nw okay,Chord V,122,0.87,low,Chorus
+listen go chord four please,Chord IV,90,0.29,mid,Chorus
+yo six six chord now,Chord VI,119,0.31,low,Verse
+okay Again okay,Repeat section,76,0.43,low,Chorus
+alright band Go to chorus,Chorus,113,0.53,mid,Chorus
+Sileence pads thanks,Mute Pads,111,0.69,low,Verse
+yo Turn off the Piano thanks,Mute Piano,138,0.29,mid,Verse
+alright band Bring back bass okay,Resume Bass,100,0.52,mid,Bridge
+play chord flat 5 please,Chord bV,105,0.62,low,Chorus
+a-aaaalright band Play erm the chorus right now,Chorus,136,0.48,mid,Bridge
+hey Unmute pads right now,Resume Pads,72,0.83,high,Bridge
+hey Mute uh uh acoustic guitar,Mute Acoustic Guitar,178,0.81,mid,Bridge
+um Drums out please thanks,Mute Drums,155,0.71,low,Bridge
+alright band Everyone together right now,Band in,149,0.56,low,Bridge
+s-so Play with more power plesae thanks,High Dynamics,77,0.47,low,Bridge
+so Repeat right now,Repeat section,69,0.87,mid,Chorus
+um Mute Mute Acoustic Guitar okay,Mute Acoustic Guitar,118,0.98,low,Chorus
+so Turn it up thanks,Volume up,85,0.96,low,Bridge
+well paths out,Mute Pads,120,0.27,mid,Chorus
+yo Boost the level please,Volume up,148,0.98,mid,Bridge
+yo Pads off plase thanks,Mute Pads,121,0.89,low,Chorus
+listen Go to chorus right now,Chorus,110,0.51,high,Verse
+Piano return,Resume Piano,178,0.35,high,Verse
+alright band Resume playback thanks,Resume playback,108,0.36,mid,Bridge
+listen Make it wider,Open up,81,0.74,mid,Verse
+uuum Electric guitar in again,Resume Electric Guitar,108,0.77,mid,Chorus
+listen Let the bass play okay,Resume Bass,103,0.88,low,Chorus
+well Silence pads okay,Mute Pads,65,0.47,high,Bridge
+alright band Reduce uh the volume thanks,Volume down,119,0.3,high,Verse
+listen Widen sound please,Open up,101,0.85,low,Bridge
+o-okay Click on thanks,Click on,133,0.77,mid,Bridge
+alright band go to chord uh 1 right now,Chord I,119,0.33,mid,Verse
+hey Umute piano,Resume Piano,124,0.34,mid,Chorus
+um Muet uh Electric Guitar,Mute Electric Guitar,68,0.41,high,Verse
+so Drop the volume right now,Volume down,73,0.39,mid,Verse
+okay PLAY CHORDFLAT FIVE thanks,Chord bV,102,0.35,low,Bridge
+yooooo switch off the Piano please thanks,Mute Piano,106,0.47,mid,Verse
+okay Mute Acoustic Guitar,Mute Acoustic Guitar,133,0.36,low,Verse
+alright band switch you know chord flat 3 okay,Chord bIII,179,0.94,low,Chorus
+hey switch to chord four thanks,Chord IV,172,0.82,low,Verse
+alright band flat like three chord now right now,Chord bIII,162,0.92,low,Chorus
+well Let's go to verse thanks,Verse,146,0.45,high,Verse
+s-seeeeven thanks,Chord VII,71,1.0,mid,Bridge
+TURN IT ODWN,Volume down,93,0.23,mid,Bridge
+hey 3 chord now please,Chord III,156,0.68,mid,Bridge
+alright band Mute Electric Guitar okay,Mute Electric Guitar,150,0.53,low,Bridge
+okay Can you flip down the sound? please thanks,Volume down,114,0.41,high,Chorus
+weeeell five right now,Chord V,65,0.42,high,Bridge
+alright band go to chord chord flat seven please thanks,Chord bVII,111,0.46,high,Chorus
+listen Adjust speed hmm to one hundred and sixteen beats per minute thanks,Set tempo to XXX BPM,116,0.6,low,Verse
+sooooo Let's go uh bridge right now,Bridge,102,0.65,mid,Chorus
+so Unmtue hmm acoustic guitar okay,Resume Acoustic Guitar,176,0.98,low,Verse
+yo 3 thanks,Chord III,177,0.87,low,Verse
+yo switch chord seven erm please thanks,Chord VII,127,0.85,low,Verse
+listen Less intensity,Low Dynamics,91,0.94,high,Verse
+alright band No electric guitar please thanks,Mute Electric Guitar,106,0.25,high,Chorus
+hey pump up up thanks,Go up,158,0.25,mid,Chorus
+well Silence drums right now,Mute Drums,68,0.29,mid,Chorus
+m-metronome right now,Click on,168,0.35,low,Verse
+alright band Verse now okay,Verse,100,0.55,high,Chorus
+Bridgge now please,Bridge,72,1.0,high,Chorus
+bass fof,Mute Bass,91,0.94,mid,Bridge
+um Make it slower please thanks,Decrease tempo,73,0.94,mid,Bridge
+liiisten disable  the Electric uh Guitar okay,Mute Electric Guitar,99,0.56,mid,Bridge
+alright band Pads in again,Resume Pads,82,0.92,high,Verse
+okay Let the acoustic guitar play please thanks,Resume Acoustic Guitar,134,0.23,low,Verse
+Build up thanks,Build up,101,0.72,mid,Verse
+heeeey go to chord four okay,Chord IV,167,0.9,high,Chorus
+hey Let's go the course please,Chorus,98,0.49,high,Chorus
+Baaaass in again thannks,Resume Bass,161,0.5,low,Chorus
+um Cut hmm the strings right now,Mute Strings,106,0.36,high,Verse
+a-aaaalright band Cut the bass right now,Mute Bass,99,0.48,mid,Bridge
+okay Strong energy okay,High Dynamics,153,0.5,low,Chorus
+alright band Pads off right now,Mute Pads,96,0.93,mid,Bridge
+4 please,Chord IV,67,0.54,high,Bridge
+um Strong energy please,High Dynamics,156,0.27,mid,Chorus
+liiiiisten Set mid dynamics hanks,Mid Dynamics,75,0.8,low,Chorus
+well Faster please please,Increase tempo,160,0.7,high,Bridge
+hey Move up,Go up,151,0.87,mid,Bridge
+um Set speed to seventy-one BPM,Set tempo to XXX BPM,71,0.37,mid,Verse
+o-ooookay flat you know six chord now oky,Chord bVI,138,0.54,low,Verse
+so flat 7 please,Chord bVII,145,0.36,high,Bridge
+so reduce the speed right now,Decrease tempo,167,0.81,low,Verse
+hey deactivate the pads right now,Mute Pads,83,0.77,high,Chorus
+hey Raise  up please,Go up,97,0.44,high,Verse
+well Faster please thanks,Increase tempo,134,0.2,low,Bridge
+h-hey GO TO CHORD TWO,Chord II,174,0.81,low,Chorus
+y-yo No strings please thanks,Mute Strings,165,0.46,mid,Bridge
+okay Start piano please,Resume Piano,112,0.68,mid,Bridge
+hey Drop down thanks,Go down,160,0.51,low,Verse
+um execute this again tthanks,Repeat section,102,0.43,low,Verse
+so Slower please please thanks,Decrease tempo,159,0.94,mid,Bridge
+alright band uh Drop like the volume okay,Volume down,68,0.52,high,Verse
+alright band band Silence drums please thanks,Mute Drums,108,0.37,high,Verse
+listen Resume playback playback,Resume playback,129,0.6,high,Chorus
+"THE LIKE, START BRIDGE SECTION",Bridge,97,0.31,high,Bridge
+a-alright band Resume drums please,Resume drums,143,0.89,high,Chorus
+well Play with moderate moderate energy,Mid Dynamics,139,0.34,low,Bridge
+yooo boost the tempo please thanks,Increase tempo,148,0.43,low,Bridge
+yo Turn it up right now,Volume up,179,0.87,high,Verse
+alright band Decrease the erm tempo right now,Decrease tempo,62,0.25,mid,Bridge
+well give me you know chord two thanks,Chord II,116,0.54,mid,Verse
+hey go to chord four,Chord IV,119,0.6,high,Bridge
+so Bring back like strings,Resume Strings,129,0.24,high,Verse
+Resume acoustic guitar right now,Resume Acoustic Guitar,167,0.73,high,Bridge
+yo give me chord hmm fla three okay,Chord bIII,160,0.49,mid,Chorus
+B-Bring back piano please,Resume Piano,115,0.46,high,Verse
+hey give me chord flat three thanks,Chord bIII,164,0.32,mid,Bridge
+wel give me chord flat six please,Chord bVI,132,0.31,mid,Bridge
+listen Deactivate the click please thanks,Click off,71,0.32,low,Chorus
+oooookay Turn it up right now,Volume up,65,0.81,low,Bridge
+heeeeey Mute pads please,Mute Pads,100,0.26,high,Bridge
+hey Less intensity please,Low Dynamics,151,0.49,mid,Verse
+listen Cut the bass okay,Mute Bass,83,0.41,high,Chorus
+so Loop itt hanks,Repeat section,74,0.64,mid,Chorus
+aaaalright band Freeze playback please,Stop playback,143,0.91,high,Chorus
+yo give me chord chord four thanks,Chord IV,89,0.64,high,Verse
+well give me chord 6 six okay,Chord VI,124,0.75,high,Bridge
+um Stop the like click please,Click off,110,0.63,high,Chorus
+l-listen Mute Electric Guitar thanks,Mute Electric Guitar,107,0.62,low,Verse
+hey Faster please right now,Increase tempo,172,0.3,low,Verse
+um flaat three chord now,Chord bIII,161,0.92,low,Bridge
+okay execute chord like two,Chord II,68,0.75,high,Chorus
+wwell Pads out okay,Mute Pads,67,0.77,high,Bridge
+s-so Play gently okay,Low Dynamics,99,0.76,low,Bridge
+okay Put hmm tempo 83 okay,Set tempo to XXX BPM,83,0.55,mid,Bridge
+flat three,Chord bIII,180,0.33,low,Verse
+yo switch chord hmm one please thanks,Chord I,100,0.66,mid,Verse
+yo Set hmm the speed at 108 please thanks,Set tempo to XXX BPM,108,0.67,high,Chorus
+well CUT THE ELECTRIC GUITAR thanks,Mute Electric Guitar,135,0.71,high,Verse
+hey FOUR CHORD NOW okay,Chord IV,135,0.63,low,Chorus
+so execute chord you know 3 thanks,Chord III,72,0.62,low,Bridge
+y-yo switch chord 6 okay,Chord VI,142,0.27,mid,Chorus
+Let's do do it one more time,Repeat section,61,0.86,high,Chorus
+yooooo Softly okay,Low Dynamics,131,0.47,high,Chorus
+oka go to chord 5 please thanks,Chord V,64,0.62,high,Verse
+yo flip off the uh Piano thanks,Mute Piano,66,0.31,mid,Verse
+so Start the bridge section okay,Bridge,171,0.6,high,Bridge
+so Strings off please,Mute Strings,72,0.47,low,Bridge
+o-okay flat six please thakns,Chord bVI,161,0.84,high,Chorus
+well perform first part,Verse,133,0.97,low,Chorus
+okay carry with playback okay,Resume playback,176,0.91,high,Chorus
+hey Piano return okay,Resume Piano,126,0.37,high,Bridge
+okay Make it wider,Open up,83,0.75,low,Bridge
+listen listen Start click thanks,Click on,160,0.42,high,Verse
+okay Climb erm up please,Go up,139,0.63,high,Bridge
+Intensify please,Build up,115,0.54,high,Verse
+Mute strings please thanks,Mute Strings,144,0.87,low,Chorus
+um run hmm the course,Chorus,87,0.64,high,Verse
+well Silence Electric Guitar thanks,Mute Electric Guitar,108,0.49,mid,Bridge
+Step down thanks,Go down,170,0.32,high,Bridge
+aaaalrigh tband Change BPM to 174,Set tempo to XXX BPM,174,0.71,high,Chorus
+well Shift down thanks,Go down,137,0.75,mid,Verse
+alright band Drop the volume okay,Volume down,170,0.83,mid,Verse
+w-well flip off the Piano Piano,Mute Piano,61,0.61,low,Chorus
+well Raise the volume thanks,Volume up,122,0.4,mid,Verse
+yo Piano return,Resume Piano,105,0.98,mid,Verse
+hey Step up right now,Go up,173,0.63,low,Verse
+alright band Resume hmm electric guitar,Resume Electric Guitar,137,0.96,low,Verse
+listen LOUDER DYNAMICS please,High Dynamics,180,0.41,low,Verse
+well ah Bass return right now,Resume Bass,63,0.69,mid,Bridge
+so Let's go to the first,Verse,90,0.68,mid,Verse
+okay Start strings please,Resume Strings,64,0.28,mid,Chorus
+liiiiisten Make it quicker okay,Increase tempo,105,0.65,low,Chorus
+y-yo flat 3 right ah now,Chord bIII,160,0.64,low,Chorus
+okay Cut the pads thanks,Mute Pads,156,0.3,high,Verse
+liiiisten Seven pelase,Chord VII,63,0.87,mid,Verse
+l-listen give me uh chord flat two,Chord bII,102,0.56,low,Bridge
+hey Silence you know Acoustic Guitar right now,Mute Acoustic Guitar,80,0.56,low,Chorus
+um flat 6 chord now please,Chord bVI,137,0.72,high,Bridge
+hey Let's go to you know first okay,Verse,95,0.93,mid,Verse
+lsten disable uh the Piano thanks,Mute Piano,173,0.96,high,Chorus
+um Unmute pads please,Resume Pads,140,0.57,high,Bridge
+listen Resume electric guitar okay,Resume Electric Guitar,72,0.69,low,Bridge
+listen Freeze playback thanks,Stop playback,140,0.48,low,Bridge
+hey 7 like chord now now okay,Chord VII,123,0.82,mid,Verse
+um mewt pads thanks,Mute Pads,119,0.36,mid,Bridge
+weeeell Balanced dynamics,Mid Dynamics,170,0.9,high,Bridge
+Disable the metronome,Click off,87,0.95,high,Chorus
+alright band Start ah bridge section please,Bridge,146,0.47,mid,Verse
+yo Cut the drums okay,Mute Drums,89,0.27,mid,Chorus
+hey go to chord 5 please thanks,Chord V,125,0.62,mid,Verse
+um Bring back uh drums right now,Resume drums,116,0.37,low,Bridge
+Silence iPano right now,Mute Piano,146,0.81,high,Bridge
+Less uh intensity right now,Low Dynamics,164,0.43,high,Bridge
+so Acoustic Guitar you know out thanks,Mute Acoustic Guitar,171,0.73,high,Verse
+yo play chord five thanks,Chord V,180,0.54,low,Bridge
+um Unmute strings okay,Resume Strings,68,0.94,mid,Verse
+listen Strings in again,Resume Strings,128,0.28,high,Verse
+alright band BASS OUT thanks,Mute Bass,143,0.52,mid,Chorus
+alright band Silence strings please thanks,Mute Strings,119,0.84,mid,Bridge
+okay Go up,Go up,149,0.57,mid,Verse
+s-so Move up please erm thanks,Go up,114,0.52,mid,Chorus
+hey Cu the erm bass,Mute Bass,87,0.58,mid,Bridge
+listeen flat five chord now,Chord bV,150,0.47,mid,Bridge
+a-alright band Minimum dynamics right right now,Low Dynamics,93,0.67,low,Chorus
+alright band Drums out,Mute Drums,149,0.39,high,Bridge
+h-hey Let's do it one one more time right now,Repeat section,118,0.96,mid,Chorus
+liiiisten Mute Piano,Mute Piano,165,0.99,mid,Bridge
+alright band Play it again thanks,Repeat section,156,0.23,high,Bridge
+um STRINGS uh RETURN right now,Resume Strings,165,0.75,high,Chorus
+M-Make it quieter,Volume down,148,0.77,high,Verse
+um Start acoustic guitar,Resume Acoustic Guitar,167,0.38,mid,Verse
+yo Normal dynamics right now,Mid Dynamics,156,0.4,high,Verse
+listen Strings out thanks,Mute Strings,76,0.89,high,Verse
+yo No Acoustic Guitar right now,Mute Acoustic Guitar,123,0.21,high,Chorus
+so Play with moderate energy,Mid Dynamics,121,0.85,low,Chorus
+alright band Let it breathe thanks,Open up,111,0.79,low,Bridge
+weeeell give me chord three,Chord III,76,0.51,mid,Bridge
+yo run chord flat seven okay,Chord bVII,145,0.64,low,Verse
+sooooo No Acoustic Guitar please thanks,Mute Acoustic Guitar,92,0.57,high,Verse
+okay Set the speed ninety-one right now,Set tempo to XXX BPM,91,0.66,high,Bridge
+drop the uh tempo okay,Decrease tempo,162,0.34,low,Bridge
+okay flat 6 please thanks,Chord bVI,117,0.37,high,Bridge
+hey Play thhis again please thanks,Repeat section,120,0.23,high,Verse
+hey Less loudness please thanks,Volume down,124,0.26,high,Chorus
+so  six please,Chord VI,156,0.9,mid,Bridge
+"the piano, Let play please",Resume Piano,128,0.72,mid,Bridge
+well switch to chord seven please thanks,Chord VII,72,0.45,low,Verse
+okay Softly Softly thanks,Low Dynamics,121,0.74,mid,Verse
+yo Five chord now okay,Chord V,179,0.33,low,Bridge
+hey Hold uh it uh there please,Stop playback,78,0.8,low,Chorus
+alright band CCut the Electric Guitar please thanks,Mute Electric Guitar,138,0.61,low,Verse
+weeell Resume piano right now,Resume Piano,117,0.28,low,Verse
+yo drop down okay,Go down,102,0.37,high,Bridge
+so Cut you know strings thanks,Mute Strings,146,0.95,mid,Chorus
+so Start strings please,Resume Strings,161,0.26,mid,Bridge
+hey Hold it there thanks,Stop playback,157,0.66,high,Chorus
+so Take it dowwn,Go down,102,0.74,high,Bridge
+w-well ACOUSTIC GUITAR OFF,Mute Acoustic Guitar,61,0.25,mid,Chorus
+alright band SHIFT UP right now,Go up,74,0.4,mid,Verse
+listen Balanced dynamics,Mid Dynamics,156,0.33,low,Verse
+hey Change tempo to 165 BPM okay,Set tempo to XXX BPM,165,0.75,mid,Verse
+oookay Resume drums ah please,Resume drums,117,0.43,mid,Bridge
+Raise up please,Go up,112,0.94,high,Verse
+well Spread it out thanks,Open up,133,0.96,low,Bridge
+hey Everyone together please,Band in,149,0.57,low,Verse
+well five hmm chord now,Chord V,123,0.38,high,Bridge
+START base right now,Resume Bass,115,0.86,high,Bridge
+um Cut Electric Guitar okay,Mute Electric Guitar,175,0.42,mid,Chorus
+okay Cut the Piano okay,Mute Piano,65,0.83,mid,Chorus
+um perform with more power please thanks,High Dynamics,151,0.37,low,Chorus
+um Softly please,Low Dynamics,88,0.25,low,Bridge
+hey flat 2 okay,Chord bII,135,0.55,mid,Verse
+liiiisten flat five please,Chord bV,98,0.81,low,Bridge
+Let the bass run thanks,Resume Bass,175,0.8,mid,Verse
+soooo Bass return okay,Resume Bass,110,0.62,low,Verse
+alright band Resume uh piano right now,Resume Piano,110,0.3,mid,Bridge
+listen Let the paths play,Resume Pads,127,0.94,low,Verse
+okay switch chord flat three thanks,Chord bIII,167,0.22,mid,Chorus
+yo Strings off okay,Mute Strings,74,0.37,low,Verse
+well Start the chorus section thanks,Chorus,99,0.2,mid,Verse
+yo Go to bridge please thanks,Bridge,71,0.64,low,Verse
+um Start acoustic guitar right now,Resume Acoustic Guitar,100,0.22,low,Chorus
+Enable metronome please thanks,Click on,73,0.3,low,Verse
+listen go chord six okay,Chord VI,128,0.69,mid,Chorus
+listen Full band in okay okay,Band in,70,0.98,mid,Verse
+switch chord flat six okay,Chord bVI,128,0.51,mid,Chorus
+heeeeey give me chord seven,Chord VII,78,1.0,mid,Chorus
+w-well Spread it out right now,Open up,96,0.25,high,Chorus
+so seven,Chord VII,128,0.76,high,Verse
+um tSart piano thanks,Resume Piano,78,0.56,high,Verse
+u-um Let's go to the bridge thanks,Bridge,89,0.88,high,Verse
+a-alright band Cut the erm drums,Mute Drums,154,0.21,high,Bridge
+so perform the bridge thanks,Bridge,141,0.25,low,Chorus
+hey Cut the pads right now,Mute Pads,109,0.49,mid,Chorus
+hey switch to like chord one please,Chord I,131,0.37,high,Chorus
+listen go to chord erm fla 2 thanks,Chord bII,171,0.58,high,Bridge
+okay Cut the Acoustic erm Guitar thanks,Mute Acoustic Guitar,70,0.4,mid,Verse
+weeell execute bridge part thanks,Bridge,160,0.85,low,Bridge
+listen Bridge now,Bridge,94,0.53,low,Verse
+Maximum dynamics erm thanks,High Dynamics,62,0.9,high,Bridge
+hey Run like the bridge right now,Bridge,153,0.32,mid,Bridge
+um SWITCH TO TO CHORD YOU KNOW FOUR thanks,Chord IV,83,0.33,mid,Chorus
+so Make it louder right now,Volume up,90,0.93,low,Bridge
+okay Intensify please,Build up,170,0.67,low,Verse
+Pads off right now,Mute Pads,125,0.46,high,Verse
+he yBridge now please thanks,Bridge,180,0.58,low,Verse
+erm yo Add intensity please,Build up,75,0.94,high,Chorus
+well well Unumte strings thanks,Resume Strings,83,0.77,mid,Verse
+alright band Switch to chord flat two right now,Chord bII,165,0.69,high,Verse
+alright band perform chord 2 thanks,Chord II,146,0.25,mid,Bridge
+yo No strings please,Mute Strings,67,0.64,high,Verse
+um Carry on thanks,Resume playback,133,0.86,high,Verse
+um bass off please thanks,Mute Bass,126,0.65,low,Chorus
+okay switch to chord flat 5,Chord bV,76,0.98,low,Bridge
+Can we go slower?,Decrease tempo,160,0.68,mid,Verse
+so Drums out,Mute Drums,68,0.82,low,Chorus
+well Play gently right right now,Low Dynamics,73,0.26,high,Bridge
+h-hey Turn off uh pads,Mute Pads,98,0.81,high,Chorus
+switch to chord one okay,Chord I,93,0.77,high,Bridge
+hey mewt strings,Mute Strings,130,0.39,low,Chorus
+Strings uh again,Resume Strings,149,0.58,low,Chorus
+yo Run it back right now,Repeat section,110,0.41,low,Bridge
+um run chord fat six okay,Chord bVI,132,0.5,mid,Bridge
+alright band mewt Piano right now,Mute Piano,105,0.38,low,Verse
+listen listen GROUP IN thanks,Band in,145,0.69,high,Verse
+alright band Silence bass,Mute Bass,129,0.5,mid,Verse
+7 chord now right now,Chord VII,152,0.56,mid,Bridge
+hey Unpasue the hmm song please thanks,Resume playback,81,0.71,mid,Bridge
+alright band seven chord now please thanks,Chord VII,90,0.91,mid,Verse
+switch to chord erm flat five thanks,Chord bV,63,0.69,high,Bridge
+alright band Start like electric guitar right now,Resume Electric Guitar,134,0.32,high,Verse
+so Bring uh back electric guitar please,Resume Electric Guitar,87,0.55,mid,Verse
+um Silence strings please thanks,Mute Strings,166,0.5,low,Chorus
+alright band FLAT SEVEN,Chord bVII,138,0.79,low,Verse
+yo base uh again thanks,Resume Bass,61,0.97,low,Bridge
+so Maximum dynamics,High Dynamics,71,0.93,high,Chorus
+okay Mute Acoustic Guitar thanks,Mute Acoustic Guitar,133,0.69,high,Verse
+s-so Silences trings strings please thanks,Mute Strings,87,0.73,low,Verse
+well thre chord now please,Chord III,152,0.45,high,Verse
+um erm START BASS thanks,Resume Bass,150,0.94,mid,Chorus
+give me chord six thanks,Chord VI,170,0.88,mid,Bridge
+well Move ccourse please,Chorus,169,0.27,low,Verse
+well Let like strings play thanks,Resume Strings,91,0.34,high,Bridge
+so Pause playback okay,Stop playback,66,0.81,high,Verse
+yo Build up right now,Build up,141,0.47,high,Chorus
+yo Bring back back drums please thanks,Resume drums,62,0.44,high,Bridge
+o-okay Turn off strings thanks,Mute Strings,146,0.73,low,Chorus
+Let the acoustic guitar play please,Resume Acoustic Guitar,78,0.74,low,Bridge
+a-alright band paths off off thanks,Mute Pads,93,0.33,high,Verse
+hey give uh me chord four okay,Chord IV,155,0.35,mid,Bridge
+o-okay Keep playing right now,Resume playback,125,0.3,mid,Bridge
+well go to chord two right now,Chord II,75,0.92,mid,Chorus
+well Can we go slower? slower?,Decrease tempo,65,0.78,mid,Bridge
+yo Balanced dynamics okay,Mid Dynamics,128,0.82,low,Verse
+Mute Piano,Mute Piano,96,0.34,mid,Bridge
+Speed up uh the the tempo,Increase tempo,92,0.71,high,Verse
+alright band perform chord 2,Chord II,146,0.89,low,Verse
+uh um Mute Acoustic Guitar,Mute Acoustic Guitar,79,0.48,mid,Bridge
+so Start the first section right now,Verse,82,0.47,low,Verse
+hey PLAY CHORD LIKE FLAT SIX thanks,Chord bVI,154,0.45,high,Bridge
+well ENSEMBLE IN,Band in,176,0.31,low,Bridge
+Can we go faster? please thanks,Increase tempo,67,0.28,high,Verse
+u-um Loop it okay,Repeat section,69,0.68,low,Bridge
+so Crescendo thanks,Build up,81,0.99,high,Chorus
+okay Let it breathe,Open up,64,0.89,high,Chorus
+listen PLAY CHORD 1 right now,Chord I,64,0.95,mid,Bridge
+w-welll Pads out thanks,Mute Pads,119,0.34,low,Verse
+group in thanks,Band in,173,0.89,high,Verse
+hey course now,Chorus,94,0.36,mid,Verse
+well No strings thanks,Mute Strings,118,0.72,high,Bridge
+well Bing back strings please,Resume Strings,127,0.28,mid,Verse
+listen Middle intensity please,Mid Dynamics,124,0.94,high,Bridge
+listen seven erm chord now okay,Chord VII,138,0.94,high,Chorus
+yo Slow down the uh tempo thanks,Decrease tempo,88,0.29,low,Bridge
+hey Can erm we go slower?,Decrease tempo,102,0.76,high,Bridge
+hey Metronome off right now,Click off,141,0.8,low,Verse
+well Cut the Electric hmm Guitar,Mute Electric Guitar,61,0.42,low,Verse
+okay give me chord five thanks,Chord V,125,0.81,high,Verse
+hey give give me chord one please,Chord I,76,0.85,high,Bridge
+listen Bring back bass please,Resume Bass,95,0.59,mid,Verse
+alright band Bring back drums please thanks,Resume drums,73,0.61,mid,Verse
+well Bring back piano,Resume Piano,61,0.96,low,Verse
+alright band SILENCE DRUMS please,Mute Drums,102,0.46,mid,Bridge
+Start ah the click track thanks,Click on,146,0.44,high,Verse
+execute verse part please htanks,Verse,127,0.48,low,Bridge
+y-yoo Climb up,Go up,96,0.98,mid,Chorus
+More intensity,High Dynamics,92,0.59,high,Verse
+well paths out right now,Mute Pads,70,0.45,low,Verse
+so Medium dynamics,Mid Dynamics,65,0.26,low,Bridge
+yo yo MUTE base okay,Mute Bass,61,0.47,mid,Verse
+Halt the you know performance right now,Stop playback,82,0.81,mid,Bridge
+alright band Mute Acoustic Guitar please,Mute Acoustic Guitar,173,0.68,high,Verse
+um Crescendo thanks,Build up,145,0.76,mid,Bridge
+alright band Go back please,Repeat section,110,0.46,mid,Bridge
+um Can hmm we go slower? please thanks,Decrease tempo,140,0.23,low,Verse
+well Slo wdown tempo thanks,Decrease tempo,79,0.71,low,Verse
+alright band Go down,Go down,110,0.27,low,Chorus
+yo Bass again thanks,Resume Bass,135,0.66,high,Chorus
+yo Bring back electric guitar right now,Resume Electric Guitar,118,0.97,mid,Bridge
+hey Start the like click click,Click on,164,0.22,mid,Verse
+hey Start like the click,Click on,98,0.4,high,Bridge
+heyFaster Faster right now,Increase tempo,100,0.25,low,Verse
+listen Reduce the volume okay,Volume down,132,0.26,low,Bridge
+go chord four right now,Chord IV,124,0.69,mid,Chorus
+hey No drums okay,Mute Drums,67,0.79,high,Verse
+well Slow down the tempo tahnks,Decrease tempo,155,0.21,low,Bridge
+um Unmute drums thannks,Resume drums,145,0.84,mid,Chorus
+alright band Back to playback please,Resume playback,172,0.88,mid,Bridge
+um Let electric guitar perform,Resume Electric Guitar,86,0.96,mid,Verse
+well well run chord you know 1 thanks,Chord I,69,0.49,low,Verse
+listen deactivate Electric Guitar thanks,Mute Electric Guitar,123,0.91,high,Verse
+yo switch to chord flat seven,Chord bVII,82,0.86,mid,Chorus
+yo Go to bridge,Bridge,72,0.6,mid,Bridge
+l-listen flat like five chord now please thanks,Chord bV,76,0.82,mid,Verse
+Strings return,Resume Strings,63,0.29,high,Verse
+well MAKE IT QUIETER,Volume down,84,0.49,mid,Chorus
+hey Middle intensit yplease,Mid Dynamics,118,0.74,low,Bridge
+okay give me chord like flat six,Chord bVI,81,0.67,mid,Bridge
+alright band Go up,Go up,98,0.46,mid,Bridge
+well Cut Acoustic Acoustic Guitar please,Mute Acoustic Guitar,108,0.55,low,Verse
+switch to chord six okay,Chord VI,64,0.88,low,Verse
+hey No Piano Piano thanks,Mute Piano,147,0.21,mid,Chorus
+so switch to chord seevn please thanks,Chord VII,115,0.96,low,Verse
+hey Play chorus uh part,Chorus,118,0.65,high,Chorus
+so Start playing againplease,Resume playback,142,0.64,high,Bridge
+alright band Start piano thanks,Resume Piano,77,0.31,low,Chorus
+alright band give me chord one right now,Chord I,177,0.22,low,Bridge
+yo GO TO CHORD FLAT SIX okay,Chord bVI,162,0.29,low,Verse
+1 please,Chord I,138,0.26,mid,Bridge
+listen Start drums okay,Resume drums,120,0.9,high,Bridge
+flat 5 oaky,Chord bV,122,0.4,high,Chorus
+okay play chord uh flat two thanks,Chord bII,155,0.31,mid,Chorus
+alright band Start piano,Resume Piano,66,0.44,mid,Verse
+okay Let the drums run thanks,Resume drums,67,0.25,high,Verse
+so give mme chord five please,Chord V,164,0.47,low,Chorus
+uh okay Start hmm verse section thanks,Verse,101,0.62,low,Bridge
+erm listen Make it slower right now,Decrease tempo,166,0.94,mid,Bridge
+hey switch to chord two thanks,Chord II,81,0.99,mid,Chorus
+hey Strings out right now,Mute Strings,69,0.65,high,Verse
+Drums in again right now now,Resume drums,113,0.68,low,Verse
+uuum Pads out right now,Mute Pads,82,0.23,high,Chorus
+okay Make ti slower please,Decrease tempo,77,0.74,mid,Bridge
+okay give me chord flat three thanks,Chord bIII,99,0.86,low,Bridge
+switch to chord flat 5 please thanks,Chord bV,137,0.23,low,Verse
+okay Let the band hmm play rigght now,Band in,154,0.95,low,Bridge
+um Turn hmm it down,Volume down,69,0.56,high,Chorus
+so FOUR,Chord IV,60,0.43,high,Bridge
+oookay Slower please right now,Decrease tempo,68,0.44,mid,Chorus
+alright band bass out right now,Mute Bass,176,0.55,mid,Chorus
+swiiiitch to chord four right now,Chord IV,116,0.64,mid,Bridge
+so Unmute drums okay,Resume drums,160,0.93,low,Bridge
+okay No drums please thanks,Mute Drums,94,0.76,mid,Verse
+um go to to chord five okay,Chord V,128,0.76,low,Bridge
+well Pause the song please,Stop playback,96,0.37,high,Chorus
+okay Electric guitar in again thanks,Resume Electric Guitar,131,0.2,high,Bridge
+o-okay Let the piano play right now,Resume Piano,104,0.85,low,Verse
+listen flat 2 chord now pleasse thanks,Chord bII,151,0.51,mid,Bridge
+um flat 7 please thanks,Chord bVII,177,0.2,mid,Chorus
+y oIntensify thanks,Build up,146,0.65,high,Chorus
+so Unmute drums right now,Resume drums,133,0.42,high,Chorus
+hey Metronome off okay,Click off,145,0.99,low,Bridge
+yo Drums Drums return please,Resume drums,167,0.69,high,Bridge
+well Repeat right now,Repeat section,125,0.81,mid,Chorus
+Climb up thanks,Go up,161,0.5,low,Bridge
+hey ELECTRIC GUITAR RETRUN thanks,Resume Electric Guitar,112,0.29,high,Verse
+hey Piano erm out okay,Mute Piano,177,0.24,mid,Bridge
+Turn it up please thanks,Volume up,117,0.33,mid,Bridge
+Bass out please thanks,Mute Bass,133,0.67,low,Bridge
+yo GO LIKE TO BRIDGE thanks,Bridge,96,0.91,high,Chorus
+hey Strong energy right now,High Dynamics,114,0.46,low,Chorus
+alright band Acoustic guitar in again please thanks,Resume Acoustic Guitar,118,1.0,low,Verse
+h-hey Strings out thanks,Mute Strings,115,0.64,high,Verse
+alright band Silence Electric Guitar,Mute Electric Guitar,122,0.43,low,Bridge
+y-yo START CLICK okay,Click on,124,0.7,high,Chorus
+well Start piano please,Resume Piano,146,0.6,low,Bridge
+givem e chord six,Chord VI,95,0.85,high,Bridge
+okay play chord flat six,Chord bVI,118,0.87,low,Verse
+um execute this again right now,Repeat section,180,0.45,low,Bridge
+well Bring back drums right now,Resume drums,99,0.51,low,Bridge
+alright uh band Bring back uh pads thanks,Resume Pads,148,0.26,high,Verse
+well switch to chord flat three thanks,Chord bIII,155,0.52,mid,Bridge
+yo uh Strings return please,Resume Strings,168,0.51,high,Verse
+um Unmute acoustic you know guitar okay,Resume Acoustic Guitar,154,0.43,mid,Bridge
+um Adjust you know speed to 87 beats per minute,Set tempo to XXX BPM,87,0.27,high,Verse
+yo Set speed at 180 please thanks,Set tempo to XXX BPM,180,0.9,high,Bridge
+heeeeey bass off right now,Mute Bass,88,0.43,mid,Verse
+ah so Play the chorus,Chorus,120,0.38,mid,Bridge
+yo execute chord 3 okay,Chord III,120,0.4,low,Chorus
+yo KEEP PLAYING please thanks,Resume playback,87,0.72,mid,Verse
+yo erm LET THE PIANO PLAY okay,Resume Piano,61,0.68,high,Chorus
+um 1 thanks,Chord I,104,0.33,high,Verse
+alright band Drums off thanks,Mute Drums,121,0.42,mid,Bridge
+Bring back bass right now,Resume Bass,161,0.73,mid,Chorus
+hey hey go chorrd 3 please thanks,Chord III,85,0.71,high,Verse
+um Let's do it one more time thanks,Repeat section,72,0.97,mid,Chorus
+hey 3 please thanks,Chord III,117,0.25,mid,Chorus
+s-so play uh chord lfat five okay,Chord bV,86,0.84,mid,Chorus
+Add intensity please,Build up,146,0.85,low,Chorus
+okay Go back okay,Repeat section,66,0.8,low,Chorus
+alright band Turn off strings thanks,Mute Strings,92,0.89,low,Bridge
+hey Drums off please,Mute Drums,85,0.45,mid,Verse
+y-yooooo give me chord flat three please,Chord bIII,165,0.33,low,Bridge
+sooooo Let pads play thanks,Resume Pads,166,0.25,low,Verse
+alright band go to chord flat seven thanks,Chord bVII,117,0.74,high,Chorus
+h-hey Silence strings okya,Mute Strings,110,0.37,mid,Verse
+Disable the metronome thanks,Click off,72,0.49,mid,Bridge
+alright band Take it up okay,Go up,95,0.48,high,Bridge
+alright band go to chord 3 right now,Chord III,105,0.66,low,Verse
+y-yoD rums off thanks,Mute Drums,66,0.79,low,Verse
+alright band Bring in the whole ensemble okay,Band in,148,0.35,mid,Bridge
+well Can we go slower?,Decrease tempo,102,0.96,mid,Chorus
+okay TURN LIKE OFF ELECTRIC GUITAR,Mute Electric Guitar,142,0.68,low,Chorus
+hey Slower please thanks,Decrease tempo,125,0.8,high,Chorus
+um put off teh drums please,Mute Drums,131,0.22,low,Verse
+listen Unmute Unmute drums okay,Resume drums,166,0.4,mid,Chorus
+um Let the band erm play okay,Band in,125,0.32,low,Chorus
+yoooo Silence Acoustic like Guitar okay,Mute Acoustic Guitar,141,0.55,high,Bridge
+yo go to chord flat two please thanks,Chord bII,82,0.99,high,Chorus
+hey go chord flat three thanks,Chord bIII,163,0.87,mid,Bridge
+listen Unmute pads okay,Resume Pads,158,0.58,high,Verse
+so Move down please thanks,Go down,122,0.88,low,Chorus
+so flat two chord now please thanks,Chord bII,154,0.97,high,Chorus
+ehy No strings,Mute Strings,145,0.81,mid,Bridge
+listen Unpause song thanks,Resume playback,114,0.66,mid,Bridge
+listen Let's go the bridge thanks,Bridge,177,0.4,mid,Bridge
+listen Deactivate hmm click thanks,Click off,156,0.37,mid,Chorus
+y-yoooo Repeat thanks,Repeat section,163,0.61,low,Verse
+listen Let's hmm go to the first,Verse,84,0.9,low,Bridge
+uuum Cut the bass please thanks,Mute Bass,84,0.27,high,Chorus
+listen flat three right now,Chord bIII,79,0.57,high,Chorus
+listen No Electric Electric Guitar please thanks,Mute Electric Guitar,91,0.42,low,Bridge
+well Silence strings,Mute Strings,78,0.46,high,Chorus
+so drop errm tempo thanks,Decrease tempo,90,0.25,mid,Bridge
+alright band switch chord five right now,Chord V,86,0.73,mid,Verse
+listen Shift down please,Go down,173,0.97,mid,Bridge
+so Wideen the sound okay,Open up,116,0.59,high,Chorus
+so switch to hmmm chord flat two please thanks,Chord bII,69,0.81,low,Bridge
+okay Open up right now,Open up,119,0.95,high,Chorus
+well pause pause playback,Stop playback,123,0.94,low,Bridge
+Reeesume piano okay,Resume Piano,172,0.76,mid,Verse
+oookay Pause the song please thanks,Stop playback,99,0.22,high,Verse
+alright band Lower tempo please,Decrease tempo,74,0.72,mid,Chorus
+hey switch to chord three thanks,Chord III,110,0.42,low,Verse
+listen Silence paths thanks,Mute Pads,69,0.34,low,Verse
+um switch it up please,Volume up,79,0.73,high,Chorus
+yo Climb up okay,Go up,90,0.65,high,Bridge
+okay Play course part okay,Chorus,128,0.25,high,Chorus
+um Put off you know the bass,Mute Bass,179,0.42,mid,Verse
+hey one uh chord  now please,Chord I,161,0.81,mid,Chorus
+yo Move to the the erm verse okay,Verse,127,0.78,low,Chorus
+um More intensity please,High Dynamics,92,0.46,high,Bridge
+yo Shift down right now,Go down,134,0.7,mid,Bridge
+okay Start pads okay,Resume Pads,116,0.43,low,Chorus
+well flat two you know chord now okay,Chord bII,179,0.84,low,Chorus
+well Turn off the drums please thanks,Mute Drums,142,0.71,mid,Chorus
+Can we go uh aster?,Increase tempo,65,0.61,high,Chorus
+um switch to chord two okay,Chord II,145,0.39,low,Verse
+okay Piano aagin please thanks,Resume Piano,121,0.49,low,Bridge
+well Start strings right now,Resume Strings,133,0.38,mid,Bridge
+okay Move hmm the chorus okay,Chorus,141,0.27,high,Verse
+hey Unmute acoustic guitar okay,Resume Acoustic Guitar,63,0.74,low,Chorus
+o-okay Hlod it there right now,Stop playback,127,0.65,low,Verse
+sooooo Silence pads right now,Mute Pads,135,0.57,low,Chorus
+okay give me chord you know five please,Chord V,79,0.3,low,Chorus
+yo LET  UH THE BAND PLAY right now,Band in,109,0.2,low,Bridge
+alright band run hte uh course,Chorus,158,0.77,mid,Chorus
+listen flat seven,Chord bVII,146,0.57,low,Bridge
+hey Stop music please,Stop playback,129,0.88,high,Bridge
+okay seven right now,Chord VII,90,0.31,high,Chorus
+alright band Start acoustic guitar thanks,Resume Acoustic Guitar,146,0.94,mid,Bridge
+um Take it down thanks,Go down,97,0.52,high,Verse
+Go high ah on dynamics,High Dynamics,111,0.85,low,Bridge
+hey give mee uh chord flat 2 right now,Chord bII,124,0.5,mid,Bridge
+aaaaalright band Slower please thanks,Decrease tempo,115,0.64,high,Bridge
+h-hey play chord flat five right now,Chord bV,121,0.58,high,Bridge
+well urn off erm the drums okay,Mute Drums,126,0.44,mid,Chorus
+alright band Piano return thanks,Resume Piano,125,0.73,high,Chorus
+okay Bring back acoustic guitar thanks,Resume Acoustic Guitar,164,0.48,high,Verse
+uuuum execute chord seven please,Chord VII,85,0.65,low,Chorus
+okay flat three chord now thanks,Chord bIII,71,0.93,low,Chorus
+um Unmute Unmute piano right nw,Resume Piano,130,0.61,high,Verse
+okay Move up please,Go up,68,0.47,low,Verse
+yo Gradually increase please thanks,Build up,120,0.27,mid,Verse
+okay give me you know chord seven right now,Chord VII,159,0.69,low,Bridge
+well Let's doo it 1 more time okay,Repeat section,166,0.37,high,Verse
+uuum go to chord flat six thanks,Chord bVI,163,0.54,low,Chorus
+so Metronome off right now,Click off,174,0.77,low,Verse
+alright band PUT YOU KNOW TEMPO AT eighty-four please thanks,Set tempo to XXX BPM,84,0.96,high,Bridge
+okay Slow down the tempo right now,Decrease tempo,107,0.45,mid,Verse
+yo Chorus now please thanks,Chorus,179,0.48,low,Chorus
+hey Decrease the tempo thanks,Decrease tempo,120,0.33,low,Chorus
+so G faster okay,Increase tempo,136,0.32,high,Bridge
+Unmute piano,Resume Piano,83,0.26,mid,Verse
+um play chord flat seven thanks,Chord bVII,138,0.59,low,Bridge
+listen GRADUALLY RAISE thanks,Build up,70,0.55,low,Chorus
+yo Keep playing okay,Resume playback,61,0.26,mid,Chorus
+a-alright band Stop the music please,Stop playback,116,0.99,mid,Bridge
+yo go chord 6 thanks,Chord VI,125,0.26,mid,Bridge
+yo Mute Acoustic Guitar thanks,Mute Acoustic Guitar,88,0.21,high,Verse
+well five ah please thanks,Chord V,146,0.34,mid,Chorus
+oooookay Give me uh chord flat two okay,Chord bII,103,0.88,mid,Verse
+o-okay NO BASS thanks,Mute Bass,128,0.6,low,Bridge
+s-so Start the bridge section,Bridge,79,0.69,low,Verse
+alright band Everyone,Band in,82,0.23,high,Chorus
+Medium dynamics thanks,Mid Dynamics,126,0.4,high,Chorus
+yo Turn off the clique,Click off,99,0.38,high,Bridge
+Continue playing,Resume playback,98,0.92,high,Bridge
+listen Strings off please,Mute Strings,112,0.73,mid,Chorus
+Let acoustic guitar execute thanks,Resume Acoustic Guitar,169,0.61,low,Chorus
+um switch to chord three thanks,Chord III,85,0.3,mid,Verse
+listen Let the uh strings play please,Resume Strings,97,0.88,mid,Chorus
+yo Less level you know please okay,Volume down,168,0.8,mid,Bridge
+course now right now,Chorus,171,0.58,mid,Verse
+well Open the sound ah please thanks,Open up,101,0.49,low,Verse
+s-so flat 2 right now,Chord bII,174,0.74,low,Chorus
+okay Start electric guitar righht now,Resume Electric Guitar,139,0.88,high,Verse
+okay put off drums thanks,Mute Drums,175,0.52,mid,Bridge
+Acoustic guitar return please thanks,Resume Acoustic Guitar,149,0.33,high,Chorus
+yo Go you know low on dynamics right now,Low Dynamics,74,0.83,mid,Verse
+listen two chord now please thanks,Chord II,158,0.34,high,Bridge
+okay Strings in again,Resume Strings,138,0.54,high,Verse
+alright band Slow down the bpm okay,Decrease tempo,158,0.72,mid,Chorus
+um SET MID DYNAMICS right now,Mid Dynamics,78,0.56,low,Chorus
+S-Silence Acoustic Guitar right now,Mute Acoustic Guitar,95,0.45,high,Chorus
+alright band band Strong energy okay,High Dynamics,171,0.63,low,Chorus
+okay Play the hmm bridge okay,Bridge,141,0.28,low,Bridge
+l-listen switch to erm hmm chord flat three right now,Chord bIII,161,0.35,low,Verse
+listen Continue playing thanks,Resume playback,85,0.7,mid,Chorus
+yo switch chord hmm one okay,Chord I,169,0.44,mid,Chorus
+hey Start drums,Resume drums,116,0.93,low,Bridge
+listen Make it slower please,Decrease tempo,146,0.78,mid,Bridge
+um Start electric guitar plaese thanks,Resume Electric Guitar,98,0.86,low,Bridge
+swiiiiitch to erm chord three,Chord III,120,0.81,low,Verse
+listen switch hmm to chord flat 6 please thanks,Chord bVI,102,0.45,high,Chorus
+um Let the the acoustic guitar play,Resume Acoustic Guitar,175,0.84,mid,Bridge
+Pads in uh again please thanks,Resume Pads,111,0.32,high,Verse
+alright band Unmute piano okay,Resume Piano,117,0.84,mid,Bridge
+yo Take it down,Go down,154,0.54,mid,Verse
+well Bring like back electric guitar please,Resume Electric Guitar,121,0.22,low,Chorus
+yo Faster please please,Increase tempo,151,0.84,high,Chorus
+so Resume strings please thanks,Resume Strings,124,0.23,low,Chorus
+aaaaalrighht band START PIANO thanks,Resume Piano,111,0.22,low,Verse
+alright band one chord now thans,Chord I,112,0.53,high,Verse
+l-listen Start hmm electric guitar okay,Resume Electric Guitar,99,0.58,mid,Bridge
+okay Set Set low dynamics thanks,Low Dynamics,60,0.93,low,Verse
+alright band Make it uh wider please,Open up,87,0.62,low,Chorus
+um No drum splease,Mute Drums,164,0.52,low,Chorus
+um Lower the volume please,Volume down,146,0.52,low,Chorus
+uuuuum Louder dynamics,High Dynamics,115,0.97,low,Bridge
+alright band Bass off right now,Mute Bass,90,0.83,low,Verse
+uuuum Standard dynamics,Mid Dynamics,134,0.99,high,Chorus
+s-so Let it opne thanks,Open up,82,0.3,high,Bridge
+yo 1 righ tnow,Chord I,118,0.94,high,Bridge
+w-weeeell Build up,Build up,170,0.26,low,Bridge
+B-Briiiiing back electric guitar,Resume Electric Guitar,69,0.78,high,Chorus
+so Tkae it hmm up,Go up,169,0.62,low,Bridge
+hey Play the verse please thanks,Verse,167,0.34,high,Verse
+so give erm me chord 1,Chord I,68,0.28,high,Verse
+hey Go up erm right now,Go up,150,0.8,low,Verse
+Open up please,Open up,125,0.36,mid,Bridge
+okay give me chord hmm one okay,Chord I,103,0.56,low,Verse
+listen execute with moderate energy right now,Mid Dynamics,70,0.74,low,Chorus
+weeeeell Go faster,Increase tempo,178,0.75,mid,Verse
+well Mute bass okay,Mute Bass,150,0.32,mid,Bridge
+Halt the performance please,Stop playback,165,0.68,high,Verse
+um TSOP CLICK CLICK okay,Click off,109,0.98,low,Bridge
+so Reduce the volume,Volume down,148,0.82,high,Verse
+listen listen Medium dynamics please thanks,Mid Dynamics,118,0.89,mid,Chorus
+aaaaalright band Louder dynamics,High Dynamics,139,0.83,high,Bridge
+okay Move to the course please,Chorus,115,0.77,mid,Chorus
+um No pads,Mute Pads,163,0.22,high,Verse
+listenT ake you know it up,Go up,93,0.32,mid,Verse
+yo Go back,Repeat section,124,0.88,high,Verse
+weeeeell play chord five thanks,Chord V,127,0.96,mid,Bridge
+well Cut the drums please thanks,Mute Drums,176,0.91,mid,Verse
+listen Unmute piano thanks,Resume Piano,172,0.61,high,Verse
+so Start paths,Resume Pads,158,0.83,low,Bridge
+Electric guiar return thanks,Resume Electric Guitar,117,0.85,mid,Bridge
+yo execute chord flat 6,Chord bVI,85,0.23,mid,Chorus
+hey Activate the clique track okay,Click on,168,0.76,low,Bridge
+listen Boost the volume please,Volume up,102,0.69,high,Verse
+listen Drop the volmue okay,Volume down,172,0.93,low,Bridge
+okay Pause the song please,Stop playback,180,0.68,low,Verse
+hhey Mute pads thanks,Mute Pads,83,0.67,low,Chorus
+okay flat 5 tanks,Chord bV,108,0.56,low,Chorus
+alright band All in right now,Band in,96,0.58,high,Verse
+give me chord flat two please thanks,Chord bII,180,0.48,high,Verse
+okay Resume playback,Resume playback,107,0.48,mid,Bridge
+listen activate the hmm click thanks,Click on,135,0.62,high,Bridge
+Pause playback right now,Stop playback,154,0.2,high,Chorus
+um Move down okay,Go down,173,0.83,low,Bridge
+alright band flat 3 okay,Chord bIII,131,0.64,high,Verse
+okay Shift down,Go down,67,0.36,high,Chorus
+okay Mute Acoustic you know Guitar thanks,Mute Acoustic Guitar,62,0.87,high,Verse
+yooooo go chord seven okay,Chord VII,72,0.95,low,Verse
+hey 6 thanks,Chord VI,63,0.26,high,Verse
+okay Boost the loudness,Volume up,63,0.61,mid,Bridge
+so play chord flat seven please thanks,Chord bVII,62,0.65,low,Verse
+yooooo No strings thanks,Mute Strings,148,0.96,high,Bridge
+so base return okay,Resume Bass,148,0.87,mid,Chorus
+yo Go back thanks,Repeat section,68,0.72,mid,Verse
+listen Elecctric guitar return okay,Resume Electric Guitar,88,0.96,high,Chorus
+Cut bass right now,Mute Bass,118,0.79,high,Verse
+yo SWITCH CHORD FLAT THREE thanks,Chord bIII,172,0.98,mid,Bridge
+okay switch chord flat three please thanks,Chord bIII,74,0.58,high,Chorus
+Bring back drums okay,Resume drums,146,0.43,mid,Bridge
+hey Start uh the verse ssection thanks,Verse,121,0.33,high,Chorus
+um Keep Keep playing thanks,Resume playback,111,0.36,high,Bridge
+um give me chord flat seven okay,Chord bVII,63,0.62,high,Verse
+hey Silence bass right now,Mute Bass,86,0.87,mid,Chorus
+okay switch uh chord 7 okay,Chord VII,96,0.32,high,Bridge
+um Chorus now thanks,Chorus,125,0.81,low,Verse
+soooo Bring back piano please please thanks,Resume Piano,139,0.49,mid,Chorus
+hey uh Raise up okay,Go up,113,0.33,high,Bridge
+yo three you know chord now thanks,Chord III,156,0.8,mid,Verse
+so Raise up right now,Go up,153,0.68,mid,Chorus
+um seven,Chord VII,105,0.9,high,Verse
+ooookay Electric you know guitar in again please thanks,Resume Electric Guitar,138,0.79,low,Verse
+alright band Bridge now please,Bridge,91,0.82,high,Chorus
+so Turn hmm on the click okay,Click on,95,0.61,low,Verse
+hey Cut the the base please,Mute Bass,81,0.69,low,Verse
+alright band Cut erm the electric guitar right now,Mute Electric Guitar,90,0.35,mid,Chorus
+yo Play the chorus,Chorus,88,0.22,high,Verse
+hey go to chord four,Chord IV,156,0.5,high,Bridge
+um Set erm low dynammics,Low Dynamics,128,0.86,mid,Verse
+alright band Turn Turn of fbase,Mute Bass,101,0.23,low,Verse
+yo Silence bass,Mute Bass,166,0.93,mid,Verse
+hey flat 7 lpease thanks,Chord bVII,142,0.59,mid,Verse
+alright band Balanced ydnamics thanks,Mid Dynamics,62,0.87,mid,Bridge
+alright band Shift up,Go up,168,0.62,mid,Verse
+Cut the Acoustic Guitar okay,Mute Acoustic Guitar,78,0.67,low,Verse
+aaaaah flat two chord now right now,Chord bII,148,0.53,mid,Chorus
+um Silence Acoustic Guitar please,Mute Acoustic Guitar,177,0.34,high,Verse
+well Go low on dynamics,Low Dynamics,103,0.99,mid,Bridge
+so uMte strings thanks,Mute Strings,169,0.42,low,Chorus
+hey Speed up the tempo okay,Increase tempo,173,0.72,mid,Chorus
+listen Strong energy thanks,High Dynamics,88,0.86,mid,Bridge
+Start base righ tnow,Resume Bass,166,0.83,mid,Bridge
+um Turn off the sstrings okay,Mute Strings,164,0.42,low,Bridge
+weeeeell Play it again please,Repeat section,152,0.63,low,Bridge
+liiiiisten Piano return please thanks,Resume Piano,162,1.0,high,Verse
+well Increase the volume thanks,Volume up,61,0.58,mid,Verse
+well Bring back electric guitar thanks,Resume Electric Guitar,163,0.82,mid,Verse
+um Make it iwder thanks,Open up,153,0.57,mid,Verse
+Mooooove to erm the chorus,Chorus,108,0.53,high,Verse
+alright ban Unmute strings right now,Resume Strings,75,0.67,low,Bridge
+aaaaalright band Piano return,Resume Piano,166,0.3,mid,Verse
+so Stop playback,Stop playback,138,0.44,mid,Chorus
+well Go to chord flat three okay,Chord bIII,89,0.27,mid,Chorus
+um Deactivate the click tack okay,Click off,172,0.79,high,Verse
+y Set mid dynamics okay,Mid Dynamics,147,0.75,high,Verse
+okay All in thanks,Band in,141,0.45,high,Chorus
+okay Intensify right now,Build up,118,0.6,low,Verse
+yo Can you switch up sound? please,Volume up,110,0.31,high,Verse
+yo Piano off please,Mute Piano,65,0.22,mid,Bridge
+um ONE ONE right now,Chord I,77,0.42,mid,Bridge
+EVERYONE IN right now,Band in,90,0.78,mid,Verse
+erm so halt the music please thanks,Stop playback,117,0.2,high,Chorus
+alright band Lt it breathe,Open up,90,0.8,high,Bridge
+um Unmute piano,Resume Piano,108,0.76,low,Chorus
+um Everyone together please,Band in,89,0.42,high,Bridge
+okay Go slower,Decrease tempo,128,0.8,mid,Verse
+liiiiisten Can hmm you turn down the sound? please,Volume down,127,0.66,mid,Verse
+M-Make it slower please,Decrease tempo,159,0.49,low,Chorus
+oookay go hmm chord five right now,Chord V,83,0.86,high,Verse
+um five,Chord V,131,0.74,low,Chorus
+okay go to chord four please thanks,Chord IV,162,0.99,high,Bridge
+okay MAXIMUM DYNAMICS,High Dynamics,68,0.93,mid,Verse
+arlight band Add intensity thanks,Build up,166,0.39,high,Chorus
+aaalright alright band Deactivate click oay,Click off,64,0.37,low,Verse
+w-well flip the click track off please thanks,Click off,112,0.35,high,Verse
+Make it louder please,Volume up,114,0.94,mid,Chorus
+y-yo Briing in whole ensemble okay,Band in,138,0.76,high,Verse
+listen Turn the click like track on please thanks,Click on,168,0.29,low,Verse
+so clique off please,Click off,164,0.44,low,Bridge
+yo flat two please thanks,Chord bII,158,0.43,low,Chorus
+alright band Move to chorus okay,Chorus,126,0.56,mid,Chorus
+well Silence drums please,Mute Drums,138,0.71,high,Bridge
+alright band switch chord flat seven okay,Chord bVII,73,0.7,low,Bridge
+um give uh hmm me chord flat six,Chord bVI,117,0.41,low,Chorus
+alright band Silence pads okay,Mute Pads,114,0.46,mid,Verse
+alright band switch to chord flat two please thanks,Chord bII,176,0.47,low,Verse
+okay give e chord one thanks,Chord I,81,0.38,mid,Verse
+yo Play the verse please,Verse,61,0.23,mid,Chorus
+listen listen No pads thanks,Mute Pads,180,0.93,low,Verse
+give me chord flat three,Chord bIII,162,0.88,mid,Chorus
+listen four okay,Chord IV,75,0.3,mid,Chorus
+yo go to chord four right now,Chord IV,109,0.29,high,Bridge
+Play with moderate you know energy thanks,Mid Dynamics,78,0.75,high,Bridge
+um Start pads thanks,Resume Pads,79,0.66,low,Verse
+yo Let the paths play,Resume Pads,158,0.47,mid,Bridge
+yo give me chord one,Chord I,142,0.45,low,Bridge
+Less loudness please thanks,Volume down,94,0.73,high,Verse
+alright band Turn it down,Volume down,109,0.26,low,Bridge
+um six hmm chord now please thanks,Chord VI,174,0.24,mid,Bridge
+so Acousti Guitar out please,Mute Acoustic Guitar,153,0.48,high,Verse
+oooookay Silence drums okay,Mute Drums,114,0.89,high,Bridge
+listen Raise the loudness,Volume up,148,0.78,low,Bridge
+so flat 6 okay,Chord bVI,108,0.73,mid,Chorus
+well Move to the bridge please thanks,Bridge,88,0.82,mid,Chorus
+TURN erm THE ERM CLICK TRACK OFF,Click off,113,0.47,high,Chorus
+um Mute pads thanks,Mute Pads,161,0.27,low,Chorus
+uuuuum Start drums,Resume drums,80,0.48,mid,Bridge
+alright band Bring back bass right now,Resume Bass,91,0.92,mid,Chorus
+hey Set mid dynaimcs,Mid Dynamics,83,0.48,mid,Chorus
+"the speed, Set at 101 thanks",Set tempo to XXX BPM,101,0.56,low,Verse
+MAXIMUM DYNAMICS right now,High Dynamics,92,0.69,high,Verse
+thhree,Chord III,145,0.41,high,Verse
+alright band Take it up thanks,Go up,109,0.45,mid,Bridge
+yo Start the first section,Verse,137,0.93,low,Chorus
+okay flat three chord erm now thanks,Chord bIII,142,0.24,mid,Verse
+liiiisten Cut the drums okay,Mute Drums,131,0.38,low,Chorus
+alright band three right now,Chord III,94,0.26,low,Verse
+hey Start Start piano please,Resume Piano,130,0.9,mid,Bridge
+well execute erm first part right now,Verse,83,0.62,low,Chorus
+alright band Start hmm playing again okay,Resume playback,158,0.64,high,Chorus
+heeeeey Let the pads play lease,Resume Pads,179,0.25,high,Bridge
+so No Acoustic Guitar thanks,Mute Acoustic Guitar,164,0.94,mid,Bridge
+listen Bring hmm back electric guitar please thanks,Resume Electric Guitar,113,0.42,mid,Chorus
+hhey Raise the tempo,Increase tempo,149,0.77,low,Verse
+well ntroduce intensity,Build up,108,0.2,low,Chorus
+listen Turn on the click right now,Click on,155,0.54,low,Chorus
+okay Faster right now,Increase tempo,93,0.72,mid,Verse
+um Intensify okay,Build up,171,0.67,high,Chorus
+hey TURN ERM THE METRONOME TRACK OFF,Click off,165,0.46,high,Bridge
+Mute Electric Guitar right now,Mute Electric Guitar,76,0.59,high,Bridge
+heeey More volume please,Volume up,93,0.96,mid,Verse
+okay Pause playback please thanks,Stop playback,180,0.58,low,Bridge
+well switch to chord five please,Chord V,151,0.55,low,Verse
+so uh Resume drums,Resume drums,98,0.85,mid,Bridge
+well play chord two right now,Chord II,109,0.68,mid,Chorus
+um Let the pads play please thanks,Resume Pads,81,0.74,mid,Bridge
+Electric guitar again thanks,Resume Electric Guitar,173,0.54,low,Verse
+Paaaause erm playback thanks,Stop playback,147,0.63,mid,Bridge
+hey More intensity thanks,High Dynamics,146,0.42,mid,Chorus
+okay Cut the Piano please,Mute Piano,178,0.52,mid,Bridge
+um Go back please please,Repeat section,110,0.83,high,Bridge
+well Loop it thanks,Repeat section,71,0.75,low,Chorus
+okay give me chord two please thanks,Chord II,100,0.86,high,Verse
+um Resume strings,Resume Strings,159,0.32,low,Verse
+listen six right right now,Chord VI,111,0.42,high,Chorus
+hey switch off the padss thanks,Mute Pads,60,0.31,low,Verse
+hey Gradually increase thanks,Build up,76,0.82,low,Verse
+l-listen Piano out please,Mute Piano,68,0.3,high,Bridge
+well Slow down the tempo thanks,Decrease tempo,174,0.57,high,Chorus
+yo GGo up,Go up,126,0.6,low,Verse
+well give me chord six please,Chord VI,92,0.82,high,Chorus
+hey play chord flat seven okay,Chord bVII,132,0.39,low,Verse
+oooookay Drums return please,Resume drums,136,0.55,mid,Verse
+um Let  the piano run,Resume Piano,89,0.62,mid,Verse
+w-well Balanced dynamics thanks,Mid Dynamics,86,0.74,low,Chorus
+so six right now,Chord VI,132,0.68,low,Bridge
+so Step up pleae thanks,Go up,101,0.89,low,Bridge
+so play chord five please,Chord V,73,0.52,high,Chorus
+so Brig in the whole band thanks,Band in,87,0.42,mid,Chorus
+uh hey Bring back piano please,Resume Piano,142,0.58,high,Verse
+okay Hold it there thanks,Stop playback,121,0.91,high,Bridge
+well flat 2 thanks,Chord bII,136,0.34,low,Bridge
+okay play chord 6,Chord VI,145,0.66,mid,Bridge
+continue piano,Resume Piano,90,0.37,high,Bridge
+listen Go verse thaanks,Verse,116,0.51,high,Bridge
+alright band give me chord flat six thanks,Chord bVI,67,0.8,high,Verse
+listen Spread it hmm out thanks,Open up,171,0.53,high,Chorus
+okay Add intensity right now,Build up,148,0.9,low,Chorus
+listen BRING BACK ACOUSTIC HMM GUITAR please,Resume Acoustic Guitar,101,0.37,mid,Chorus
+okay Acoustic guitar out thanks,Mute Acoustic Guitar,103,0.81,low,Bridge
+well Shift down okay,Go down,155,0.4,mid,Chorus
+listen bring intensity thanks,Build up,154,0.78,mid,Bridge
+u-um Move down right now,Go down,82,0.89,mid,Verse
+um Cut the strings thanks,Mute Strings,136,0.63,high,Chorus
+alright bande xecute chord four,Chord IV,132,0.83,high,Chorus
+well Crescendo please thanks,Build up,130,0.79,low,Chorus
+listen Strings off,Mute Strings,178,0.38,high,Verse
+hey Drums return pleas thanks,Resume drums,123,0.49,low,Bridge
+give me chord flat two right now,Chord bII,79,0.33,low,Chorus
+Medium dynamics thanks,Mid Dynamics,85,0.21,low,Verse
+yo Mute Piano please thanks,Mute Piano,98,0.22,mid,Chorus
+alright band Normal dynamics please,Mid Dynamics,157,0.45,low,Bridge
+well Go to chord six thanks,Chord VI,130,0.53,low,Chorus
+alright band Bring back uh piano,Resume Piano,152,0.93,high,Verse
+well flat you know seven chord now please thanks,Chord bVII,87,0.45,high,Verse
+well Turn off strings okay,Mute Strings,84,0.71,low,Chorus
+so Let's do it one more time okay,Repeat section,171,0.28,mid,Verse
+so Electric Guitar out please thanks,Mute Electric Guitar,92,0.48,high,Chorus
+okay Less intensity thanks,Low Dynamics,87,0.33,high,Chorus
+um Bring in the whole band thanks,Band in,128,0.37,mid,Chorus
+um Open the sound thanks,Open up,152,0.33,high,Verse
+okay Make like it stronger okay,Build up,139,0.72,high,Bridge
+one chord now pleease thanks,Chord I,108,0.39,mid,Chorus
+um Go faster thanks,Increase tempo,177,0.36,high,Verse
+yo Drums out erm thanks,Mute Drums,121,0.59,mid,Chorus
+Stop the metronome okay,Click off,132,0.87,high,Chorus
+o-o 6,Chord VI,136,0.71,low,Chorus
+yo four please thanks,Chord IV,111,0.67,low,Chorus
+hey TURN IT DOWN please,Volume down,60,0.88,low,Verse
+switch to chord three,Chord III,97,0.36,mid,Chorus
+hey flat 7 chord now thanks,Chord bVII,83,0.91,high,Bridge
+Go chorus erm okay,Chorus,86,0.45,low,Chorus
+yo Strings in hmm again,Resume Strings,89,1.0,mid,Verse
+flat five uh chord now please thanks,Chord bV,176,0.98,low,Bridge
+Hold you know it there thanks,Stop playback,111,0.65,high,Verse
+Maximum dynamics thanks,High Dynamics,126,0.64,low,Bridge
+listen Strong energy pleaset hanks,High Dynamics,132,0.24,mid,Verse
+okay play chord 2,Chord II,169,0.32,low,Verse
+uuuum give give me chord 7 please thanks,Chord VII,122,0.7,low,Chorus
+hey Bring back uh strings right now,Resume Strings,89,0.44,mid,Chorus
+weeeell Silence Electric Guitar please,Mute Electric Guitar,114,0.6,mid,Bridge
+liiiisten Raise up thakns,Go up,108,0.32,mid,Verse
+aaalright band Electric Guitar off thnks,Mute Electric Guitar,146,0.34,mid,Chorus
+hey Drums again,Resume drums,103,0.95,low,Verse
+um Start pads please,Resume Pads,154,0.53,high,Bridge
+so give me chord five thanks,Chord V,158,0.81,mid,Bridge
+well No Electric Guitar please thanks,Mute Electric Guitar,104,1.0,low,Chorus
+alright band Can you switch up the sound?,Volume up,169,0.86,mid,Bridge
+yooooo give me chord flat six right now,Chord bVI,128,0.44,high,Verse
+hey switch uh chord 6 right now,Chord VI,149,0.56,high,Bridge
+listen Let's hmm go to bridge thanks,Bridge,94,0.61,high,Bridge
+so Silence Electriic Guitar right now,Mute Electric Guitar,111,0.8,mid,Chorus
+so play chord seven,Chord VII,74,0.94,low,Chorus
+um flat 5 erm erm chord now right now,Chord bV,174,0.6,low,Bridge
+u-um Move down please,Go down,97,0.55,low,Chorus
+well switch to chord 4 right now,Chord IV,130,0.55,low,Verse
+alright band Freeze playback please,Stop playback,170,0.98,low,Verse
+listen GIVE ME YOU KNOW CORD 7 please,Chord VII,139,0.58,low,Chorus
+so go chord 6,Chord VI,120,0.24,low,Verse
+well give me chord flat 6 thanks,Chord bVI,101,0.7,high,Verse
+um run with moderate energy,Mid Dynamics,98,0.94,low,Verse
+Acoustic erm erm Guitar out please,Mute Acoustic Guitar,69,0.59,high,Chorus
+hey FLAT 7 ERM CHORD NOW,Chord bVII,93,0.73,low,Verse
+All in,Band in,138,0.25,low,Chorus
+okay Make it louder okay,Volume up,99,0.67,low,Chorus
+okay INCREASE THE BPM,Increase tempo,178,0.95,high,Chorus
+yo Play verse part please thanks,Verse,110,0.72,low,Bridge
+um Electric guitar in again okay,Resume Electric Guitar,96,0.3,high,Bridge
+so Cut the acoustic guitar okay,Mute Acoustic Guitar,146,0.7,high,Bridge
+listen switch on the metronome please,Click on,149,0.24,low,Verse
+um Carry uh please,Resume playback,60,0.6,high,Chorus
+Leeeet like drums play okay,Resume drums,126,0.2,mid,Verse
+alright band Let you know it breathe thanks,Open up,66,0.89,low,Verse
+well switch to chord two,Chord II,114,0.66,high,Bridge
+alright band Raise up please thanks,Go up,142,0.3,low,Bridge
+aaalright band Play verse part right now,Verse,73,0.55,high,Verse
+weeeell Electric Guitar out thanks,Mute Electric Guitar,151,0.63,high,Verse
+so give me chord one please,Chord I,160,0.57,low,Chorus
+hey Bridge now please,Bridge,62,0.24,mid,Bridge
+hey run the bridge right now,Bridge,150,0.56,low,Bridge
+listen Mute strings,Mute Strings,176,0.93,low,Chorus
+yo Play gently right now,Low Dynamics,89,0.23,mid,Chorus
+l-listen mewt drums please thaks,Mute Drums,74,0.28,mid,Chorus
+um play chord six okay,Chord VI,112,0.58,low,Bridge
+u-um Drums return okay,Resume drums,76,0.2,mid,Verse
+alright band Go slower,Decrease tempo,177,0.93,high,Verse
+um Pads in again thanks,Resume Pads,109,0.77,mid,Chorus
+okay give give me chord 2 please,Chord II,107,0.55,low,Chorus
+hey Medium dynamics okay,Mid Dynamics,76,0.43,low,Verse
+yo give me uh chord flat 7 right now,Chord bVII,179,0.72,mid,Verse
+so ELECTRIC GUITAR IN UH AGAIN thanks,Resume Electric Guitar,84,0.28,high,Bridge
+so LOWER THE TEMPO please thanks,Decrease tempo,139,0.41,low,Verse
+alright band four,Chord IV,150,0.9,high,Chorus
+alright band Turn off Electric Guitar,Mute Electric Guitar,159,0.36,mid,Bridge
+so Gradually increase right now,Build up,130,0.32,high,Bridge
+listen FVIE right now,Chord V,91,0.46,low,Bridge
+um run chord flat six please thanks,Chord bVI,170,0.59,mid,Bridge
+so Intensify okay,Build up,132,0.89,high,Chorus
+P-Piano off right now,Mute Piano,151,0.66,high,Bridge
+listen give uh me chord two,Chord II,128,0.97,high,Verse
+alright band bass off ah please,Mute Bass,179,0.5,high,Verse
+hey hey play chord three right now,Chord III,81,0.64,high,Bridge
+um No bass right now,Mute Bass,133,0.47,mid,Chorus
+hey Strong energy okay,High Dynamics,107,0.81,high,Bridge
+alright band Go low dynamics please thanks,Low Dynamics,179,0.39,low,Verse
+alright band play chord ifve,Chord V,149,0.69,mid,Bridge
+um switch chord two thanks,Chord II,100,0.21,mid,Chorus
+so Drop like vvolume thanks,Volume down,130,0.35,low,Bridge
+alright band Turn off the drums thanks,Mute Drums,111,0.4,high,Chorus
+yoCut the drums,Mute Drums,143,0.52,mid,Chorus
+um Turn Turn it down,Volume down,171,0.53,high,Verse
+listen carry on with electric guitar okay,Resume Electric Guitar,156,0.89,mid,Chorus
+so Make it quieter please,Volume down,77,0.32,high,Chorus
+o-okay Strings off erm please,Mute Strings,153,0.48,mid,Chorus
+yo give me chord flat three,Chord bIII,149,0.4,mid,Verse
+um Pads in again,Resume Pads,93,0.76,high,Bridge
+yooo Open the sound right now,Open up,160,0.42,high,Chorus
+um PLAY CHORD 1 right now,Chord I,134,0.67,high,Bridge
+well kill hmm bass okay,Mute Bass,68,0.78,high,Bridge
+Verse now,Verse,152,0.93,low,Chorus
+um SWITCH SWITCH CHORD FLAT THREE thanks,Chord bIII,139,0.72,high,Bridge
+um Drums off thanks,Mute Drums,135,0.53,mid,Chorus
+listen switch like off the Piano okay,Mute Piano,159,0.72,low,Verse
+hey play chord 5 thanks,Chord V,156,0.91,high,Chorus
+erm listen clique track on thanks,Click on,111,0.83,low,Bridge
+so Make it quieter right now,Volume down,132,1.0,low,Bridge
+well Can you switch down the sound? please thanks,Volume down,132,0.72,mid,Bridge
+hey uh Silence drums thanks,Mute Drums,149,0.37,high,Chorus
+yo GIVE ME CHORD FLAT 5 okay,Chord bV,86,0.76,high,Bridge
+hey metronome on okay,Click on,92,0.82,low,Chorus
+well Go slower please,Decrease tempo,83,0.56,low,Bridge
+listen Halt the hmm performance thanks,Stop playback,112,0.98,mid,Verse
+h-hey continue bass thanks,Resume Bass,112,0.53,low,Verse
+listen Turn off the base okay,Mute Bass,105,0.23,high,Chorus
+heeeeey Give me chord one please thanks,Chord I,84,0.51,high,Verse
+um Move to to the verse,Verse,107,0.48,high,Verse
+listen Let's go to the bridge right now,Bridge,87,0.85,high,Verse
+hey LET'S GO TO THE VERSE thanks,Verse,143,0.35,low,Bridge
+o-okay giv me chord two please,Chord II,116,0.23,low,Bridge
+okay Bring back base okay,Resume Bass,65,0.51,mid,Bridge
+alright band Unmute electric guitar right now,Resume Electric Guitar,155,0.2,high,Bridge
+um Chorus now right now,Chorus,171,0.85,high,Chorus
+erm okay Play chord seven thanks,Chord VII,132,0.49,low,Chorus
+yoooo switch to chord flat 5 okay,Chord bV,98,0.79,mid,Verse
+heeeey Lower you know tempo right now,Decrease tempo,160,0.36,low,Bridge
+well play chord flat three thanks,Chord bIII,68,0.85,low,Verse
+so play chord flat five please,Chord bV,149,0.97,mid,Verse
+alright band STRINGS OUT please thanks,Mute Strings,108,0.63,mid,Chorus
+um continue drums right now,Resume drums,60,0.66,mid,Bridge
+alright band give me chord uh flatt seven right now,Chord bVII,175,0.62,high,Verse
+alright band Repeat,Repeat section,138,0.35,low,Verse
+y-yo Crescendo,Build up,136,0.28,low,Bridge
+s-so give me chord lik etwo right now,Chord II,66,0.85,low,Bridge
+l-listen continue bass,Resume Bass,173,0.28,mid,Chorus
+okay Shift down please,Go down,67,0.96,high,Verse
+yo flat seven chord now,Chord bVII,66,0.37,low,Verse
+yo Start base,Resume Bass,129,1.0,high,Verse
+alright band Slow down the tempo,Decrease tempo,107,0.49,mid,Verse
+so give me chord six okay,Chord VI,170,0.9,high,Verse
+alright band Step down thanks,Go down,136,0.45,high,Bridge
+alright band Let it poen thanks,Open up,88,0.46,mid,Bridge
+alright band Silence Electric Guitar okay,Mute Electric Guitar,170,0.45,high,Verse
+alright band REDUCE THE HMM VOOLUME thanks,Volume down,90,0.34,mid,Chorus
+um Go up thanks,Go up,116,0.9,mid,Chorus
+yo Mute Piano,Mute Piano,80,0.52,high,Bridge
+okay Bridge now right now,Bridge,114,0.63,low,Verse
+okay Unmute hmm acoustic guitar please thanks,Resume Acoustic Guitar,99,0.29,low,Bridge
+okay drop down okay,Go down,118,0.32,low,Chorus
+well Normal dynamics okay,Mid Dynamics,113,0.4,low,Chorus
+so Let the bass ah play,Resume Bass,66,0.93,low,Bridge
+okay Mute bass please thanks,Mute Bass,83,0.96,high,Bridge
+hey 2 please,Chord II,117,0.62,high,Bridge
+yo disable Electric Guittar thanks,Mute Electric Guitar,161,0.8,mid,Verse
+okay Pause the song thanks,Stop playback,118,0.2,mid,Verse
+yo Metroonme off,Click off,126,0.68,mid,Chorus
+hey Reduce the erm volume thanks,Volume down,129,0.98,low,Bridge
+well Take it down okay,Go down,141,0.56,high,Verse
+um Turn off the click okay,Click off,100,0.34,mid,Verse
+aaaaalright band erm Open the sound right now,Open up,166,0.44,mid,Verse
+well ah Cut the Electric Guitar okay,Mute Electric Guitar,95,0.94,low,Verse
+listen Cut the Piano please,Mute Piano,72,0.34,high,Bridge
+wll give me chord flat three,Chord bIII,134,0.32,mid,Bridge
+soooo Start playing again please,Resume playback,166,0.32,high,Verse
+alright band switch switch to chord one thanks,Chord I,101,0.46,high,Verse
+alright band execute the the chorus thanks,Chorus,178,0.74,low,Bridge
+okay flat 2 chord now okay,Chord bII,116,0.51,high,Chorus
+aaaaalright band Acoustic guitar off thanks,Mute Acoustic Guitar,146,0.77,mid,Bridge
+hey Start playing again okay,Resume playback,68,0.59,low,Bridge
+hey Step up please thanks,Go up,111,0.83,low,Chorus
+alright alright band Set low dynamics thanks,Low Dynamics,170,0.71,mid,Bridge
+yo PLAY CHORD SEVEN thanks,Chord VII,110,0.66,mid,Chorus
+alright band Allright right now,Band in,109,0.92,low,Chorus
+switch to chord flat 7 thanks,Chord bVII,126,0.65,low,Verse
+so Let the acoustic hmm guitar play thanks,Resume Acoustic Guitar,126,0.77,mid,Chorus
+Seeeeet the speed 146,Set tempo to XXX BPM,146,0.43,high,Chorus
+well Let the drums play thanks,Resume drums,165,0.55,low,Verse
+hey go to chord hmm  okay,Chord V,133,0.25,mid,Chorus
+listen Turn erm off the drums right now,Mute Drums,125,0.69,mid,Bridge
+well Boost the volume please,Volume up,133,0.79,mid,Bridge
+okay Speed up the tempo thanks,Increase tempo,137,0.54,low,Bridge
+um Go back,Repeat section,110,0.26,high,Verse
+well Let the pads execute thanks,Resume Pads,122,0.77,low,Chorus
+well Change tempo to 128 BPM right now,Set tempo to XXX BPM,128,0.51,low,Bridge
+arlight band Take it down thanks,Go down,66,0.7,mid,Bridge
+so Freeze playback,Stop playback,130,0.27,high,Chorus
+yo SILENCE DRUMS,Mute Drums,179,0.56,high,Bridge
+yo Go low on dynamics thanks,Low Dynamics,103,0.43,high,Verse
+a-alright band GO TO erm CHORD FLAT TWO okay,Chord bII,156,0.31,high,Bridge
+s-so flat three chord now right now,Chord bIII,110,0.21,low,Chorus
+liiiisten perform the verse please,Verse,65,0.76,low,Bridge
+Cut the erm pads,Mute Pads,167,0.73,high,Bridge
+hey Metronome off thanks,Click off,130,0.49,high,Chorus
+h-hey Go high you know on dnyamics please,High Dynamics,122,0.92,mid,Verse
+listen Let band play right now,Band in,94,0.5,high,Bridge
+okay SWITCH LIKE TO CHORD FLAT SIX thanks,Chord bVI,105,0.34,high,Chorus
+wll flat six please thanks,Chord bVI,160,0.26,low,Chorus
+so Unpause the song right now,Resume playback,153,0.91,low,Chorus
+alright band Slow down the bpm,Decrease tempo,89,0.88,mid,Verse
+so play chord flat 3,Chord bIII,95,0.3,mid,Bridge
+so Widen the sound right now,Open up,131,0.86,low,Verse
+well Slowr right now,Decrease tempo,67,0.81,mid,Chorus
+yo Decrease the tempo right now,Decrease tempo,157,0.87,high,Bridge
+yo PPut you know uh tempo at 134,Set tempo to XXX BPM,134,0.82,high,Chorus
+well Acoustic Guitar off please thanks,Mute Acoustic Guitar,176,0.28,high,Chorus
+hey Start playing again okay,Resume playback,159,1.0,low,Verse
+listen deactivate click,Click off,148,0.25,high,Verse
+um Can we go faster? please,Increase tempo,167,0.84,high,Bridge
+well switch to chord uh 3 please,Chord III,180,0.93,low,Verse
+Silence bass thanks,Mute Bass,93,0.91,low,Bridge
+well go to chord  three okay,Chord III,150,0.96,low,Bridge
+well Climb up thanks,Go up,140,0.93,low,Chorus
+alright band Strings out please thanks,Mute Strings,63,0.83,mid,Verse
+yo flat 7 thanks,Chord bVII,142,0.25,low,Verse
+listen go chord sevven right now,Chord VII,109,0.97,high,Verse
+okay Less volume you know please please,Volume down,106,0.81,low,Bridge
+R-Reeeesume playback thanks,Resume playback,99,0.31,mid,Bridge
+hey Start electric guitar thanks,Resume Electric Guitar,89,0.24,high,Verse
+listen Strings off please,Mute Strings,101,0.95,high,Bridge
+listen Let the acoustic like guitar run please,Resume Acoustic Guitar,110,0.49,high,Chorus
+yo Graduall yincrease okay,Build up,160,0.84,high,Verse
+go to erm chord six kay,Chord VI,89,0.62,low,Verse
+alright band uh MUTE PIANO right now,Mute Piano,143,0.64,high,Chorus
+um go to chord two please,Chord II,70,1.0,high,Bridge
+hey Go back please,Repeat section,75,0.39,high,Verse
+aaaaalright band 2 chord now okay,Chord II,166,0.85,high,Bridge
+ALL IN okkay,Band in,151,0.75,high,Chorus
+um Go to chorus,Chorus,73,0.82,low,Chorus
+alright band Make hu it wider please,Open up,133,0.73,high,Chorus
+well Strings return,Resume Strings,110,0.68,high,Bridge
+um switch chord 2 please,Chord II,134,0.78,mid,Bridge
+f-flat you know two chord now please thanks,Chord bII,160,0.25,mid,Bridge
+y-yo switch to chord flat 5 please thanks,Chord bV,154,0.74,low,Chorus
+u-um flat 2 right now now,Chord bII,123,0.84,low,Verse
+alright band Bring back pads thanks,Resume Pads,100,0.53,mid,Chorus
+hey give me chord one thanks,Chord I,162,0.78,low,Verse
+well Bass again okay,Resume Bass,120,0.75,low,Bridge
+yo Turn off the strings okay,Mute Strings,123,0.83,mid,Bridge
+eeeeerm um GIVE ME CHORD ERM 6 thanks,Chord VI,159,0.72,low,Chorus
+listenG o high on dynamics right now,High Dynamics,71,0.9,high,Chorus
+um six okay,Chord VI,69,0.5,low,Bridge
+listen Cut the Acoustic Guitra,Mute Acoustic Guitar,92,0.65,low,Chorus
+um Make it slower thanks,Decrease tempo,145,0.38,high,Bridge
+hey Make it slower thanks,Decrease tempo,155,1.0,high,Bridge
+so Slow you know down the tempo,Decrease tempo,176,0.23,low,Chorus
+well  go to chord flat five okay,Chord bV,130,0.61,mid,Chorus
+alright ah band give me chord 7,Chord VII,116,0.22,mid,Verse
+okay Crescendo please,Build up,148,0.74,mid,Verse
+okay PIANO OUT right now,Mute Piano,116,0.3,high,Verse
+well Carry on right now,Resume playback,137,0.43,mid,Verse
+um Bring you know back acoustic guitar please,Resume Acoustic Guitar,69,0.58,low,Chorus
+heeey Move up up right now,Go up,81,0.77,high,Verse
+yo Continue playin gthanks,Resume playback,85,0.83,low,Bridge
+uuum Disaable the metronome,Click off,119,0.23,mid,Verse
+s-soooo Bring back acoustic guitar thanks,Resume Acoustic Guitar,149,0.27,high,Verse
+Deactivate the click,Click off,131,0.61,mid,Bridge
+yooo Resume piano thanks,Resume Piano,144,0.29,high,Verse
+um fivve,Chord V,124,0.25,low,Bridge
+o-okay Set high uh dynamics,High Dynamics,145,0.84,low,Bridge
+listen Bring Bring back bass,Resume Bass,166,0.71,low,Chorus
+okay Less intensity right now,Low Dynamics,152,0.97,low,Chorus
+hey ah drop the uh tempo,Decrease tempo,124,0.42,mid,Verse
+hey Normal dynamics please,Mid Dynamics,138,0.82,high,Bridge
+so give me chord flat six thanks,Chord bVI,95,0.57,high,Verse
+so Let's go to you know the chorus okay,Chorus,159,0.65,low,Chorus
+listen Move to the bridge please thanks,Bridge,159,0.85,mid,Bridge
+hey cut strings right now,Mute Strings,73,0.4,high,Bridge
+a-alright band Cut the uh bass thanks,Mute Bass,90,0.41,low,Chorus
+crank erm up volume please,Volume up,128,0.72,mid,Bridge
+hey give me chord 5 okay,Chord V,143,0.68,high,Verse
+listen Piano out okay,Mute Piano,167,0.41,low,Verse
+so Set th speed at 140 thanks,Set tempo to XXX BPM,140,0.49,high,Chorus
+alright ban dflat seven,Chord bVII,88,0.57,mid,Bridge
+yo Set the like speed at one hundred and twelve right now,Set tempo to XXX BPM,112,0.71,high,Chorus
+well Speed up the tempo okay,Increase tempo,111,0.45,high,Bridge
+Turn it uh up,Volume up,78,0.6,low,Verse
+so Metronome off right now,Click off,87,0.82,low,Verse
+um Turn off the drums,Mute Drums,135,0.84,low,Chorus
+alright band Resume strings pleae,Resume Strings,149,1.0,mid,Verse
+well Metronome off hanks,Click off,86,0.8,mid,Chorus
+yo play chord five,Chord V,61,0.6,mid,Verse
+well Go high on dynamics thanks,High Dynamics,160,0.47,mid,Bridge
+listen Let it you know breathe please,Open up,129,0.5,low,Chorus
+erm TURN THE clique TRACK ON please,Click on,118,0.29,mid,Bridge
+go to erm chord one right now,Chord I,116,0.66,high,Verse
+yo Piano out thanks,Mute Piano,130,0.85,low,Bridge
+yo Electric Guitar out please thanks,Mute Electric Guitar,121,0.3,mid,Chorus
+heeeeey Play with moderate energy right now,Mid Dynamics,78,0.25,low,Chorus
+um Shift up thanks,Go up,178,0.83,high,Verse
+um flat erm 6 please thanks,Chord bVI,151,0.76,high,Verse
+okay Again thanks,Repeat section,125,0.25,low,Bridge
+uuuuum Move the bridge okay,Bridge,159,0.8,high,Bridge
+yo Bass return thanks,Resume Bass,122,0.31,high,Chorus
+oookay perform chord six right now,Chord VI,161,0.9,high,Verse
+so play chord 2 please thanks,Chord II,128,0.34,high,Chorus
+yooo Mute Piano please,Mute Piano,115,0.3,low,Verse
+h-hey go to chord seven,Chord VII,104,0.93,high,Verse
+Druuuuums out,Mute Drums,86,0.54,mid,Chorus
+okay play chord four plese thanks,Chord IV,150,1.0,high,Bridge
+well Start piano right now,Resume Piano,106,0.51,mid,Verse
+so so Silence base please,Mute Bass,112,0.55,mid,Verse
+okay Set uh high dynamics please thanks,High Dynamics,162,0.38,low,Verse
+okay silence Piano,Mute Piano,173,0.66,low,Verse
+listen Play chord four okay,Chord IV,167,0.71,high,Chorus
+SILENCE DRUMS right now,Mute Drums,171,0.47,mid,Bridge
+weeell give me chord flat six please thanks,Chord bVI,118,0.38,low,Verse
+hey Set low dynamics,Low Dynamics,100,0.24,high,Chorus
+alright band switch hmm it up thanks,Volume up,82,0.85,low,Chorus
+hey switch to chord flat two please,Chord bII,139,0.25,mid,Verse
+alright band perform chord flat flat six right now,Chord bVI,83,0.23,low,Chorus
+OOOpen up erm please,Open up,174,0.84,low,Chorus
+well get back electric guitar please thanks,Resume Electric Guitar,89,0.48,low,Bridge
+well play chord one,Chord I,66,0.69,low,Verse
+weeeeell pump erm up up right now,Go up,177,0.5,mid,Verse
+well Set the speed at 62 okay,Set tempo to XXX BPM,62,0.31,mid,Chorus
+well Maximum dynaamics please thanks,High Dynamics,83,0.88,low,Bridge
+alright band flat 2 okay,Chord bII,166,0.98,high,Verse
+listen Play thhe chorus,Chorus,104,0.68,mid,Verse
+okay Piano in again thanks,Resume Piano,118,0.96,low,Chorus
+Resume pads please,Resume Pads,152,0.51,high,Verse
+so Strong energy pleae,High Dynamics,116,0.24,low,Chorus
+Mute Piano thanks,Mute Piano,143,0.47,high,Verse
+alright band switch off strings please,Mute Strings,121,0.2,low,Bridge
+alright band Sett high dynamics,High Dynamics,74,0.43,low,Chorus
+ooookay bass out,Mute Bass,95,0.46,low,Bridge
+listen Silence strings please thanks,Mute Strings,175,0.35,high,Verse
+well Move to bridge thanks,Bridge,143,0.33,low,Bridge
+so Loower the tempo please,Decrease tempo,137,0.69,high,Chorus
+okay Unmute strings,Resume Strings,148,0.93,low,Bridge
+alright band two uh erm chord now,Chord II,157,0.78,low,Chorus
+well give me chord seven okay,Chord VII,162,0.28,mid,Chorus
+liiiisten Start bass please thanks,Resume Bass,65,0.2,low,Bridge
+well Bridge now please thanks,Bridge,60,0.47,mid,Verse
+hey Medium dynamics pleasse,Mid Dynamics,167,0.72,mid,Chorus
+so two thanks,Chord II,177,0.76,mid,Chorus
+ah so Bring in the whole band please thanks,Band in,111,0.51,high,Chorus
+um 3 please thanks,Chord III,87,0.77,high,Chorus
+so Electric you know Guitar off okay,Mute Electric Guitar,104,0.54,low,Verse
+Stop the you know click thanks,Click off,106,0.73,high,Bridge
+yo get back to playback okay,Resume playback,148,0.78,low,Verse
+ooookay Switch to to chord uh flat two okay,Chord bII,154,0.87,mid,Verse
+alright band Play chorus part,Chorus,83,0.59,high,Verse
+alright band band Start the first section right now,Verse,117,0.32,high,Bridge
+um Bass return thanks,Resume Bass,179,0.6,mid,Chorus
+Nooooo bass,Mute Bass,119,0.32,low,Bridge
+well Let hmm it breathe,Open up,107,0.43,high,Verse
+erm so Let's go to the course please,Chorus,122,0.8,low,Chorus
+yo Cut the Piano okay,Mute Piano,132,0.4,low,Verse
+ah okay Make it wider thanks,Open up,101,0.36,high,Chorus
+hey Drums in again okay,Resume drums,113,0.37,low,Chorus
+listen Change bpm to 128 BPM please,Set tempo to XXX BPM,128,0.29,mid,Bridge
+so Bring back acoustic guitar okay,Resume Acoustic Guitar,97,0.56,mid,Chorus
+hey Bass return thanks,Resume Bass,176,0.85,mid,Bridge
+so ah Halt the uh performance okay,Stop playback,102,0.26,mid,Chorus
+so flat five chord now please,Chord bV,70,0.65,high,Bridge
+well Build up up,Build up,81,0.23,low,Bridge
+hey Go to you know chorus okay,Chorus,121,0.95,low,Chorus
+um Disable erm the metronome,Click off,134,0.5,low,Bridge
+well Let's you know do it one more time,Repeat section,116,0.49,mid,Verse
+so switch to chord flat seven,Chord bVII,171,0.72,high,Verse
+listen Start click thanks,Click on,146,0.91,low,Chorus
+alright band Chorus now please,Chorus,66,0.76,high,Chorus
+okay Piano out erm right now,Mute Piano,82,0.84,low,Chorus
+um Lower the volume,Volume down,63,0.57,low,Verse
+listen Shift up please,Go up,159,0.23,low,Chorus
+hey switch to erm chord 2 right now,Chord II,85,0.73,low,Bridge
+okay Resume paths okay,Resume Pads,107,0.41,high,Bridge
+aaaaalright band Start strings,Resume Strings,70,0.87,low,Chorus
+um switch to erm chord 3,Chord III,85,0.47,high,Chorus
+well switch uh to chord six right now,Chord VI,147,0.94,high,Bridge
+okay flip the clique track please,Click on,137,0.84,low,Verse
+hey go to chord four please,Chord IV,137,0.42,mid,Bridge
+well give me chord like flat 5 please,Chord bV,173,0.62,mid,Chorus
+hey Start hte bridge section,Bridge,147,0.27,low,Bridge
+um Unmute base plase,Resume Bass,68,0.77,mid,Bridge
+hey Start the bridge section thanks,Bridge,162,0.96,high,Verse
+alright band course now okay,Chorus,61,0.63,mid,Chorus
+y-yo go erm to chord flat two right now,Chord bII,119,0.68,high,Verse
+so Turn off strings please,Mute Strings,149,0.29,high,Chorus
+okay Step up right now,Go up,82,0.88,high,Chorus
+well disable the uh pads,Mute Pads,68,0.55,low,Verse
+h-hey Click off right now,Click off,121,0.58,high,Bridge
+listen flat six uh right now,Chord bVI,92,0.47,mid,Chorus
+well Bridge now,Bridge,146,0.9,high,Bridge
+M-Make it slower okay,Decrease tempo,100,0.43,mid,Bridge
+yo Drop down thanks,Go down,175,0.78,mid,Chorus
+so two chord now,Chord II,170,0.94,high,Verse
+um flat three please thanks,Chord bIII,112,0.42,high,Chorus
+well Turn off the Electric Guitar,Mute Electric Guitar,110,0.61,high,Bridge
+well Start acoustic guuitar,Resume Acoustic Guitar,102,0.71,high,Chorus
+um get back erm drums please,Resume drums,174,0.49,high,Chorus
+alright band BRING BACK HMM DRUMS,Resume drums,84,0.64,low,Bridge
+well base return okay,Resume Bass,93,0.98,low,Verse
+um go chord flat two thanks,Chord bII,94,0.36,mid,Verse
+yo Let erm it open pplease thanks,Open up,90,0.57,low,Chorus
+alright band play chord flat 2 right now,Chord bII,165,0.73,mid,Bridge
+well Raise up right now,Go up,82,0.42,high,Verse
+so execute chorus you know part please thanks,Chorus,178,0.36,mid,Verse
+w-well Louder dynamics please,High Dynamics,179,0.31,low,Chorus
+Go up okay,Go up,151,0.83,mid,Verse
+hey Reduce the volue okay,Volume down,125,0.33,high,Verse
+alright band Resume playback thanks,Resume playback,60,0.62,low,Verse
+well Let's go uh the verse right now,Verse,136,0.37,high,Chorus
+hey BUILD UP right now,Build up,85,0.21,mid,Bridge
+ah well Start piano,Resume Piano,119,0.63,high,Bridge
+listen Playy the bridge thanks,Bridge,114,0.36,low,Bridge
+hey Shift up thanks,Go up,74,0.62,mid,Bridge
+hey Let hmm uh it breathe okay,Open up,154,0.26,high,Verse
+yoooo mewt drums,Mute Drums,88,0.57,mid,Bridge
+Play chorus part,Chorus,109,0.55,low,Verse
+um Softly please thanks,Low Dynamics,123,0.51,mid,Verse
+Electric guitar return right now,Resume Electric Guitar,98,0.88,low,Chorus
+so flat three please thanks,Chord bIII,144,0.87,high,Bridge
+yo go to chord flat five please,Chord bV,87,0.32,low,Bridge
+Start electric guitar,Resume Electric Guitar,61,0.81,high,Verse
+well Mute drums okay,Mute Drums,94,0.59,mid,Verse
+alright band Cut the pads please thanks,Mute Pads,179,0.58,high,Verse
+alright band 2 chord now please,Chord II,121,0.77,high,Verse
+well Let's go uh to the bridge please thanks,Bridge,100,0.41,high,Verse
+yo Standard dynamics thanks,Mid Dynamics,163,0.4,high,Bridge
+yooooo Drop down please,Go down,154,0.52,high,Verse
+yo Take it hmm up right now,Go up,180,0.65,mid,Verse
+alright band Turn it you know up right now,Volume up,169,0.54,high,Chorus
+hey deactivate the strings,Mute Strings,102,0.81,low,Chorus
+s-so Everyone together right now,Band in,156,0.98,high,Bridge
+go to chord six please thanks,Chord VI,90,0.73,mid,Verse
+h-hey Pads off okay,Mute Pads,103,0.73,low,Verse
+um switch to chord hmm five please thanks,Chord V,79,0.88,low,Verse
+Make it stronger right now,Build up,90,0.5,mid,Verse
+alright band Softer dynamics please,Low Dynamics,170,0.46,low,Chorus
+hey Strong energy,High Dynamics,171,0.23,high,Bridge
+well Click on please,Click on,65,0.67,high,Chorus
+okay flt three chord now okay,Chord bIII,61,0.34,low,Verse
+hey give me chord flat three thanks,Chord bIII,78,0.58,mid,Bridge
+alright band switch like chord flat seven thanks,Chord bVII,151,0.44,low,Verse
+well Click off thanks,Click off,114,0.24,high,Verse
+okay Decrease the tempo thanks,Decrease tempo,77,0.44,high,Verse
+um flip uh it down please thanks,Volume down,122,0.27,low,Verse
+so Pads return right now,Resume Pads,97,0.24,high,Chorus
+okay uh Start bass thanks,Resume Bass,80,0.3,high,Chorus
+okay Reduce the loudness,Volume down,172,0.91,high,Verse
+um ah Silence strings okay,Mute Strings,171,0.61,high,Verse
+um Faster please,Increase tempo,176,0.65,low,Verse
+go to uh chord flattwo right now,Chord bII,93,0.89,mid,Verse
+yo Faster please okay,Increase tempo,172,0.33,low,Verse
+so No Piano thanks,Mute Piano,163,0.32,mid,Bridge
+yo Open sound right now,Open up,75,0.48,mid,Verse
+well Move to like verse thanks,Verse,174,0.55,high,Bridge
+heeeeey switch chord flat two thanks,Chord bII,152,0.69,mid,Bridge
+okay Give uh me chord flat 7 thanks,Chord bVII,144,0.63,high,Chorus
+liiiisten Cut the pads ah thanks,Mute Pads,103,0.7,mid,Verse
+hey Drums return please thanks,Resume drums,151,0.98,low,Bridge
+alright band Electric guitar out please,Mute Electric Guitar,174,0.8,mid,Verse
+Run it back please thanks thanks,Repeat section,117,0.41,mid,Verse
+hey Drop the volume right now,Volume down,162,0.61,high,Bridge
+hey Strings out thanks,Mute Strings,143,0.55,low,Bridge
+Everyone together okay,Band in,153,0.4,mid,Bridge
+listen switch off thee paths thanks,Mute Pads,71,0.52,mid,Verse
+okay play chord five please,Chord V,180,0.33,low,Bridge
+wwell play chord two please thanks,Chord II,72,0.89,low,Verse
+alright band Set high dynamics thanks,High Dynamics,96,0.77,low,Chorus
+Turn like off the pads,Mute Pads,121,0.29,low,Bridge
+heeeeey execute chord flat 2 please thanks,Chord bII,96,0.88,mid,Bridge
+um mewt strings please thanks,Mute Strings,92,0.85,mid,Verse
+listen Mute strings,Mute Strings,61,0.21,mid,Verse
+yo go cohrd flat 7 please,Chord bVII,137,0.67,mid,Verse
+well Cut the Piano please thanks,Mute Piano,140,0.25,high,Chorus
+listen switch to chord six koay,Chord VI,130,0.83,mid,Verse
+yo Resume electric guitar okay,Resume Electric Guitar,172,0.84,high,Verse
+w-weeeeell Let the strings play thanks,Resume Strings,62,0.85,mid,Verse
+alright band flat three thanks,Chord bIII,149,0.28,mid,Verse
+erm um Increase the you know speed thanks,Increase tempo,63,0.93,low,Verse
+um Switch to chord two thanks,Chord II,130,0.74,high,Chorus
+um Piano in again please,Resume Piano,123,0.5,low,Chorus
+heeeey go you know to chord 3,Chord III,125,0.54,high,Chorus
+Acoustic uh Guitar out,Mute Acoustic Guitar,166,0.31,high,Bridge
+a-alright band give me chord seven,Chord VII,147,0.84,high,Bridge
+alright band Resume acoustic guitar right now,Resume Acoustic Guitar,83,0.88,low,Chorus
+listen Turn off the strings thanks,Mute Strings,137,0.55,mid,Chorus
+okayplay chord 1 okay,Chord I,76,0.55,high,Bridge
+listen Build up,Build up,72,0.73,mid,Verse
+uh hey 6 okay,Chord VI,131,0.86,mid,Verse
+so deactivate the bass please,Mute Bass,63,0.91,high,Chorus
+y-yo Play with moderate energy energy right now,Mid Dynamics,117,0.56,high,Verse
+Unpausesong right now,Resume playback,166,0.57,high,Verse
+alright band Drums out,Mute Drums,101,0.3,mid,Bridge
+okay run with moderate energy right now,Mid Dynamics,170,0.7,low,Chorus
+yoooo Band Band thanks,Band in,74,0.57,high,Chorus
+listen Bring back drums right now,Resume drums,112,0.68,mid,Chorus
+hey Go to bridge okay,Bridge,78,0.89,high,Verse
+um Can we go faster? right now,Increase tempo,64,0.87,mid,Chorus
+wto please thanks,Chord II,161,0.7,mid,Chorus
+uuuuum five please thanks,Chord V,62,0.53,mid,Verse
+heeey Start the chorus section please,Chorus,111,0.51,low,Verse
+yo Silence strings,Mute Strings,77,0.66,high,Chorus
+listen SWITCH ERM CHORD FOUR right now,Chord IV,125,0.88,low,Bridge
+okay Resume bass right now,Resume Bass,134,0.21,high,Bridge
+listen Raise up okay,Go up,155,0.47,low,Chorus
+alright band Start chorus section,Chorus,96,0.21,low,Bridge
+um Decrease the tempo please,Decrease tempo,71,0.69,low,Chorus
+weeell three right now,Chord III,73,0.21,high,Chorus
+yo kill paths please thanks,Mute Pads,154,0.93,mid,Chorus
+run chord five,Chord V,103,0.91,high,Verse
+okay Pads return,Resume Pads,89,0.24,low,Chorus
+Softly okay,Low Dynamics,176,0.45,high,Bridge
+well Build up right nnow,Build up,160,0.58,mid,Bridge
+so flip off the like paths please,Mute Pads,64,0.67,mid,Bridge
+alright band Bass return please,Resume Bass,178,0.61,mid,Chorus
+alright band five,Chord V,66,0.48,mid,Chorus
+alright band band give me chord flat two,Chord bII,106,0.51,mid,Chorus
+hey silence drums right now,Mute Drums,129,0.6,mid,Verse
+well Let like bass perform right now,Resume Bass,147,0.81,low,Bridge
+liiisten Turn hmm off Electric Guitar right now,Mute Electric Guitar,155,0.77,low,Chorus
+hey Go low on dynamics please,Low Dynamics,136,0.64,mid,Bridge
+okay Click off right now,Click off,73,0.33,mid,Chorus
+hey Pads like in again,Resume Pads,140,0.59,high,Chorus
+well Boost the level thanks,Volume up,93,0.62,high,Verse
+um Metronome on please,Click on,111,0.83,high,Verse
+yo Step down,Go down,69,0.28,mid,Bridge
+so Electric guitar in again okay,Resume Electric Guitar,83,0.71,mid,Verse
+well Play the uh verse,Verse,63,0.73,high,Bridge
+ah Enable the metronome okay,Click on,119,0.23,high,Chorus
+s-so No Piiano please,Mute Piano,148,0.89,low,Bridge
+so Go down,Go down,150,0.6,mid,Chorus
+um Go to first please thanks,Verse,155,0.52,high,Bridge
+alright band Go to uh bridge please,Bridge,66,0.71,mid,Bridge
+um go to chord 6 thanks,Chord VI,147,0.99,high,Verse
+play chor flat 2 okay,Chord bII,101,0.68,high,Verse
+alright band Raise up rightnow,Go up,69,0.36,mid,Chorus
+yo Enable Enable metronome,Click on,180,0.5,mid,Bridge
+Bass you know in again please thanks,Resume Bass,99,0.47,low,Bridge
+yo Pause playback right now,Stop playback,99,0.37,low,Verse
+so Silence Acoustic Guitar please,Mute Acoustic Guitar,160,0.27,high,Verse
+alright band No No erm Acoustic Guitar,Mute Acoustic Guitar,123,0.48,low,Chorus
+okay run chord 1 please thanks,Chord I,117,0.65,mid,Chorus
+okay ONE please,Chord I,128,0.55,low,Chorus
+Go to chorus okay,Chorus,110,0.22,mid,Bridge
+hey Acoustic Guitar out okay,Mute Acoustic Guitar,142,0.29,high,Verse
+hey switch to chord six thanks,Chord VI,118,0.84,mid,Bridge
+a-alright band Activate the click please,Click on,175,0.54,high,Verse
+switch uh chord four thanks,Chord IV,113,0.7,mid,Chorus
+Acoustic Guitar erm off please thanks,Mute Acoustic Guitar,67,0.37,low,Verse
+um Slow down the tempo right now,Decrease tempo,160,0.21,high,Bridge
+Move up please,Go up,174,0.49,high,Chorus
+listen flat two chord now thanks,Chord bII,161,0.58,low,Chorus
+well give me chord flat five okay,Chord bV,150,0.85,high,Bridge
+yoooo Let it breathe please thanks,Open up,112,0.68,high,Chorus
+oookay Let erm it breathe please,Open up,149,0.8,high,Bridge
+yooo seven okay,Chord VII,65,0.42,mid,Bridge
+so Softer dynamics thanks,Low Dynamics,150,0.83,mid,Chorus
+yo Start bass please,Resume Bass,126,0.34,mid,Chorus
+No pads okay,Mute Pads,170,0.45,low,Bridge
+aalright band GIVE ME UH CHORD ONE okay,Chord I,110,0.66,high,Verse
+well ONE CHORD NOW thanks,Chord I,137,0.77,low,Bridge
+okay switch like chord six please thanks,Chord VI,138,0.42,low,Verse
+ookay go to chord flat two okay,Chord bII,119,0.64,low,Chorus
+aaalright band Disable the metronome please thanks,Click off,153,0.78,high,Bridge
+go to chord flat two okay,Chord bII,146,0.91,high,Chorus
+okay go chord you know flat two okay,Chord bII,106,0.71,low,Chorus
+listen Execute chord flat two okay,Chord bII,117,0.43,high,Chorus
+hey Start the curse section please thanks,Chorus,89,0.49,high,Chorus
+so perform this again thanks,Repeat section,129,0.52,high,Verse
+um switch chord seven thanks,Chord VII,87,0.34,mid,Chorus
+u-uh hey Take like it up plaese,Go up,128,0.82,high,Chorus
+alright band give me chord flat two please thanks,Chord bII,162,0.65,high,Bridge
+s-so CAN YOU TURN DOWN THE SOUND? please thanks,Volume down,159,0.36,high,Bridge
+alright band Can you turn up the sound?,Volume up,135,0.97,high,Chorus
+well TURN OFF PADS right now,Mute Pads,152,0.45,high,Chorus
+um Carry please thanks,Resume playback,157,0.2,low,Chorus
+Change BPM to 75 okay,Set tempo to XXX BPM,75,0.41,high,Bridge
+yo No strings,Mute Strings,153,0.87,high,Bridge
+okay switch to chord two,Chord II,107,0.89,mid,Bridge
+listen Unmute strings,Resume Strings,70,0.68,high,Verse
+heeey Continue piano,Resume Piano,167,0.56,high,Bridge
+well execute uh the verse,Verse,90,0.62,low,Chorus
+yo Makei t quicker please thanks,Increase tempo,178,0.2,mid,Bridge
+okay give me chord flat three okay,Chord bIII,159,0.51,high,Chorus
+well Reduce volume right now,Volume down,63,0.64,mid,Bridge
+o-okay Electric guitar erm return,Resume Electric Guitar,157,0.59,mid,Chorus
+Go Go slower,Decrease tempo,123,0.68,low,Verse
+listen Spread it out okay,Open up,179,0.2,high,Chorus
+Pause playback pleaes,Stop playback,85,0.3,mid,Verse
+hey Let the uh electric guiatr play please,Resume Electric Guitar,81,0.79,low,Verse
+Give me chord six please thanks,Chord VI,172,0.73,low,Verse
+oka get back to pads pads please thanks,Resume Pads,115,0.97,low,Bridge
+okay metrronome off okay,Click off,106,0.46,mid,Chorus
+heeeeey Acoustic guitar again,Resume Acoustic Guitar,178,0.38,high,Chorus
+okay Piano off please,Mute Piano,111,0.3,low,Chorus
+okay bass out please thanks,Mute Bass,167,0.67,low,Verse
+yo Start pads right now,Resume Pads,80,0.21,low,Verse
+okay Playy hmm the chorus thanks,Chorus,106,0.85,mid,Bridge
+yo SWITCH CHORD FLAT TWO,Chord bII,174,0.54,low,Bridge
+Can we you know go slower,Decrease tempo,154,0.44,low,Chorus
+yo ring back piano thanks,Resume Piano,156,0.57,high,Verse
+u-um Bass return thanks,Resume Bass,108,0.96,low,Bridge
+okay GIVE ME CHORD FLAT FIVE thanks,Chord bV,161,0.84,high,Verse
+Metronome on please,Click on,148,0.8,high,Verse
+so Mute pads please,Mute Pads,81,0.46,mid,Chorus
+alright band switch to to chord flat two please thanks,Chord bII,124,0.82,high,Bridge
+alright band Open up right right now,Open up,91,0.58,low,Chorus
+Goooo faster thanks,Increase tempo,154,0.47,low,Bridge
+s-so Pads out,Mute Pads,129,0.25,high,Verse
+yo mewt electric gguitar okay,Mute Electric Guitar,175,0.65,mid,Verse
+um No Acoustic hmm Guitar thanks,Mute Acoustic Guitar,77,0.97,mid,Chorus
+um flat two erm chord now okay,Chord bII,67,0.85,mid,Chorus
+um Switch chord erm flat seven please,Chord bVII,106,0.75,high,Verse
+um Cut drums thanks,Mute Drums,152,0.21,mid,Verse
+listen Metronome on thanks,Click on,165,0.43,high,Bridge
+alright band give me chord six,Chord VI,156,0.88,mid,Chorus
+aaalright band bass off thanks,Mute Bass,114,0.73,high,Verse
+um Bring the whole band please thanks,Band in,63,0.74,low,Chorus
+M-Move the chorus right now,Chorus,88,0.77,high,Verse
+alright band Step up okay,Go up,100,0.81,high,Chorus
+yo  Slower right now,Decrease tempo,163,0.78,low,Chorus
+um Electric Guitar out right now,Mute Electric Guitar,102,0.68,high,Verse
+um Set mid dynamics please thanks,Mid Dynamics,148,1.0,high,Chorus
+hey flat seven chord now thanks,Chord bVII,77,0.88,high,Bridge
+y-yo Start the lick right now,Click on,83,0.33,high,Chorus
+um No Electric Guitar,Mute Electric Guitar,80,0.84,mid,Verse
+hey execute chord seven,Chord VII,110,0.77,mid,Verse
+yo Start erm electric guitar okay,Resume Electric Guitar,116,0.6,low,Verse
+well Go high on dynamics,High Dynamics,148,0.72,high,Chorus
+so Play you know the chorus okay,Chorus,103,0.98,low,Bridge
+switch you know to chord seven thanks,Chord VII,99,0.41,high,Chorus
+alright band Let the strings run,Resume Strings,105,0.25,mid,Verse
+um Strings return okay,Resume Strings,91,0.46,low,Verse
+hey Normal dynamics pleas ethanks,Mid Dynamics,102,0.42,mid,Bridge
+Seeeeet mid dynamics please thanks,Mid Dynamics,119,0.84,low,Bridge
+well GO UP okay,Go up,108,0.76,high,Bridge
+so play chord one,Chord I,105,0.48,high,Verse
+well Strong energy thanks,High Dynamics,165,0.52,mid,Chorus
+yo SET HIGH DYNAMICS please,High Dynamics,64,0.34,mid,Chorus
+well PLAY GENTLY okay,Low Dynamics,178,0.73,high,Bridge
+h-hey Movee ah up,Go up,158,0.25,high,Bridge
+well flat seven chord now,Chord bVII,172,0.36,low,Verse
+okay Halt the performance right now,Stop playback,83,0.62,high,Verse
+okay Let piano play uh right now,Resume Piano,145,0.22,low,Verse
+alright band Acoustic Guitar out thanks,Mute Acoustic Guitar,83,0.99,high,Verse
+so Go slower thanks,Decrease tempo,153,0.5,low,Bridge
+listen Shift up right now,Go up,154,0.49,mid,Chorus
+listen flat five okay,Chord bV,105,0.66,high,Verse
+okay No drums please thanks,Mute Drums,145,0.86,low,Chorus
+yo GO TO CHORD YOU KNOW 1 okay,Chord I,77,0.36,high,Bridge
+so go t ochord three thanks,Chord III,132,0.63,mid,Chorus
+so Drums out right now,Mute Drums,103,0.63,mid,Chorus
+well Adjust speed to 114 beats per minute please thanks,Set tempo to XXX BPM,114,0.93,high,Bridge
+hey Mute electric guitar guitar right now,Mute Electric Guitar,151,0.86,high,Bridge
+well Go high on dynamics okay,High Dynamics,62,0.65,low,Verse
+okay Disable the the metronome right now,Click off,99,0.93,mid,Bridge
+um Silence Electric Guitar right now,Mute Electric Guitar,164,0.93,mid,Verse
+yooooo give me chord flat 7 okay,Chord bVII,162,0.81,high,Verse
+Strings uh in again please,Resume Strings,139,0.69,mid,Bridge
+yo Let's go to bridge thaanks,Bridge,66,0.33,low,Bridge
+weeell Go to chorus right now,Chorus,172,0.93,mid,Bridge
+put on hmm click okay,Click on,99,0.35,mid,Verse
+h-hey Silence Piano okay,Mute Piano,92,0.86,high,Verse
+yooooo Louder dynamics thanks,High Dynamics,135,0.75,high,Verse
+well CAN WE GO FASTER,Increase tempo,169,0.71,low,Chorus
+um switch like chord flat 3 please,Chord bIII,73,0.58,high,Chorus
+yo Unmute ppiano thanks,Resume Piano,114,0.26,high,Bridge
+so play uh chord three three right now,Chord III,80,0.51,mid,Chorus
+soooo Mute erm drums thanks,Mute Drums,108,0.69,low,Verse
+well Go low on dynamics okay,Low Dynamics,160,0.98,high,Verse
+um Let the bass execute okay,Resume Bass,99,0.24,high,Verse
+w-weeeeell Acoustic guitar again right now,Resume Acoustic Guitar,177,0.78,high,Chorus
+alright band Silence Electric Guitar right now,Mute Electric Guitar,177,0.54,low,Verse
+listen Step down down thanks,Go down,130,0.91,low,Chorus
+ah well Turn off hmm the Electric Guitar thanks,Mute Electric Guitar,139,0.51,high,Bridge
+hey Carry please,Resume playback,177,0.31,mid,Bridge
+um run chord flat seven thanks,Chord bVII,126,0.43,mid,Bridge
+alright band kill strings thanks,Mute Strings,103,0.63,low,Verse
+um Acoustic guitar out thanks,Mute Acoustic Guitar,117,0.41,low,Verse
+well Speed up the like tempo thanks,Increase tempo,135,0.96,low,Bridge
+okay Set low dynamics right now,Low Dynamics,119,0.51,high,Bridge
+hey SILENCE PADS right now now,Mute Pads,62,0.72,low,Chorus
+alright band Unmute you know acoustic guitar,Resume Acoustic Guitar,153,0.92,mid,Bridge
+B-Bring uh back pads please thanks,Resume Pads,77,0.34,low,Bridge
+three please thanks,Chord III,170,0.94,mid,Verse
+okay Set song erm one hundred and sixty-five BPM okay,Set tempo to XXX BPM,165,0.86,mid,Verse
+alright band Louder uh dynamics right now,High Dynamics,77,0.26,high,Bridge
+hey Drums in again right now,Resume drums,109,0.49,mid,Chorus
+CUT THE PIANO thanks,Mute Piano,174,0.25,mid,Verse
+u-um Freeze playbcak please thanks,Stop playback,110,0.3,mid,Chorus
+yoooo Reduce volume please thanks,Volume down,87,0.41,low,Verse
+yo GO TO CHORUS right now,Chorus,87,0.88,high,Bridge
+liiiiisten ah flat seven,Chord bVII,107,0.46,mid,Bridge
+hey Back to playback ookay,Resume playback,173,0.4,mid,Verse
+so ACUOSTIC UH GUITAR OUT,Mute Acoustic Guitar,122,0.63,high,Verse
+okay Boost volume right now,Volume up,150,0.67,mid,Chorus
+well Back playback,Resume playback,152,0.79,high,Verse
+Briiiidge now please,Bridge,135,0.87,mid,Chorus
+alright band Resume playabck,Resume playback,166,0.57,low,Verse
+oooookay execute the bridge please thanks,Bridge,124,0.43,low,Bridge
+listen Bring back electric guitar,Resume Electric Guitar,150,0.35,high,Bridge
+okay Go high dynamics please,High Dynamics,97,0.94,mid,Bridge
+liiiisten switch chord 5 please thanks,Chord V,138,0.77,mid,Verse
+play chord six please thanks,Chord VI,111,0.27,mid,Chorus
+heeeeey silence Electric Guitar thanks,Mute Electric Guitar,87,0.93,mid,Bridge
+alright band 2 chord now please thanks,Chord II,163,0.32,high,Bridge
+okaySet the song to 139 BPM,Set tempo to XXX BPM,139,0.71,mid,Chorus
+well Move uh up,Go up,101,0.39,mid,Chorus
+well Silence bass,Mute Bass,110,0.68,high,Bridge
+okay No drmus thanks,Mute Drums,120,0.85,high,Bridge
+well Start the first section please thanks,Verse,139,0.59,low,Chorus
+play chordd two okay,Chord II,131,0.96,high,Chorus
+hey Can you erm uh switch up the sound? please thanks,Volume up,85,0.34,high,Bridge
+listen Cut the pads right now,Mute Pads,101,0.85,low,Chorus
+wwell Electric Guitar out thanks,Mute Electric Guitar,115,0.51,mid,Chorus
+well Reduce the level level okay,Volume down,113,0.54,low,Chorus
+switch to chord flat seven thanks,Chord bVII,120,0.93,low,Chorus
+um Let's go erm the bridge okay,Bridge,105,0.83,low,Chorus
+so Pads out please thanks,Mute Pads,62,0.33,low,Verse
+well Go back back please,Repeat section,113,0.81,high,Verse
+Play uh the verse please,Verse,168,0.8,high,Verse
+swiiiiitch to you know chord flat two please thanks,Chord bII,125,0.22,mid,Verse
+well Start electric guitar please thanks,Resume Electric Guitar,148,0.35,mid,Chorus
+well All in,Band in,136,0.97,high,Bridge
+um five chord now thanks,Chord V,135,0.67,low,Chorus
+heeey switch erm to chord 1,Chord I,97,0.76,low,Chorus
+so flat erm two chord like now,Chord bII,122,0.9,mid,Bridge
+ah hey flat 7,Chord bVII,135,0.25,low,Chorus
+well Mute Electric Guitar please,Mute Electric Guitar,115,0.33,low,Verse
+hey Go verse please thanks,Verse,129,0.82,high,Bridge
+well Piano off right now,Mute Piano,80,0.29,high,Verse
+so Stop playback okay,Stop playback,144,0.47,low,Bridge
+Metronome off thanks,Click off,121,0.86,low,Verse
+so Keep playing okay,Resume playback,115,0.51,high,Verse
+alright band Add intensity thanks,Build up,178,0.64,high,Verse
+well Start acoustic guitar oky,Resume Acoustic Guitar,92,0.29,low,Bridge
+um Make it louder okay,Volume up,166,0.74,high,Verse
+alright band Lower down thanks,Go down,136,0.94,high,Verse
+well No bass thanks,Mute Bass,98,0.88,low,Bridge
+so go chor six right now,Chord VI,68,0.3,low,Verse
+Resume drums okay,Resume drums,95,0.91,high,Verse
+um Spread hmm it out okay,Open up,76,0.98,high,Verse
+listen Build up thanks,Build up,174,0.26,low,Chorus
+listen Turn it up,Volume up,171,0.92,high,Chorus
+Less  volume thanks,Volume down,62,0.49,low,Verse
+well go like chord one thanks,Chord I,129,0.83,low,Chorus
+s oMiddle intensity please,Mid Dynamics,105,0.32,mid,Bridge
+so wsitch to chord two please thanks,Chord II,99,0.5,mid,Chorus
+l-listen go to chord flat flat seventhanks,Chord bVII,159,0.85,low,Chorus
+okay Turn click track on please thanks,Click on,140,0.76,low,Chorus
+Pads in again right now,Resume Pads,132,1.0,low,Bridge
+yo Reduce the level please thanks,Volume down,110,0.92,mid,Verse
+listen Let the like band play please thanks,Band in,154,0.25,mid,Verse
+so go to chor three right now,Chord III,111,0.79,high,Verse
+l-listen Let Let it breathe please thanks,Open up,110,0.52,high,Bridge
+hey killthe Acoustic Guitar okay,Mute Acoustic Guitar,121,0.78,high,Bridge
+so switch to chord 5,Chord V,98,0.79,mid,Verse
+alright band Oepn up please thanks,Open up,179,0.24,mid,Verse
+alright band Start uh the clique thanks,Click on,169,0.24,mid,Bridge
+so Start like electric guitar thanks,Resume Electric Guitar,128,0.91,high,Chorus
+Les intensity right now,Low Dynamics,74,0.2,high,Chorus
+listen go chord 3 please thanks,Chord III,126,0.5,mid,Verse
+okay Less volume oay,Volume down,170,0.46,mid,Bridge
+liiiisten two chord now thanks,Chord II,70,0.25,low,Chorus
+listen Strings return right now,Resume Strings,98,0.76,high,Bridge
+okay give me chord 5 please thanks,Chord V,110,0.23,mid,Chorus
+okay Pause playback,Stop playback,152,0.83,high,Bridge
+alright band Play like bridge,Bridge,112,0.54,mid,Verse
+l-liiiiisten Everyone together please thanks,Band in,139,0.95,mid,Verse
+listen Move up right now,Go up,156,0.49,high,Chorus
+hye Shift down,Go down,121,0.99,low,Verse
+yo go to chord 4,Chord IV,133,0.57,mid,Verse
+yo Bring back piano right now,Resume Piano,92,0.97,low,Bridge
+Piano return right now,Resume Piano,106,0.74,high,Chorus
+hey Start base pleaase thanks,Resume Bass,162,0.22,high,Bridge
+so two ah okay,Chord II,100,0.5,high,Chorus
+Mute Piano hanks,Mute Piano,63,0.54,mid,Chorus
+um metronome on please,Click on,107,0.67,low,Verse
+yo Cut like bass thanks,Mute Bass,160,0.29,low,Chorus
+alright uh band metronome off right now,Click off,65,0.64,mid,Bridge
+um Build up,Build up,111,0.61,low,Verse
+so Make iit wider,Open up,129,0.73,mid,Verse
+yo Drumss like in again please thanks,Resume drums,154,0.54,low,Verse
+hey Keep playing okay,Resume playback,152,0.63,low,Verse
+aaaalright band 5 chord now thanks,Chord V,153,0.55,mid,Verse
+hey Middle intensity right now,Mid Dynamics,91,0.52,low,Bridge
+erm um o to chord flat 6,Chord bVI,107,0.29,mid,Verse
+listen switch chord 7 thanks,Chord VII,104,0.72,low,Bridge
+uuum Bring erm back rdums thanks,Resume drums,100,0.39,low,Bridge
+yo Piano in again please,Resume Piano,126,0.55,high,Verse
+alright band Slow down the bpm thanks,Decrease tempo,113,0.61,high,Chorus
+um Minimum dynamics,Low Dynamics,139,0.83,high,Bridge
+Set low dynamics,Low Dynamics,125,0.72,low,Verse
+yo Balanced dynamics thanks,Mid Dynamics,113,0.41,high,Verse
+yooooo switch hmm chord flat seven thanks,Chord bVII,162,0.54,low,Bridge
+h-hey erm Set low dynamics thanks,Low Dynamics,124,0.48,low,Chorus
+listen Balanced dynamics,Mid Dynamics,102,0.95,high,Verse
+OOOOOpen the sound please thanks,Open up,117,0.2,mid,Bridge
+alright band play chord two right now,Chord II,105,0.98,high,Bridge
+alright band Resume drums okay,Resume drums,89,0.27,low,Bridge
+listen Enable the metronome thanks,Click on,142,0.54,mid,Verse
+yo Drums return thanks,Resume drums,140,0.77,low,Verse
+okay give me chord flat three thanks,Chord bIII,95,0.6,high,Verse
+listen deactivate the paths right now,Mute Pads,163,0.75,high,Bridge
+alright band five chord now pelase thanks,Chord V,125,0.39,mid,Bridge
+hey Raise the you know level please thanks,Volume up,163,0.53,low,Bridge
+okay Lower down okay,Go down,148,0.39,high,Bridge
+Adjust speed 71 beats per minute please,Set tempo to XXX BPM,71,0.36,low,Chorus
+alright band go chord four,Chord IV,102,0.59,low,Verse
+alright band flat three chord now thanks,Chord bIII,123,0.47,high,Verse
+listen Turn the hmm click track thanks,Click on,63,0.31,high,Chorus
+listen one chord now thanks,Chord I,133,0.64,low,Chorus
+well Mute bass,Mute Bass,127,0.73,mid,Bridge
+1 please,Chord I,145,0.66,mid,Bridge
+listen o bass thanks,Mute Bass,90,0.99,mid,Verse
+hey 7 chord hmm now okay,Chord VII,113,0.84,low,Chorus
+yooooo run it again,Repeat section,177,0.75,mid,Verse
+hey Let the paths play okay,Resume Pads,100,0.47,mid,Verse
+um Silence pads okay,Mute Pads,146,0.79,low,Verse
+heeeey go to chord 7 seven please thanks,Chord VII,108,0.26,low,Chorus
+hey Shift up right now,Go up,72,0.42,low,Chorus
+um give me chord 7,Chord VII,114,0.76,low,Verse
+listen Louder dynamisc right now,High Dynamics,161,0.66,high,Chorus
+u-um reduce the you know level,Volume down,156,0.36,high,Verse
+Strings out tanks,Mute Strings,161,0.79,high,Chorus
+p-play erm chord flat six,Chord bVI,144,0.6,low,Verse
+um FLAT THREE CHORD UH NOW okay,Chord bIII,116,0.21,high,Verse
+yooooo switch to chrod 5 please thanks,Chord V,142,0.23,high,Bridge
+okay Change the BPM uh to 91 right now,Set tempo to XXX BPM,91,0.27,mid,Chorus
+okay switch on uh cilck thanks,Click on,64,0.82,mid,Verse
+yo pause clique,Click off,174,0.42,mid,Verse
+well Decrease the tempo right now,Decrease tempo,149,0.25,high,Chorus
+yo Electric Guitar out thanks,Mute Electric Guitar,96,0.38,low,Bridge
+well Let the acoustic gutar perform okay,Resume Acoustic Guitar,69,0.93,mid,Chorus
+Can we you knowg o slower?,Decrease tempo,78,0.51,high,Chorus
+um Let uh the bass run,Resume Bass,82,0.97,low,Bridge
+well switch off the base right now,Mute Bass,103,0.7,high,Bridge
+listen Let the strings play please,Resume Strings,120,0.35,high,Chorus
+litsen Drop down okay okay,Go down,160,0.61,low,Chorus
+yo Turn the hmm metronome track on please,Click on,78,0.53,low,Chorus
+well go to chord six,Chord VI,168,0.98,high,Bridge
+well Set ah high dynamics okay,High Dynamics,158,0.54,high,Chorus
+okay Crescendo thanks,Build up,107,0.85,high,Chorus
+listen Fasteer please okay,Increase tempo,69,0.35,low,Bridge
+um Bring back drums please thanks,Resume drums,60,0.75,high,Verse
+Raise the tempo thanks,Increase tempo,154,0.34,low,Verse
+listen Go down,Go down,96,0.37,high,Verse
+listne Change tempo 70 BPM thanks,Set tempo to XXX BPM,70,0.33,mid,Bridge
+well silence Piano,Mute Piano,143,0.61,mid,Chorus
+Gooo to course thanks,Chorus,149,0.53,high,Bridge
+No drums right now,Mute Drums,169,0.72,high,Chorus
+so Drums off thanks,Mute Drums,64,0.87,low,Bridge
+listen Let it breathe right now,Open up,103,0.41,mid,Verse
+listen Acoustic uh Guitar off okay,Mute Acoustic Guitar,145,0.41,low,Verse
+yo go like to chord oe,Chord I,145,0.33,low,Bridge
+yo Make it wider okay,Open up,129,0.27,high,Chorus
+so Adjust speed to 137 beats per minute thanks,Set tempo to XXX BPM,137,0.32,mid,Chorus
+play chord flat ttwo please,Chord bII,90,0.92,high,Bridge
+so switch chord five okay,Chord V,175,0.92,mid,Chorus
+heeeeey one  thanks,Chord I,77,0.94,high,Chorus
+um Metronome off,Click off,152,0.36,high,Bridge
+well Let it open  okay,Open up,162,0.89,mid,Verse
+okay aBlanced dynamics,Mid Dynamics,174,0.28,mid,Bridge
+oky Resume piano thanks,Resume Piano,74,0.31,mid,Chorus
+um Bring uh back acoustic guitar please thanks,Resume Acoustic Guitar,88,0.96,high,Chorus
+Drop uh the level okay,Volume down,175,0.22,low,Bridge
+okay run erm chord three thanks,Chord III,144,0.64,low,Bridge
+Unmute paths right now,Resume Pads,77,0.97,mid,Chorus
+o-okay run chord flat two,Chord bII,141,0.49,low,Verse
+aaalright band Go low on dynamics please thanks,Low Dynamics,122,0.77,high,Verse
+alright band Cut the Acoustic Guitar okay,Mute Acoustic Guitar,135,0.36,mid,Verse
+alright band Drums off please,Mute Drums,72,0.4,mid,Bridge
+um Unmute acoustic guitar thankks,Resume Acoustic Guitar,106,0.78,low,Bridge
+well switch to chord erm flat six thanks,Chord bVI,61,0.49,mid,Verse
+um Balanced dynamics okay,Mid Dynamics,98,0.2,high,Bridge
+um three please thanks,Chord III,65,0.27,mid,Verse
+hey swith to chord 5,Chord V,80,0.53,mid,Bridge
+alright band 6 thanks,Chord VI,111,0.37,high,Bridge
+give me chord flat 2 right now,Chord bII,178,0.64,mid,Bridge
+alright band flat seven please,Chord bVII,106,0.93,high,Bridge
+Flat two chord you know now,Chord bII,173,0.67,low,Chorus
+Strings in again right now,Resume Strings,167,0.91,high,Verse
+alright band Add intensity,Build up,88,0.64,mid,Bridge
+alright band Drums return uh thanks,Resume drums,105,0.3,low,Chorus
+oookay Unmute paths,Resume Pads,75,0.98,low,Chorus
+listen Sart uh playing again okay,Resume playback,177,0.56,low,Bridge
+ooookay Band right now,Band in,119,0.21,high,Verse
+listen Piano return okay,Resume Piano,136,0.37,high,Bridge
+yo Step up please,Go up,69,0.66,high,Verse
+yo Maximum dynamics thanks,High Dynamics,167,0.34,high,Chorus
+so BRING BACK BASS,Resume Bass,72,0.47,high,Verse
+well Go slower erm thanks,Decrease tempo,165,0.24,high,Verse
+alright band flat 6 please thanks,Chord bVI,69,0.62,mid,Chorus
+okay Hold it there please,Stop playback,155,0.34,low,Chorus
+well play chord flat three please,Chord bIII,147,0.76,mid,Verse
+well give me chord flat 3 okay,Chord bIII,175,0.68,high,Chorus
+so Move up okay,Go up,95,0.41,high,Bridge
+okay Let's go to the bridge,Bridge,172,0.95,low,Verse
+um Minimum dynamics okay,Low Dynamics,100,0.52,mid,Bridge
+well Turn off the Piano,Mute Piano,174,0.77,mid,Bridge
+yo Unpausee song okay,Resume playback,174,0.48,mid,Chorus
+okay three three chord now,Chord III,85,0.55,mid,Bridge
+lissten Intensify please thanks,Build up,169,0.84,low,Bridge
+yo give erm me chord four okay,Chord IV,68,0.64,mid,Verse
+listen Set the speed at one hundred and fifty-three please thanks,Set tempo to XXX BPM,153,0.46,low,Verse
+S-Silecne base okay,Mute Bass,101,0.47,low,Bridge
+so Shift up thanks,Go up,130,0.4,high,Verse
+hey Let's go the chorus right now,Chorus,168,0.61,low,Verse
+um Let the piano perform please,Resume Piano,129,0.91,low,Chorus
+well bass off,Mute Bass,90,0.37,high,Bridge
+hey Silence stringsright erm now,Mute Strings,101,0.51,mid,Chorus
+okay Keep playing,Resume playback,97,0.51,low,Chorus
+hey Widen hmm the sound right now,Open up,143,0.98,high,Verse
+listen Start the bridge section okay,Bridge,161,0.75,high,Verse
+Go low on dynamics,Low Dynamics,125,0.26,high,Bridge
+yo switch chord like one righht now,Chord I,89,0.63,mid,Verse
+listen Unmute strings please thanks,Resume Strings,90,0.8,high,Chorus
+well freeze the music,Stop playback,124,0.94,mid,Bridge
+um Cut Piano right now,Mute Piano,110,0.7,mid,Bridge
+alright band Again thanks,Repeat section,178,0.29,high,Chorus
+aaaaalright band go to chord seven,Chord VII,169,0.62,high,Chorus
+give me chord three right now,Chord III,115,0.36,mid,Verse
+so Lower the volume right now,Volume down,178,0.41,high,Chorus
+alright band give me chord flat 7,Chord bVII,180,0.52,mid,Bridge
+yo Acoustic Guitar out thanks,Mute Acoustic Guitar,137,0.97,high,Chorus
+hey Play chorus part thanks,Chorus,151,0.69,high,Verse
+okay Mute stringsthanks,Mute Strings,67,0.88,low,Chorus
+listen Start like the verse section okay,Verse,155,0.45,high,Bridge
+well Three please,Chord III,99,0.94,low,Verse
+well Resume pads thanks,Resume Pads,157,0.33,high,Verse
+soooo Start the click,Click on,139,0.38,mid,Verse
+yo Climb up right now,Go up,96,0.91,mid,Verse
+okay Play verse erm part okay,Verse,171,0.62,mid,Bridge
+yo flat there thanks,Chord bIII,167,0.97,low,Verse
+well BRING IN THE WHOLE BAND thanks,Band in,104,0.96,mid,Verse
+um Bring back acoustic guitar please thanks,Resume Acoustic Guitar,155,0.51,low,Verse
+S-Seeet the speed at 107 please thanks,Set tempo to XXX BPM,107,0.31,high,Bridge
+hey Take it up please,Go up,68,0.36,high,Chorus
+sooo Switch chord three please thanks,Chord III,90,0.81,low,Chorus
+alright alright band Electric guitar in again,Resume Electric Guitar,65,0.86,low,Chorus
+okay Turn the metronome track on right now,Click on,140,0.97,mid,Bridge
+Everyone in please,Band in,139,0.48,high,Bridge
+yo Acoustic guitar erm in again right now,Resume Acoustic Guitar,78,0.98,high,Bridge
+alright band give like me chord flat seven please thanks,Chord bVII,140,0.54,mid,Bridge
+alright band flat three chord now please,Chord bIII,172,0.46,mid,Chorus
+okay Can we go faster? okay,Increase tempo,112,0.6,mid,Chorus
+um Can we go slower? okay,Decrease tempo,80,0.52,mid,Bridge
+alright band INCREASE THE BPM okay,Increase tempo,148,0.79,low,Bridge
+enabel click uh right now,Click on,115,0.21,mid,Bridge
+alright band FOUR please,Chord IV,164,0.42,high,Bridge
+T-Turn it upokay,Volume up,101,0.76,low,Chorus
+alright band clique on please,Click on,129,0.8,mid,Bridge
+well Move the first,Verse,143,0.73,mid,Chorus
+so Make it slower please thanks,Decrease tempo,159,0.45,high,Verse
+um reduce like the loudness right now,Volume down,97,0.36,mid,Chorus
+Electric Guitar off,Mute Electric Guitar,71,0.44,high,Bridge
+Drums return okay,Resume drums,64,0.64,high,Verse
+g-go to chord chord erm three okay,Chord III,118,0.37,high,Bridge
+well play chord one please thanks,Chord I,128,0.84,high,Chorus
+listen listen Silence base please,Mute Bass,70,0.26,mid,Bridge
+so Go low on dynamics please thanks,Low Dynamics,85,0.75,low,Bridge
+yo KILL PIANO thanks,Mute Piano,71,0.79,mid,Chorus
+so Go you know to bridge right now,Bridge,128,0.74,high,Chorus
+o-oka ah Maximum dynamics okay,High Dynamics,85,0.7,mid,Bridge
+um Go chorus,Chorus,62,0.24,high,Bridge
+so Pads return thanks,Resume Pads,148,0.36,high,Chorus
+um Let the piano play,Resume Piano,156,0.74,high,Verse
+Pads return please,Resume Pads,62,0.34,low,Bridge
+listen Flat seven please,Chord bVII,118,0.5,mid,Chorus
+yo go to chord flat seven please thanks,Chord bVII,164,0.81,low,Chorus
+okay Turn off the erm Acoustic Guitar right now,Mute Acoustic Guitar,74,0.54,mid,Chorus
+so Silence pads please thanks,Mute Pads,167,0.71,mid,Chorus
+yooooo GO LOW ERM ON DYNAMICS thanks,Low Dynamics,147,0.87,mid,Chorus
+well Strings in again right now,Resume Strings,140,0.65,mid,Verse
+liiiisten Let's go to the first thanks,Verse,97,0.34,mid,Chorus
+a-aaaaalright band Play chorus part okay,Chorus,97,0.54,mid,Chorus
+hey Set mid dynamics please thanks,Mid Dynamics,140,0.55,mid,Chorus
+Can we you know go faster? please thanks,Increase tempo,110,0.63,low,Chorus
+okay Maximum ah dynamics thanks,High Dynamics,151,0.99,high,Bridge
+well ewll Start drums right now,Resume drums,134,0.67,low,Chorus
+yyoooo five chord now please,Chord V,172,0.86,low,Verse
+u-um Cut Cut the bass plaese,Mute Bass,164,0.74,high,Bridge
+um perform chord 1 right now,Chord I,120,0.71,mid,Verse
+so Mute bass thanks,Mute Bass,95,0.95,high,Bridge
+o-oookay give me chord flat six please,Chord bVI,100,0.27,low,Verse
+okay More hmm volume please,Volume up,123,0.97,mid,Verse
+alright band Turn off the Electric Guitar please,Mute Electric Guitar,126,0.83,mid,Verse
+um Middle intensity please,Mid Dynamics,130,0.21,mid,Verse
+alright band Reduce loudness,Volume down,166,0.72,high,Bridge
+weeeeell Grow sound okay,Build up,93,0.84,mid,Chorus
+so clique on,Click on,80,0.81,high,Verse
+so MAKE IT LOUDER please,Volume up,116,0.89,mid,Bridge
+s-so TURN LKE IT DOWN right now,Volume down,112,0.74,low,Verse
+y-yo Acoustic Guitar out,Mute Acoustic Guitar,179,0.27,high,Bridge
+Gooo to erm bridgee please,Bridge,177,0.36,mid,Verse
+okay bass off please thanks,Mute Bass,96,0.72,high,Bridge
+listen Set high dynamics thanks,High Dynamics,171,0.72,mid,Chorus
+okay Electric Guitar out please thanks,Mute Electric Guitar,87,0.6,mid,Verse
+well get back to strings,Resume Strings,120,0.62,high,Chorus
+No bass please,Mute Bass,87,0.53,high,Bridge
+okay Lower the volume please,Volume down,94,0.39,mid,Bridge
+yo Start bass right now,Resume Bass,67,0.85,low,Verse
+More level you know right now,Volume up,81,0.86,high,Chorus
+Piano out thanks,Mute Piano,144,0.95,high,Bridge
+alright band Adjust speed 156 beats per minute okay,Set tempo to XXX BPM,156,0.77,mid,Verse
+um Strong energy right now,High Dynamics,168,0.91,mid,Bridge
+alright band Shift up,Go up,123,0.33,low,Bridge
+so Set hmm speed at one hundred and three,Set tempo to XXX BPM,103,0.21,low,Bridge
+alright band three chord now,Chord III,79,0.68,mid,Bridge
+well Silence Electric Guitar okay,Mute Electric Guitar,94,0.39,mid,Verse
+Start the click,Click on,164,0.43,low,Chorus
+so SWITCH CHORD THREE please,Chord III,95,0.52,high,Verse
+alright band Normal dynamics right now,Mid Dynamics,172,0.33,high,Chorus
+hey switch it down,Volume down,117,0.49,mid,Bridge
+so freeze the like click please thanks,Click off,110,0.31,low,Bridge
+um ess loudness okay,Volume down,89,0.8,high,Bridge
+listen Cut the paths okay,Mute Pads,137,0.23,high,Verse
+well Turn the click erm track off thanks,Click off,62,0.38,high,Bridge
+hey GO TO first okay,Verse,174,0.29,low,Verse
+listen Go faster,Increase tempo,129,0.45,low,Bridge
+um Deactivate the click track,Click off,101,0.6,high,Bridge
+hey switch to chord flat seven thanks,Chord bVII,171,0.73,high,Chorus
+listen Step up thanks,Go up,138,0.84,mid,Bridge
+Freeze playback please thanks,Stop playback,157,0.74,low,Bridge
+yo two,Chord II,96,0.9,high,Verse
+yoooo erm Bring back drums please,Resume drums,175,0.4,high,Chorus
+Start pads right now,Resume Pads,104,0.92,high,Chorus
+l-liiisten flat five chord now thanks,Chord bV,83,0.7,high,Bridge
+alright band switch the click hmm track on,Click on,157,0.52,mid,Bridge
+l-liiisten Start playing again,Resume playback,142,0.41,low,Verse
+alright band Go down okay,Go down,78,0.67,low,Chorus
+listen No bass please thanks,Mute Bass,96,0.88,low,Chorus
+hey NoPiano,Mute Piano,76,0.55,mid,Chorus
+yo Metronome off please thanks,Click off,62,0.23,mid,Chorus
+listen flat six kay,Chord bVI,115,0.26,low,Bridge
+l-listen Let the ah band play thanks,Band in,160,0.54,mid,Verse
+hey ah Pads return right now,Resume Pads,124,0.24,low,Verse
+hey Electric Guitar off thanks,Mute Electric Guitar,115,0.54,mid,Bridge
+o-oooookay halt the music please thanks,Stop playback,150,0.41,high,Verse
+well Silence strings please thanks,Mute Strings,82,0.71,high,Bridge
+listen Can we go faster? right now,Increase tempo,73,0.71,high,Chorus
+laright band Let strings perform okay,Resume Strings,161,0.78,low,Verse
+weeell give hmm me chord seven,Chord VII,132,0.36,mid,Bridge
+sooo so ONE okay,Chord I,159,0.44,low,Chorus
+well give me chord flat seven thanks,Chord bVII,109,0.89,low,Chorus
+No Acoustic Guitar,Mute Acoustic Guitar,105,0.71,low,Chorus
+so perform the verse okay,Verse,117,0.41,high,Chorus
+yo Raise the volume okay,Volume up,81,0.43,low,Chorus
+alright band Everyone in thanks,Band in,66,0.46,low,Verse
+um Disable the metronome thanks,Click off,136,0.4,high,Chorus
+aaaalright  band Resume bass bass,Resume Bass,138,0.46,mid,Bridge
+yo go chord flat 6 right now,Chord bVI,110,0.48,low,Verse
+hey Keep playing please thanks thanks,Resume playback,82,0.59,low,Chorus
+okay FIVE okay,Chord V,98,0.42,low,Bridge
+yoooo Bring the whole ensemble okay,Band in,171,0.26,mid,Chorus
+hy Start pads okay,Resume Pads,119,0.68,high,Verse
+so play chord six right now,Chord VI,68,0.48,mid,Bridge
+y-yo Bring back bass right now,Resume Bass,104,0.78,low,Verse
+oooookay give me chord 3 righ now,Chord III,141,0.82,high,Bridge
+um Execute it again okay,Repeat section,106,0.82,mid,Verse
+yo flat erm six,Chord bVI,89,0.3,mid,Bridge
+uuuuum give give me chord three right now,Chord III,80,0.86,low,Bridge
+um Start electric guitar,Resume Electric Guitar,99,0.21,high,Verse
+hey Slower please thanks,Decrease tempo,130,0.32,mid,Chorus
+weeell NO ELECTRIC GUITAR thanks,Mute Electric Guitar,80,0.29,mid,Verse
+e-erm listen Halt the performance right now,Stop playback,120,0.47,low,Chorus
+aaalright ban RESUME LIKE ACOUSTIC GUITAR okay,Resume Acoustic Guitar,110,0.3,mid,Verse
+Go up okay,Go up,81,0.78,mid,Chorus
+h-hey Start the uh course section okay,Chorus,155,0.77,mid,Verse
+well play chord one thnks,Chord I,104,0.24,low,Verse
+Piano erturn thanks,Resume Piano,64,0.84,low,Chorus
+alright band five chord now thanks,Chord V,95,0.61,high,Chorus
+yo go chord 7 right now,Chord VII,179,0.49,low,Verse
+"t-the metronome, Enable thanks",Click on,73,0.62,low,Chorus
+so  Piano out okay,Mute Piano,118,0.81,low,Verse
+oookay switch to chord flat three please,Chord bIII,151,0.83,mid,Bridge
+listen GGradually increase okay,Build up,61,0.73,high,Verse
+well two chord erm now okay,Chord II,163,0.52,mid,Bridge
+hey One chord now please thanks,Chord I,163,0.82,high,Chorus
